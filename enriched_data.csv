@@ -1,0 +1,1582 @@
+Product_Category,Product_Name,Transaction_ID,Customer_ID,Event,Day,ID,Paid,Sales,Processed,Refund,Unknown_amount,Theme,Link
+Electronics,Smartphone Z,100236,C0012,Pirkums,2023-11-24,100236,1.0,919.2,0.0,,0.0,,
+Electronics,Laptop X,100061,C0002,Pirkums,2023-11-17,100061,1.0,1598.23,0.0,,0.0,,
+Smart Home,NordPlug,101131,C0008,Pirkums,2023-12-14,101131,1.0,23.86,0.0,,0.0,,
+Smart Home,NordTherm,100391,C0001,Pirkums,2023-11-28,100391,1.0,101.68,0.0,,0.0,,
+Accessories,Phone Case,100319,C0004,Pirkums,2023-11-27,100319,1.0,35.72,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100889,C0001,Pirkums,2023-12-09,100889,1.0,230.36,0.0,,0.0,,
+Smart Home,NordCam Mini,100105,C0056,Pirkums,2023-11-19,100105,1.0,82.4,0.0,,0.0,,
+Electronics,Laptop X,100603,C0002,Pirkums,2023-12-04,100603,1.0,1771.94,0.0,,0.0,,
+Smart Home,NordLock Pro,101189,C0001,Pirkums,2023-11-28,101189,1.0,210.88,0.0,,0.0,,
+Electronics,Smartphone Z,100563,C0008,Pirkums,2023-12-03,100563,1.0,855.14,0.0,,0.0,,
+Electronics,Smartphone Z,100366,C0004,Pirkums,2023-11-28,100366,1.0,1024.64,0.0,,0.0,,
+Smart Home,NordLock Pro,100996,C0003,Pirkums,2023-12-12,100996,1.0,222.61,0.0,,0.0,,
+Electronics,TV Pro,100043,C0002,Pirkums,2023-11-16,100043,1.0,1164.3,0.0,,0.0,,
+Accessories,Laptop Sleeve,100725,C0003,Pirkums,2023-12-06,100725,1.0,54.26,0.0,,0.0,,
+Smart Home,NordTherm,100456,C0001,Pirkums,2023-11-30,100456,1.0,105.45,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100537,C0030,Pirkums,2023-12-02,100537,1.0,290.46,0.0,,0.0,,
+Accessories,Phone Case,101176,C0017,Pirkums,2023-11-24,101176,1.0,34.84,0.0,,0.0,,
+Electronics,Laptop X,101058,C0001,Pirkums,2023-12-13,101058,1.0,1504.82,0.0,,0.0,,
+Electronics,Laptop X,100032,C0094,Pirkums,2023-11-16,100032,1.0,1585.05,0.0,,0.0,,
+Smart Home,NordLock Pro,100455,C0117,Pirkums,2023-11-30,100455,1.0,410.08,0.0,,0.0,,
+Smart Home,NordLock Pro,100354,C0002,Pirkums,2023-11-28,100354,1.0,201.09,0.0,,0.0,,
+Accessories,Accessory Bundle,101181,C0006,Pirkums,2023-12-08,101181,1.0,27.11,0.0,,0.0,,
+Smart Home,NordLock Pro,100062,C0001,Pirkums,2023-11-17,100062,1.0,221.97,0.0,,0.0,,
+Electronics,TV Pro,100858,C0001,Pirkums,2023-12-09,100858,0.0,0.0,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,101049,C0001,Pirkums,2023-12-13,101049,1.0,288.0,0.0,,0.0,,
+Electronics,Tablet A,100686,C0059,Pirkums,2023-12-05,100686,1.0,753.9,0.0,,0.0,,
+Electronics,TV Pro,100233,C0278,Pirkums,2023-11-24,100233,1.0,1041.16,0.0,,0.0,,
+Accessories,Charger,100094,C0076,Pirkums,2023-11-18,100094,1.0,84.96,0.0,,0.0,,
+Electronics,Smartphone Z,100215,C0063,Pirkums,2023-11-23,100215,1.0,1077.99,0.0,,0.0,,
+Electronics,TV Pro,100310,C0002,Pirkums,2023-11-26,100310,1.0,1601.36,0.0,,0.0,,
+Smart Home,NordLock Pro,100202,C0002,Pirkums,2023-11-23,100202,0.0,0.0,0.0,,0.0,,
+Accessories,Phone Case,100290,C0002,Pirkums,2023-11-25,100290,1.0,12.32,0.0,,0.0,,
+Electronics,Tablet A,100737,C0015,Pirkums,2023-12-06,100737,1.0,672.16,0.0,,0.0,,
+Electronics,Smartphone Z,100318,C0005,Pirkums,2023-11-27,100318,1.0,727.66,0.0,,0.0,,
+Accessories,Accessory Bundle,101141,C0038,Pirkums,2023-12-01,101141,1.0,165.72,0.0,,0.0,,
+Smart Home,NordLock Pro,100891,C0008,Pirkums,2023-12-09,100891,1.0,424.62,0.0,,0.0,,
+Accessories,Wireless Mouse,101188,C0062,Pirkums,2023-12-10,101188,1.0,32.09,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100096,C0001,Pirkums,2023-11-18,100096,1.0,166.52,0.0,,0.0,,
+Smart Home,NordLock Pro,100880,C0001,Pirkums,2023-12-09,100880,1.0,231.5,0.0,,0.0,,
+Accessories,Accessory Bundle,100070,C0124,Pirkums,2023-11-17,100070,1.0,86.79,0.0,,0.0,,
+Electronics,Tablet A,100797,C0097,Pirkums,2023-12-07,100797,1.0,583.65,0.0,,0.0,,
+Smart Home,NordLock Pro,100721,C0085,Pirkums,2023-12-06,100721,1.0,200.26,0.0,,0.0,,
+Accessories,Wireless Mouse,100796,C0145,Pirkums,2023-12-07,100796,1.0,43.57,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100353,C0010,Pirkums,2023-11-28,100353,0.0,0.0,0.0,,0.0,,
+Electronics,Laptop X,100352,C0013,Pirkums,2023-11-28,100352,1.0,1343.0,0.0,,0.0,,
+Electronics,Tablet A,100551,C0200,Pirkums,2023-12-02,100551,1.0,445.23,0.0,,0.0,,
+Smart Home,NordTherm,100404,C0017,Pirkums,2023-11-29,100404,1.0,83.85,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100715,C0002,Pirkums,2023-12-06,100715,1.0,330.75,0.0,,0.0,,
+Electronics,TV Pro,100170,C0199,Pirkums,2023-11-22,100170,0.0,0.0,0.0,,0.0,,
+Smart Home,NordLock Pro,100431,C0310,Pirkums,2023-11-29,100431,1.0,193.31,0.0,,0.0,,
+Smart Home,NordTherm,100608,C0024,Pirkums,2023-12-04,100608,1.0,81.21,0.0,,0.0,,
+Electronics,Smartphone Z,100648,C0024,Pirkums,2023-12-05,100648,1.0,834.38,0.0,,0.0,,
+Accessories,Laptop Sleeve,100623,C0002,Pirkums,2023-12-04,100623,1.0,87.92,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100341,C0006,Pirkums,2023-11-27,100341,1.0,601.4,0.0,,0.0,,
+Accessories,USB-C Cable,100742,C0001,Pirkums,2023-12-07,100742,1.0,42.76,0.0,,0.0,,
+Electronics,Smartphone Z,100873,C0004,Pirkums,2023-12-09,100873,1.0,863.18,0.0,,0.0,,
+Electronics,Tablet A,100078,C0007,Pirkums,2023-11-18,100078,1.0,527.12,0.0,,0.0,,
+Electronics,TV Pro,101143,C0001,Pirkums,2023-12-10,101143,1.0,970.6,0.0,,0.0,,
+Smart Home,NordLock Pro,100910,C0006,Pirkums,2023-12-10,100910,0.0,0.0,0.0,,0.0,,
+Smart Home,NordLock Pro,100432,C0006,Pirkums,2023-11-29,100432,0.0,0.0,0.0,,0.0,,
+Electronics,TV Pro,100272,C0003,Pirkums,2023-11-25,100272,1.0,1118.62,0.0,,0.0,,
+Electronics,Tablet A,100081,C0091,Pirkums,2023-11-18,100081,1.0,372.51,0.0,,0.0,,
+Accessories,Charger,100280,C0002,Pirkums,2023-11-25,100280,1.0,39.36,0.0,,0.0,,
+Electronics,Tablet A,100837,C0006,Pirkums,2023-12-08,100837,1.0,702.29,0.0,,0.0,,
+Accessories,Screen Protector,100506,C0057,Pirkums,2023-12-01,100506,1.0,7.12,0.0,,0.0,,
+Electronics,TV Pro,100364,C0003,Pirkums,2023-11-28,100364,1.0,1094.93,0.0,,0.0,,
+Electronics,Tablet A,101173,C0002,Pirkums,2023-12-07,101173,1.0,636.8,0.0,,0.0,,
+Accessories,Charger,100612,C0052,Pirkums,2023-12-04,100612,0.0,0.0,0.0,,0.0,,
+Electronics,Laptop X,100040,C0238,Pirkums,2023-11-16,100040,1.0,1653.4,0.0,,0.0,,
+Smart Home,NordCam Mini,101085,C0038,Pirkums,2023-12-13,101085,1.0,183.72,0.0,,0.0,,
+Electronics,TV Pro,100412,C0053,Pirkums,2023-11-29,100412,1.0,1261.41,0.0,,0.0,,
+Smart Home,NordLock Pro,100278,C0181,Pirkums,2023-11-25,100278,1.0,247.91,0.0,,0.0,,
+Smart Home,NordLock Pro,101101,C0004,Pirkums,2023-12-14,101101,1.0,211.15,0.0,,0.0,,
+Smart Home,NordLock Pro,100565,C0005,Pirkums,2023-12-03,100565,1.0,185.0,0.0,,0.0,,
+Electronics,Tablet A,100827,C0013,Pirkums,2023-12-08,100827,1.0,665.07,0.0,,0.0,,
+Electronics,Tablet A,100561,C0002,Pirkums,2023-12-03,100561,1.0,771.78,0.0,,0.0,,
+Accessories,Charger,101183,C0170,Pirkums,2023-11-21,101183,1.0,60.7,0.0,,0.0,,
+Accessories,Screen Protector,100426,C0031,Pirkums,2023-11-29,100426,0.0,0.0,0.0,,0.0,,
+Electronics,TV Pro,100345,C0250,Pirkums,2023-11-27,100345,1.0,1536.64,0.0,,0.0,,
+Accessories,Laptop Sleeve,100998,C0001,Pirkums,2023-12-12,100998,0.0,0.0,0.0,,0.0,,
+Electronics,Tablet A,101047,C0023,Pirkums,2023-12-13,101047,1.0,441.24,0.0,,0.0,,
+Smart Home,NordLock Pro,100471,C0019,Pirkums,2023-11-30,100471,1.0,180.99,0.0,,0.0,,
+Smart Home,NordLock Pro,100303,C0003,Pirkums,2023-11-26,100303,1.0,224.82,0.0,,0.0,,
+Electronics,Tablet A,101002,C0008,Pirkums,2023-12-12,101002,1.0,318.91,0.0,,0.0,,
+Accessories,Laptop Sleeve,100570,C0001,Pirkums,2023-12-03,100570,1.0,19.23,0.0,,0.0,,
+Electronics,TV Pro,100058,C0031,Pirkums,2023-11-17,100058,1.0,914.97,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100395,C0169,Pirkums,2023-11-29,100395,1.0,180.76,0.0,,0.0,,
+Electronics,Smartphone Z,100093,C0004,Pirkums,2023-11-18,100093,1.0,894.13,0.0,,0.0,,
+Accessories,Laptop Sleeve,100798,C0004,Pirkums,2023-12-08,100798,1.0,41.56,0.0,,0.0,,
+Electronics,Laptop X,100573,C0008,Pirkums,2023-12-03,100573,1.0,1597.38,0.0,,0.0,,
+Smart Home,NordCam Mini,100484,C0137,Pirkums,2023-12-01,100484,1.0,80.0,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100261,C0010,Pirkums,2023-11-25,100261,1.0,258.75,0.0,,0.0,,
+Accessories,Wireless Mouse,100084,C0001,Pirkums,2023-11-18,100084,1.0,56.31,0.0,,0.0,,
+Smart Home,NordLock Pro,100592,C0024,Pirkums,2023-12-03,100592,1.0,189.75,0.0,,0.0,,
+Electronics,Laptop X,100003,C0059,Pirkums,2023-11-15,100003,1.0,1446.04,0.0,,0.0,,
+Accessories,Charger,100042,C0002,Pirkums,2023-11-16,100042,1.0,56.4,0.0,,0.0,,
+Electronics,Laptop X,100327,C0002,Pirkums,2023-11-27,100327,1.0,1437.5,0.0,,0.0,,
+Accessories,Accessory Bundle,100087,C0002,Pirkums,2023-11-18,100087,1.0,32.79,0.0,,0.0,,
+Accessories,Screen Protector,100457,C0010,Pirkums,2023-11-30,100457,1.0,5.0,0.0,,0.0,,
+Accessories,Screen Protector,100965,C0279,Pirkums,2023-12-11,100965,1.0,12.26,0.0,,0.0,,
+Accessories,Wireless Mouse,101028,C0044,Pirkums,2023-12-12,101028,1.0,31.71,0.0,,0.0,,
+Electronics,TV Pro,100731,C0002,Pirkums,2023-12-06,100731,1.0,2810.62,0.0,,0.0,,
+Accessories,USB-C Cable,100852,C0113,Pirkums,2023-12-09,100852,1.0,37.24,0.0,,0.0,,
+Electronics,Laptop X,100916,C0003,Pirkums,2023-12-10,100916,1.0,1608.63,0.0,,0.0,,
+Accessories,Wireless Mouse,101071,C0013,Pirkums,2023-12-13,101071,1.0,52.94,0.0,,0.0,,
+Accessories,Phone Case,101160,C0004,Pirkums,2023-11-25,101160,1.0,39.86,0.0,,0.0,,
+Smart Home,NordPlug,100108,C0008,Pirkums,2023-11-19,100108,1.0,24.89,0.0,,0.0,,
+Smart Home,NordLock Pro,100690,C0003,Pirkums,2023-12-06,100690,1.0,192.91,0.0,,0.0,,
+Accessories,Charger,100986,C0178,Pirkums,2023-12-11,100986,1.0,180.76,0.0,,0.0,,
+Accessories,Screen Protector,100747,C0006,Pirkums,2023-12-07,100747,1.0,45.28,0.0,,0.0,,
+Smart Home,NordLock Pro,101059,C0002,Pirkums,2023-12-13,101059,1.0,202.54,0.0,,0.0,,
+Smart Home,NordLock Pro,101184,C0001,Pirkums,2023-11-28,101184,1.0,210.88,0.0,,0.0,,
+Electronics,Smartphone Z,100165,C0001,Pirkums,2023-11-22,100165,1.0,771.06,0.0,,0.0,,
+Electronics,TV Pro,100779,C0001,Pirkums,2023-12-07,100779,1.0,916.41,0.0,,0.0,,
+Accessories,Accessory Bundle,100039,C0003,Pirkums,2023-11-16,100039,1.0,183.86,0.0,,0.0,,
+Electronics,Tablet A,100149,C0001,Pirkums,2023-11-21,100149,1.0,475.44,0.0,,0.0,,
+Accessories,Accessory Bundle,100068,C0004,Pirkums,2023-11-17,100068,1.0,169.26,0.0,,0.0,,
+Electronics,Smartphone Z,100260,C0003,Pirkums,2023-11-25,100260,1.0,1413.22,0.0,,0.0,,
+Electronics,Tablet A,100558,C0008,Pirkums,2023-12-03,100558,1.0,356.42,0.0,,0.0,,
+Smart Home,NordLock Pro,100184,C0028,Pirkums,2023-11-22,100184,1.0,420.54,0.0,,0.0,,
+Accessories,Charger,101079,C0003,Pirkums,2023-12-13,101079,1.0,40.81,0.0,,0.0,,
+Electronics,Laptop X,101094,C0030,Pirkums,2023-12-14,101094,1.0,2652.6,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100944,C0289,Pirkums,2023-12-11,100944,1.0,157.39,0.0,,0.0,,
+Electronics,Laptop X,100054,C0011,Pirkums,2023-11-17,100054,1.0,1798.82,0.0,,0.0,,
+Electronics,Tablet A,100617,C0002,Pirkums,2023-12-04,100617,1.0,351.21,0.0,,0.0,,
+Smart Home,NordTherm,100136,C0256,Pirkums,2023-11-20,100136,1.0,170.0,0.0,,0.0,,
+Accessories,Accessory Bundle,100974,C0031,Pirkums,2023-12-11,100974,1.0,204.39,0.0,,0.0,,
+Accessories,Screen Protector,100955,C0002,Pirkums,2023-12-11,100955,1.0,5.43,0.0,,0.0,,
+Electronics,TV Pro,100221,C0001,Pirkums,2023-11-24,100221,1.0,1386.66,0.0,,0.0,,
+Electronics,TV Pro,101060,C0001,Pirkums,2023-12-13,101060,1.0,1293.65,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100726,C0001,Pirkums,2023-12-06,100726,1.0,302.52,0.0,,0.0,,
+Accessories,Accessory Bundle,101151,C0007,Pirkums,2023-12-11,101151,1.0,44.45,0.0,,0.0,,
+Smart Home,NordLock Pro,100861,C0046,Pirkums,2023-12-09,100861,1.0,201.0,0.0,,0.0,,
+Accessories,Phone Case,100329,C0001,Pirkums,2023-11-27,100329,1.0,24.42,0.0,,0.0,,
+Electronics,Laptop X,100835,C0023,Pirkums,2023-12-08,100835,1.0,1517.2,0.0,,0.0,,
+Electronics,Laptop X,100312,C0148,Pirkums,2023-11-26,100312,1.0,1691.9,0.0,,0.0,,
+Accessories,USB-C Cable,100377,C0009,Pirkums,2023-11-28,100377,1.0,19.51,0.0,,0.0,,
+Smart Home,NordLock Pro,100639,C0042,Pirkums,2023-12-04,100639,1.0,447.34,0.0,,0.0,,
+Accessories,Charger,101098,C0001,Pirkums,2023-12-14,101098,1.0,22.04,0.0,,0.0,,
+Electronics,Smartphone Z,100173,C0008,Pirkums,2023-11-22,100173,1.0,1043.81,0.0,,0.0,,
+Electronics,Laptop X,100883,C0002,Pirkums,2023-12-09,100883,1.0,1389.38,0.0,,0.0,,
+Electronics,Smartphone Z,100560,C0196,Pirkums,2023-12-03,100560,1.0,840.55,0.0,,0.0,,
+Smart Home,NordLock Pro,100289,C0005,Pirkums,2023-11-25,100289,1.0,499.26,0.0,,0.0,,
+Accessories,USB-C Cable,100294,C0002,Pirkums,2023-11-25,100294,1.0,27.14,0.0,,0.0,,
+Accessories,Screen Protector,100435,C0008,Pirkums,2023-11-29,100435,1.0,25.23,0.0,,0.0,,
+Smart Home,NordLock Pro,101154,C0015,Pirkums,2023-12-11,101154,1.0,241.95,0.0,,0.0,,
+Accessories,Laptop Sleeve,100666,C0001,Pirkums,2023-12-05,100666,1.0,90.28,0.0,,0.0,,
+Accessories,Laptop Sleeve,100270,C0031,Pirkums,2023-11-25,100270,1.0,34.04,0.0,,0.0,,
+Electronics,Tablet A,101087,C0009,Pirkums,2023-12-14,101087,1.0,484.26,0.0,,0.0,,
+Accessories,Accessory Bundle,100321,C0004,Pirkums,2023-11-27,100321,1.0,51.76,0.0,,0.0,,
+Electronics,Laptop X,100462,C0009,Pirkums,2023-11-30,100462,1.0,1389.57,0.0,,0.0,,
+Accessories,USB-C Cable,100370,C0217,Pirkums,2023-11-28,100370,0.0,0.0,0.0,,0.0,,
+Electronics,Smartphone Z,100218,C0004,Pirkums,2023-11-23,100218,1.0,1978.58,0.0,,0.0,,
+Smart Home,NordLock Pro,100083,C0002,Pirkums,2023-11-18,100083,1.0,215.0,0.0,,0.0,,
+Electronics,Laptop X,100273,C0002,Pirkums,2023-11-25,100273,1.0,1374.89,0.0,,0.0,,
+Electronics,Smartphone Z,100637,C0003,Pirkums,2023-12-04,100637,1.0,713.0,0.0,,0.0,,
+Accessories,Accessory Bundle,101103,C0103,Pirkums,2023-12-14,101103,1.0,63.95,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100178,C0025,Pirkums,2023-11-22,100178,1.0,252.35,0.0,,0.0,,
+Accessories,Laptop Sleeve,100593,C0297,Pirkums,2023-12-03,100593,1.0,27.83,0.0,,0.0,,
+Accessories,Accessory Bundle,100410,C0026,Pirkums,2023-11-29,100410,0.0,0.0,0.0,,0.0,,
+Accessories,Phone Case,100401,C0017,Pirkums,2023-11-29,100401,1.0,10.0,0.0,,0.0,,
+Accessories,Charger,100438,C0010,Pirkums,2023-11-30,100438,1.0,20.58,0.0,,0.0,,
+Accessories,Phone Case,100600,C0043,Pirkums,2023-12-04,100600,1.0,32.88,0.0,,0.0,,
+Electronics,Tablet A,100753,C0040,Pirkums,2023-12-07,100753,1.0,436.32,0.0,,0.0,,
+Electronics,Laptop X,100765,C0080,Pirkums,2023-12-07,100765,1.0,1361.87,0.0,,0.0,,
+Smart Home,NordLock Pro,100782,C0001,Pirkums,2023-12-07,100782,1.0,402.0,0.0,,0.0,,
+Accessories,Phone Case,101064,C0002,Pirkums,2023-12-13,101064,1.0,49.17,0.0,,0.0,,
+Smart Home,NordLock Pro,100477,C0001,Pirkums,2023-11-30,100477,0.0,0.0,0.0,,0.0,,
+Electronics,TV Pro,100936,C0151,Pirkums,2023-12-11,100936,1.0,1641.8,0.0,,0.0,,
+Electronics,Tablet A,100489,C0015,Pirkums,2023-12-01,100489,1.0,1118.0,0.0,,0.0,,
+Accessories,USB-C Cable,100238,C0270,Pirkums,2023-11-24,100238,1.0,17.0,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100026,C0091,Pirkums,2023-11-16,100026,1.0,192.39,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100244,C0002,Pirkums,2023-11-24,100244,1.0,229.51,0.0,,0.0,,
+Accessories,Screen Protector,100828,C0001,Pirkums,2023-12-08,100828,1.0,27.62,0.0,,0.0,,
+Electronics,Tablet A,100976,C0008,Pirkums,2023-12-11,100976,1.0,365.96,0.0,,0.0,,
+Electronics,TV Pro,100427,C0001,Pirkums,2023-11-29,100427,1.0,1187.16,0.0,,0.0,,
+Accessories,Accessory Bundle,100023,C0016,Pirkums,2023-11-16,100023,1.0,30.78,0.0,,0.0,,
+Smart Home,NordLock Pro,100256,C0002,Pirkums,2023-11-24,100256,1.0,235.74,0.0,,0.0,,
+Accessories,Charger,100293,C0001,Pirkums,2023-11-25,100293,1.0,40.76,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100811,C0008,Pirkums,2023-12-08,100811,1.0,161.34,0.0,,0.0,,
+Electronics,Smartphone Z,100295,C0001,Pirkums,2023-11-25,100295,1.0,789.49,0.0,,0.0,,
+Electronics,Smartphone Z,100785,C0034,Pirkums,2023-12-07,100785,1.0,1072.68,0.0,,0.0,,
+Accessories,Phone Case,100122,C0113,Pirkums,2023-11-20,100122,1.0,33.56,0.0,,0.0,,
+Accessories,USB-C Cable,100807,C0007,Pirkums,2023-12-08,100807,1.0,12.72,0.0,,0.0,,
+Smart Home,NordLock Pro,100953,C0015,Pirkums,2023-12-11,100953,1.0,241.95,0.0,,0.0,,
+Accessories,Laptop Sleeve,101084,C0225,Pirkums,2023-12-13,101084,1.0,40.76,0.0,,0.0,,
+Electronics,Smartphone Z,100317,C0001,Pirkums,2023-11-27,100317,1.0,724.77,0.0,,0.0,,
+Smart Home,NordLock Pro,100679,C0001,Pirkums,2023-12-05,100679,0.0,0.0,0.0,,0.0,,
+Smart Home,NordLock Pro,100503,C0122,Pirkums,2023-12-01,100503,1.0,207.18,0.0,,0.0,,
+Electronics,Smartphone Z,100190,C0215,Pirkums,2023-11-22,100190,1.0,1693.42,0.0,,0.0,,
+Accessories,USB-C Cable,100763,C0001,Pirkums,2023-12-07,100763,1.0,16.94,0.0,,0.0,,
+Accessories,Charger,100171,C0090,Pirkums,2023-11-22,100171,1.0,115.48,0.0,,0.0,,
+Electronics,TV Pro,100155,C0003,Pirkums,2023-11-21,100155,1.0,1019.81,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100177,C0002,Pirkums,2023-11-22,100177,1.0,309.0,0.0,,0.0,,
+Accessories,Charger,100350,C0038,Pirkums,2023-11-27,100350,1.0,68.24,0.0,,0.0,,
+Electronics,Tablet A,100991,C0107,Pirkums,2023-12-12,100991,0.0,0.0,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,101066,C0007,Pirkums,2023-12-13,101066,0.0,0.0,0.0,,0.0,,
+Electronics,TV Pro,100583,C0001,Pirkums,2023-12-03,100583,1.0,1181.73,0.0,,0.0,,
+Electronics,Tablet A,101191,C0002,Pirkums,2023-11-15,101191,1.0,488.25,0.0,,0.0,,
+Smart Home,NordLock Pro,101035,C0001,Pirkums,2023-12-12,101035,1.0,390.56,0.0,,0.0,,
+Accessories,Wireless Mouse,100578,C0012,Pirkums,2023-12-03,100578,0.0,0.0,0.0,,0.0,,
+Smart Home,NordLock Pro,101031,C0020,Pirkums,2023-12-12,101031,1.0,205.55,0.0,,0.0,,
+Accessories,Wireless Mouse,100524,C0104,Pirkums,2023-12-02,100524,1.0,18.15,0.0,,0.0,,
+Accessories,Phone Case,100777,C0206,Pirkums,2023-12-07,100777,1.0,16.43,0.0,,0.0,,
+Electronics,Smartphone Z,101175,C0004,Pirkums,2023-12-07,101175,1.0,893.14,0.0,,0.0,,
+Electronics,Laptop X,100607,C0054,Pirkums,2023-12-04,100607,1.0,1698.65,0.0,,0.0,,
+Accessories,Laptop Sleeve,100983,C0038,Pirkums,2023-12-11,100983,1.0,77.04,0.0,,0.0,,
+Accessories,USB-C Cable,100562,C0142,Pirkums,2023-12-03,100562,1.0,17.33,0.0,,0.0,,
+Electronics,Laptop X,100842,C0007,Pirkums,2023-12-08,100842,1.0,1714.94,0.0,,0.0,,
+Smart Home,NordTherm,101187,C0017,Pirkums,2023-11-29,101187,1.0,83.85,0.0,,0.0,,
+Accessories,Wireless Mouse,100630,C0069,Pirkums,2023-12-04,100630,1.0,13.89,0.0,,0.0,,
+Smart Home,NordLock Pro,100898,C0001,Pirkums,2023-12-10,100898,1.0,241.97,0.0,,0.0,,
+Accessories,Wireless Mouse,100067,C0003,Pirkums,2023-11-17,100067,1.0,56.08,0.0,,0.0,,
+Accessories,Screen Protector,100714,C0001,Pirkums,2023-12-06,100714,1.0,12.92,0.0,,0.0,,
+Electronics,TV Pro,100182,C0001,Pirkums,2023-11-22,100182,0.0,0.0,0.0,,0.0,,
+Accessories,Charger,100958,C0001,Pirkums,2023-12-11,100958,1.0,129.0,0.0,,0.0,,
+Smart Home,NordLock Pro,100696,C0135,Pirkums,2023-12-06,100696,1.0,450.0,0.0,,0.0,,
+Electronics,Tablet A,100334,C0005,Pirkums,2023-11-27,100334,1.0,322.05,0.0,,0.0,,
+Electronics,Smartphone Z,100938,C0014,Pirkums,2023-12-11,100938,0.0,0.0,0.0,,0.0,,
+Accessories,Charger,100733,C0050,Pirkums,2023-12-06,100733,1.0,144.69,0.0,,0.0,,
+Accessories,Wireless Mouse,100913,C0001,Pirkums,2023-12-10,100913,1.0,19.15,0.0,,0.0,,
+Accessories,USB-C Cable,100644,C0301,Pirkums,2023-12-04,100644,1.0,19.06,0.0,,0.0,,
+Accessories,Wireless Mouse,100541,C0020,Pirkums,2023-12-02,100541,1.0,58.32,0.0,,0.0,,
+Electronics,Laptop X,100621,C0003,Pirkums,2023-12-04,100621,1.0,1776.33,0.0,,0.0,,
+Smart Home,NordLock Pro,100577,C0002,Pirkums,2023-12-03,100577,1.0,427.0,0.0,,0.0,,
+Electronics,TV Pro,100045,C0115,Pirkums,2023-11-17,100045,1.0,1532.19,0.0,,0.0,,
+Accessories,Accessory Bundle,100080,C0002,Pirkums,2023-11-18,100080,1.0,71.72,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100911,C0003,Pirkums,2023-12-10,100911,1.0,254.21,0.0,,0.0,,
+Accessories,Accessory Bundle,100820,C0001,Pirkums,2023-12-08,100820,0.0,0.0,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100990,C0157,Pirkums,2023-12-12,100990,1.0,656.82,0.0,,0.0,,
+Electronics,Smartphone Z,100634,C0002,Pirkums,2023-12-04,100634,1.0,810.82,0.0,,0.0,,
+Accessories,Laptop Sleeve,100118,C0068,Pirkums,2023-11-19,100118,1.0,38.0,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100906,C0048,Pirkums,2023-12-10,100906,1.0,158.01,0.0,,0.0,,
+Electronics,Laptop X,100332,C0002,Pirkums,2023-11-27,100332,1.0,1608.06,0.0,,0.0,,
+Accessories,Charger,101117,C0018,Pirkums,2023-12-14,101117,1.0,54.0,0.0,,0.0,,
+Accessories,Accessory Bundle,100755,C0003,Pirkums,2023-12-07,100755,1.0,152.6,0.0,,0.0,,
+Smart Home,NordLock Pro,100483,C0001,Pirkums,2023-12-01,100483,1.0,216.17,0.0,,0.0,,
+Smart Home,NordLock Pro,100047,C0006,Pirkums,2023-11-17,100047,1.0,208.67,0.0,,0.0,,
+Smart Home,NordTherm,100605,C0013,Pirkums,2023-12-04,100605,1.0,142.49,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100124,C0004,Pirkums,2023-11-20,100124,1.0,233.73,0.0,,0.0,,
+Accessories,USB-C Cable,100240,C0018,Pirkums,2023-11-24,100240,1.0,26.86,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100027,C0004,Pirkums,2023-11-16,100027,1.0,170.89,0.0,,0.0,,
+Smart Home,NordLock Pro,101168,C0004,Pirkums,2023-11-28,101168,1.0,246.71,0.0,,0.0,,
+Electronics,TV Pro,100057,C0061,Pirkums,2023-11-17,100057,1.0,1046.02,0.0,,0.0,,
+Smart Home,NordLock Pro,101072,C0001,Pirkums,2023-12-13,101072,1.0,212.32,0.0,,0.0,,
+Accessories,Wireless Mouse,100709,C0001,Pirkums,2023-12-06,100709,1.0,163.62,0.0,,0.0,,
+Smart Home,NordPlug,101045,C0027,Pirkums,2023-12-13,101045,1.0,65.06,0.0,,0.0,,
+Accessories,Accessory Bundle,100379,C0001,Pirkums,2023-11-28,100379,1.0,134.06,0.0,,0.0,,
+Electronics,Tablet A,100316,C0002,Pirkums,2023-11-26,100316,1.0,597.79,0.0,,0.0,,
+Electronics,TV Pro,100907,C0005,Pirkums,2023-12-10,100907,1.0,1352.21,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100180,C0006,Pirkums,2023-11-22,100180,1.0,228.54,0.0,,0.0,,
+Accessories,USB-C Cable,101018,C0002,Pirkums,2023-12-12,101018,1.0,30.62,0.0,,0.0,,
+Accessories,USB-C Cable,101088,C0006,Pirkums,2023-12-14,101088,1.0,14.75,0.0,,0.0,,
+Electronics,Tablet A,100515,C0243,Pirkums,2023-12-02,100515,1.0,533.0,0.0,,0.0,,
+Accessories,Laptop Sleeve,100693,C0001,Pirkums,2023-12-06,100693,1.0,53.66,0.0,,0.0,,
+Accessories,Screen Protector,100682,C0223,Pirkums,2023-12-05,100682,1.0,15.0,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,101037,C0003,Pirkums,2023-12-12,101037,1.0,308.13,0.0,,0.0,,
+Accessories,USB-C Cable,100106,C0020,Pirkums,2023-11-19,100106,1.0,29.98,0.0,,0.0,,
+Smart Home,NordLock Pro,100786,C0112,Pirkums,2023-12-07,100786,1.0,245.31,0.0,,0.0,,
+Accessories,USB-C Cable,100915,C0028,Pirkums,2023-12-10,100915,0.0,0.0,0.0,,0.0,,
+Accessories,Screen Protector,100821,C0001,Pirkums,2023-12-08,100821,1.0,6.18,0.0,,0.0,,
+Electronics,TV Pro,100268,C0005,Pirkums,2023-11-25,100268,0.0,0.0,0.0,,0.0,,
+Accessories,Phone Case,101148,C0220,Pirkums,2023-11-27,101148,1.0,124.04,0.0,,0.0,,
+Electronics,Laptop X,100789,C0030,Pirkums,2023-12-07,100789,1.0,1363.0,0.0,,0.0,,
+Accessories,Screen Protector,100967,C0002,Pirkums,2023-12-11,100967,0.0,0.0,0.0,,0.0,,
+Accessories,Screen Protector,100448,C0001,Pirkums,2023-11-30,100448,1.0,26.08,0.0,,0.0,,
+Accessories,Accessory Bundle,100041,C0007,Pirkums,2023-11-16,100041,1.0,96.52,0.0,,0.0,,
+Accessories,Laptop Sleeve,100533,C0034,Pirkums,2023-12-02,100533,1.0,96.9,0.0,,0.0,,
+Accessories,Charger,100301,C0046,Pirkums,2023-11-26,100301,1.0,15.37,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100434,C0005,Pirkums,2023-11-29,100434,1.0,344.0,0.0,,0.0,,
+Smart Home,NordLock Pro,100802,C0183,Pirkums,2023-12-08,100802,1.0,200.86,0.0,,0.0,,
+Smart Home,NordLock Pro,101126,C0001,Pirkums,2023-12-14,101126,1.0,206.17,0.0,,0.0,,
+Electronics,Laptop X,100269,C0070,Pirkums,2023-11-25,100269,0.0,0.0,0.0,,0.0,,
+Electronics,TV Pro,100619,C0001,Pirkums,2023-12-04,100619,1.0,1574.14,0.0,,0.0,,
+Accessories,USB-C Cable,100633,C0040,Pirkums,2023-12-04,100633,1.0,39.0,0.0,,0.0,,
+Accessories,Laptop Sleeve,101029,C0001,Pirkums,2023-12-12,101029,1.0,74.52,0.0,,0.0,,
+Smart Home,NordPlug,101081,C0004,Pirkums,2023-12-13,101081,1.0,21.26,0.0,,0.0,,
+Smart Home,NordLock Pro,100297,C0015,Pirkums,2023-11-26,100297,1.0,248.0,0.0,,0.0,,
+Electronics,Laptop X,101155,C0042,Pirkums,2023-12-08,101155,1.0,1620.72,0.0,,0.0,,
+Smart Home,NordLock Pro,100703,C0001,Pirkums,2023-12-06,100703,1.0,225.82,0.0,,0.0,,
+Electronics,Tablet A,100594,C0147,Pirkums,2023-12-03,100594,1.0,724.89,0.0,,0.0,,
+Electronics,TV Pro,100971,C0002,Pirkums,2023-12-11,100971,1.0,1667.73,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100299,C0018,Pirkums,2023-11-26,100299,1.0,281.5,0.0,,0.0,,
+Smart Home,NordLock Pro,101095,C0002,Pirkums,2023-12-14,101095,1.0,238.51,0.0,,0.0,,
+Electronics,TV Pro,100905,C0311,Pirkums,2023-12-10,100905,1.0,1080.0,0.0,,0.0,,
+Accessories,USB-C Cable,100208,C0002,Pirkums,2023-11-23,100208,1.0,11.04,0.0,,0.0,,
+Smart Home,NordLock Pro,100704,C0010,Pirkums,2023-12-06,100704,1.0,241.0,0.0,,0.0,,
+Accessories,USB-C Cable,100896,C0001,Pirkums,2023-12-10,100896,1.0,18.6,0.0,,0.0,,
+Electronics,Tablet A,101132,C0001,Pirkums,2023-12-14,101132,1.0,589.01,0.0,,0.0,,
+Accessories,Laptop Sleeve,100144,C0001,Pirkums,2023-11-21,100144,1.0,94.08,0.0,,0.0,,
+Accessories,Charger,100251,C0001,Pirkums,2023-11-24,100251,1.0,125.97,0.0,,0.0,,
+Electronics,Laptop X,100514,C0095,Pirkums,2023-12-01,100514,1.0,1623.0,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100978,C0003,Pirkums,2023-12-11,100978,1.0,279.88,0.0,,0.0,,
+Electronics,Tablet A,100824,C0007,Pirkums,2023-12-08,100824,1.0,524.82,0.0,,0.0,,
+Smart Home,NordLock Pro,101082,C0014,Pirkums,2023-12-13,101082,1.0,231.99,0.0,,0.0,,
+Accessories,Phone Case,100717,C0001,Pirkums,2023-12-06,100717,1.0,39.48,0.0,,0.0,,
+Electronics,TV Pro,100732,C0001,Pirkums,2023-12-06,100732,1.0,1144.44,0.0,,0.0,,
+Electronics,Smartphone Z,100164,C0015,Pirkums,2023-11-22,100164,1.0,845.23,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100501,C0002,Pirkums,2023-12-01,100501,1.0,255.15,0.0,,0.0,,
+Smart Home,NordLock Pro,100264,C0316,Pirkums,2023-11-25,100264,1.0,208.11,0.0,,0.0,,
+Electronics,Laptop X,100082,C0001,Pirkums,2023-11-18,100082,1.0,2914.04,0.0,,0.0,,
+Electronics,TV Pro,101142,C0061,Pirkums,2023-11-17,101142,1.0,1046.02,0.0,,0.0,,
+Accessories,Accessory Bundle,100768,C0001,Pirkums,2023-12-07,100768,1.0,55.24,0.0,,0.0,,
+Smart Home,NordLock Pro,100325,C0125,Pirkums,2023-11-27,100325,1.0,220.55,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100473,C0004,Pirkums,2023-11-30,100473,1.0,316.19,0.0,,0.0,,
+Smart Home,NordLock Pro,100564,C0001,Pirkums,2023-12-03,100564,1.0,223.08,0.0,,0.0,,
+Accessories,Charger,100145,C0170,Pirkums,2023-11-21,100145,1.0,60.7,0.0,,0.0,,
+Smart Home,NordLock Pro,100663,C0066,Pirkums,2023-12-05,100663,1.0,200.01,0.0,,0.0,,
+Smart Home,NordLock Pro,100814,C0001,Pirkums,2023-12-08,100814,1.0,181.89,0.0,,0.0,,
+Accessories,Phone Case,100275,C0004,Pirkums,2023-11-25,100275,1.0,39.86,0.0,,0.0,,
+Smart Home,NordLock Pro,100972,C0005,Pirkums,2023-12-11,100972,0.0,0.0,0.0,,0.0,,
+Electronics,Tablet A,100673,C0016,Pirkums,2023-12-05,100673,1.0,507.23,0.0,,0.0,,
+Accessories,USB-C Cable,100793,C0083,Pirkums,2023-12-07,100793,1.0,39.38,0.0,,0.0,,
+Smart Home,NordLock Pro,100752,C0271,Pirkums,2023-12-07,100752,1.0,424.44,0.0,,0.0,,
+Accessories,Wireless Mouse,100730,C0115,Pirkums,2023-12-06,100730,1.0,58.87,0.0,,0.0,,
+Smart Home,NordCam Mini,100609,C0004,Pirkums,2023-12-04,100609,1.0,62.0,0.0,,0.0,,
+Electronics,Tablet A,100825,C0021,Pirkums,2023-12-08,100825,1.0,652.84,0.0,,0.0,,
+Accessories,Charger,100088,C0027,Pirkums,2023-11-18,100088,1.0,20.2,0.0,,0.0,,
+Electronics,Tablet A,100945,C0012,Pirkums,2023-12-11,100945,1.0,1472.84,0.0,,0.0,,
+Electronics,Smartphone Z,100853,C0042,Pirkums,2023-12-09,100853,1.0,1004.0,0.0,,0.0,,
+Electronics,Smartphone Z,100307,C0003,Pirkums,2023-11-26,100307,1.0,912.54,0.0,,0.0,,
+Electronics,TV Pro,100552,C0145,Pirkums,2023-12-02,100552,1.0,1419.0,0.0,,0.0,,
+Electronics,Smartphone Z,100188,C0001,Pirkums,2023-11-22,100188,1.0,851.41,0.0,,0.0,,
+Accessories,Wireless Mouse,100892,C0009,Pirkums,2023-12-10,100892,1.0,25.68,0.0,,0.0,,
+Accessories,Charger,100288,C0003,Pirkums,2023-11-25,100288,1.0,29.37,0.0,,0.0,,
+Smart Home,NordLock Pro,100871,C0075,Pirkums,2023-12-09,100871,1.0,185.47,0.0,,0.0,,
+Electronics,Laptop X,100668,C0030,Pirkums,2023-12-05,100668,1.0,1686.77,0.0,,0.0,,
+Smart Home,NordLock Pro,101001,C0004,Pirkums,2023-12-12,101001,0.0,0.0,0.0,,0.0,,
+Accessories,Screen Protector,101061,C0001,Pirkums,2023-12-13,101061,1.0,16.16,0.0,,0.0,,
+Accessories,Charger,100756,C0001,Pirkums,2023-12-07,100756,1.0,43.27,0.0,,0.0,,
+Accessories,Accessory Bundle,100372,C0005,Pirkums,2023-11-28,100372,1.0,73.4,0.0,,0.0,,
+Electronics,Tablet A,100050,C0003,Pirkums,2023-11-17,100050,1.0,672.1,0.0,,0.0,,
+Electronics,Smartphone Z,100454,C0006,Pirkums,2023-11-30,100454,1.0,1061.74,0.0,,0.0,,
+Smart Home,NordLock Pro,100549,C0001,Pirkums,2023-12-02,100549,1.0,190.1,0.0,,0.0,,
+Accessories,Wireless Mouse,100248,C0001,Pirkums,2023-11-24,100248,1.0,26.62,0.0,,0.0,,
+Electronics,Laptop X,101195,C0002,Pirkums,2023-11-23,101195,1.0,1577.0,0.0,,0.0,,
+Smart Home,NordLock Pro,100398,C0019,Pirkums,2023-11-29,100398,1.0,201.64,0.0,,0.0,,
+Electronics,Tablet A,100865,C0055,Pirkums,2023-12-09,100865,1.0,772.98,0.0,,0.0,,
+Accessories,Wireless Mouse,100601,C0001,Pirkums,2023-12-04,100601,0.0,0.0,0.0,,0.0,,
+Smart Home,NordLock Pro,100662,C0004,Pirkums,2023-12-05,100662,1.0,238.67,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100833,C0027,Pirkums,2023-12-08,100833,1.0,248.37,0.0,,0.0,,
+Accessories,Screen Protector,101124,C0197,Pirkums,2023-12-14,101124,1.0,12.14,0.0,,0.0,,
+Smart Home,NordLock Pro,100838,C0003,Pirkums,2023-12-08,100838,1.0,188.83,0.0,,0.0,,
+Accessories,Accessory Bundle,100034,C0001,Pirkums,2023-11-16,100034,1.0,68.44,0.0,,0.0,,
+Accessories,Screen Protector,100089,C0002,Pirkums,2023-11-18,100089,1.0,12.91,0.0,,0.0,,
+Electronics,Smartphone Z,100357,C0208,Pirkums,2023-11-28,100357,1.0,1034.43,0.0,,0.0,,
+Electronics,Tablet A,100567,C0001,Pirkums,2023-12-03,100567,1.0,631.82,0.0,,0.0,,
+Accessories,Accessory Bundle,100918,C0035,Pirkums,2023-12-10,100918,1.0,98.54,0.0,,0.0,,
+Accessories,Phone Case,100517,C0117,Pirkums,2023-12-02,100517,1.0,33.43,0.0,,0.0,,
+Accessories,Charger,100085,C0020,Pirkums,2023-11-18,100085,1.0,90.86,0.0,,0.0,,
+Electronics,Smartphone Z,100773,C0004,Pirkums,2023-12-07,100773,1.0,893.14,0.0,,0.0,,
+Electronics,TV Pro,100347,C0006,Pirkums,2023-11-27,100347,1.0,1875.32,0.0,,0.0,,
+Electronics,TV Pro,100539,C0008,Pirkums,2023-12-02,100539,1.0,1441.81,0.0,,0.0,,
+Electronics,Laptop X,100132,C0001,Pirkums,2023-11-20,100132,1.0,3224.62,0.0,,0.0,,
+Smart Home,NordLock Pro,100376,C0006,Pirkums,2023-11-28,100376,1.0,224.2,0.0,,0.0,,
+Accessories,Charger,101034,C0214,Pirkums,2023-12-12,101034,1.0,30.72,0.0,,0.0,,
+Accessories,Screen Protector,100616,C0005,Pirkums,2023-12-04,100616,0.0,0.0,0.0,,0.0,,
+Smart Home,NordLock Pro,100822,C0242,Pirkums,2023-12-08,100822,1.0,200.64,0.0,,0.0,,
+Accessories,Charger,100362,C0004,Pirkums,2023-11-28,100362,1.0,87.7,0.0,,0.0,,
+Accessories,Accessory Bundle,100428,C0027,Pirkums,2023-11-29,100428,1.0,69.78,0.0,,0.0,,
+Accessories,Phone Case,101032,C0125,Pirkums,2023-12-12,101032,1.0,76.46,0.0,,0.0,,
+Accessories,Phone Case,100342,C0024,Pirkums,2023-11-27,100342,1.0,73.92,0.0,,0.0,,
+Accessories,Screen Protector,100498,C0013,Pirkums,2023-12-01,100498,1.0,9.2,0.0,,0.0,,
+Smart Home,NordLock Pro,100758,C0057,Pirkums,2023-12-07,100758,1.0,239.23,0.0,,0.0,,
+Accessories,Screen Protector,101020,C0013,Pirkums,2023-12-12,101020,1.0,12.92,0.0,,0.0,,
+Smart Home,NordLock Pro,101146,C0002,Pirkums,2023-12-03,101146,1.0,192.26,0.0,,0.0,,
+Smart Home,NordTherm,100734,C0009,Pirkums,2023-12-06,100734,0.0,0.0,0.0,,0.0,,
+Electronics,TV Pro,100063,C0046,Pirkums,2023-11-17,100063,1.0,1698.27,0.0,,0.0,,
+Accessories,Accessory Bundle,100636,C0008,Pirkums,2023-12-04,100636,1.0,149.68,0.0,,0.0,,
+Accessories,USB-C Cable,100914,C0118,Pirkums,2023-12-10,100914,1.0,14.98,0.0,,0.0,,
+Electronics,TV Pro,100468,C0001,Pirkums,2023-11-30,100468,1.0,958.27,0.0,,0.0,,
+Accessories,Accessory Bundle,100220,C0073,Pirkums,2023-11-24,100220,1.0,89.96,0.0,,0.0,,
+Electronics,Tablet A,100443,C0009,Pirkums,2023-11-30,100443,1.0,487.7,0.0,,0.0,,
+Electronics,Laptop X,100153,C0106,Pirkums,2023-11-21,100153,1.0,1426.23,0.0,,0.0,,
+Smart Home,NordLock Pro,100326,C0019,Pirkums,2023-11-27,100326,1.0,238.66,0.0,,0.0,,
+Accessories,Charger,100308,C0301,Pirkums,2023-11-26,100308,1.0,42.0,0.0,,0.0,,
+Electronics,TV Pro,100859,C0047,Pirkums,2023-12-09,100859,1.0,1295.1,0.0,,0.0,,
+Electronics,Smartphone Z,100613,C0005,Pirkums,2023-12-04,100613,1.0,701.94,0.0,,0.0,,
+Smart Home,NordTherm,100585,C0067,Pirkums,2023-12-03,100585,1.0,84.35,0.0,,0.0,,
+Accessories,Screen Protector,100606,C0003,Pirkums,2023-12-04,100606,1.0,10.0,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100204,C0239,Pirkums,2023-11-23,100204,1.0,204.43,0.0,,0.0,,
+Accessories,Charger,100772,C0001,Pirkums,2023-12-07,100772,1.0,43.23,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100399,C0262,Pirkums,2023-11-29,100399,1.0,186.48,0.0,,0.0,,
+Electronics,Tablet A,100005,C0003,Pirkums,2023-11-15,100005,1.0,553.75,0.0,,0.0,,
+Smart Home,NordLock Pro,101147,C0276,Pirkums,2023-11-24,101147,1.0,205.21,0.0,,0.0,,
+Accessories,Accessory Bundle,100893,C0224,Pirkums,2023-12-10,100893,1.0,47.39,0.0,,0.0,,
+Accessories,USB-C Cable,100900,C0001,Pirkums,2023-12-10,100900,1.0,11.88,0.0,,0.0,,
+Electronics,Laptop X,100130,C0271,Pirkums,2023-11-20,100130,1.0,1394.09,0.0,,0.0,,
+Accessories,USB-C Cable,100701,C0120,Pirkums,2023-12-06,100701,1.0,35.72,0.0,,0.0,,
+Smart Home,NordLock Pro,100845,C0001,Pirkums,2023-12-09,100845,1.0,202.58,0.0,,0.0,,
+Smart Home,NordLock Pro,100994,C0023,Pirkums,2023-12-12,100994,1.0,192.7,0.0,,0.0,,
+Smart Home,NordLock Pro,100458,C0030,Pirkums,2023-11-30,100458,1.0,214.91,0.0,,0.0,,
+Accessories,Phone Case,100072,C0001,Pirkums,2023-11-18,100072,1.0,25.0,0.0,,0.0,,
+Electronics,TV Pro,101053,C0004,Pirkums,2023-12-13,101053,1.0,1346.87,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100672,C0007,Pirkums,2023-12-05,100672,1.0,196.0,0.0,,0.0,,
+Smart Home,NordLock Pro,100656,C0001,Pirkums,2023-12-05,100656,1.0,210.0,0.0,,0.0,,
+Accessories,Accessory Bundle,101164,C0296,Pirkums,2023-11-29,101164,1.0,104.02,0.0,,0.0,,
+Electronics,Smartphone Z,100262,C0033,Pirkums,2023-11-25,100262,1.0,948.32,0.0,,0.0,,
+Accessories,Accessory Bundle,101043,C0002,Pirkums,2023-12-13,101043,1.0,93.98,0.0,,0.0,,
+Accessories,Accessory Bundle,100538,C0007,Pirkums,2023-12-02,100538,1.0,164.9,0.0,,0.0,,
+Accessories,USB-C Cable,100203,C0079,Pirkums,2023-11-23,100203,1.0,11.15,0.0,,0.0,,
+Accessories,USB-C Cable,101152,C0126,Pirkums,2023-11-24,101152,1.0,9.1,0.0,,0.0,,
+Accessories,USB-C Cable,100071,C0035,Pirkums,2023-11-17,100071,1.0,60.0,0.0,,0.0,,
+Electronics,TV Pro,101128,C0283,Pirkums,2023-12-14,101128,1.0,1490.5,0.0,,0.0,,
+Accessories,Accessory Bundle,100954,C0187,Pirkums,2023-12-11,100954,1.0,195.98,0.0,,0.0,,
+Accessories,Phone Case,100128,C0120,Pirkums,2023-11-20,100128,1.0,33.65,0.0,,0.0,,
+Electronics,Smartphone Z,100371,C0013,Pirkums,2023-11-28,100371,1.0,922.19,0.0,,0.0,,
+Electronics,Laptop X,100135,C0098,Pirkums,2023-11-20,100135,1.0,1417.96,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100485,C0060,Pirkums,2023-12-01,100485,1.0,327.51,0.0,,0.0,,
+Smart Home,NordLock Pro,100816,C0031,Pirkums,2023-12-08,100816,1.0,207.28,0.0,,0.0,,
+Accessories,Wireless Mouse,100222,C0070,Pirkums,2023-11-24,100222,1.0,39.86,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,101093,C0001,Pirkums,2023-12-14,101093,1.0,307.32,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,101050,C0012,Pirkums,2023-12-13,101050,1.0,223.42,0.0,,0.0,,
+Electronics,TV Pro,101129,C0001,Pirkums,2023-12-14,101129,1.0,932.28,0.0,,0.0,,
+Electronics,TV Pro,100697,C0001,Pirkums,2023-12-06,100697,1.0,2641.68,0.0,,0.0,,
+Smart Home,NordPlug,100657,C0001,Pirkums,2023-12-05,100657,0.0,0.0,0.0,,0.0,,
+Electronics,Tablet A,100406,C0143,Pirkums,2023-11-29,100406,1.0,349.95,0.0,,0.0,,
+Smart Home,NordTherm,100736,C0002,Pirkums,2023-12-06,100736,1.0,85.29,0.0,,0.0,,
+Accessories,Wireless Mouse,100531,C0004,Pirkums,2023-12-02,100531,1.0,23.82,0.0,,0.0,,
+Smart Home,NordLock Pro,101090,C0002,Pirkums,2023-12-14,101090,1.0,219.32,0.0,,0.0,,
+Electronics,Tablet A,100602,C0007,Pirkums,2023-12-04,100602,1.0,529.46,0.0,,0.0,,
+Electronics,Smartphone Z,100211,C0005,Pirkums,2023-11-23,100211,1.0,988.0,0.0,,0.0,,
+Electronics,Tablet A,100388,C0001,Pirkums,2023-11-28,100388,1.0,1198.54,0.0,,0.0,,
+Accessories,USB-C Cable,101158,C0040,Pirkums,2023-12-04,101158,1.0,39.0,0.0,,0.0,,
+Accessories,Wireless Mouse,100711,C0010,Pirkums,2023-12-06,100711,1.0,29.11,0.0,,0.0,,
+Accessories,Accessory Bundle,100848,C0007,Pirkums,2023-12-09,100848,1.0,166.0,0.0,,0.0,,
+Electronics,Smartphone Z,100263,C0001,Pirkums,2023-11-25,100263,1.0,740.02,0.0,,0.0,,
+Accessories,Charger,100305,C0160,Pirkums,2023-11-26,100305,1.0,51.15,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100283,C0003,Pirkums,2023-11-25,100283,1.0,343.43,0.0,,0.0,,
+Electronics,Smartphone Z,100997,C0001,Pirkums,2023-12-12,100997,1.0,706.88,0.0,,0.0,,
+Smart Home,NordLock Pro,101119,C0064,Pirkums,2023-12-14,101119,1.0,377.94,0.0,,0.0,,
+Accessories,Accessory Bundle,100465,C0081,Pirkums,2023-11-30,100465,1.0,62.27,0.0,,0.0,,
+Accessories,Accessory Bundle,100340,C0059,Pirkums,2023-11-27,100340,1.0,52.18,0.0,,0.0,,
+Accessories,Screen Protector,100337,C0009,Pirkums,2023-11-27,100337,0.0,0.0,0.0,,0.0,,
+Electronics,TV Pro,100156,C0003,Pirkums,2023-11-21,100156,0.0,0.0,0.0,,0.0,,
+Smart Home,NordPlug,100513,C0001,Pirkums,2023-12-01,100513,1.0,18.39,0.0,,0.0,,
+Smart Home,NordLock Pro,100808,C0028,Pirkums,2023-12-08,100808,1.0,193.67,0.0,,0.0,,
+Accessories,USB-C Cable,100646,C0102,Pirkums,2023-12-04,100646,1.0,18.98,0.0,,0.0,,
+Electronics,TV Pro,100540,C0035,Pirkums,2023-12-02,100540,1.0,978.66,0.0,,0.0,,
+Smart Home,NordLock Pro,100074,C0129,Pirkums,2023-11-18,100074,1.0,227.1,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100044,C0003,Pirkums,2023-11-16,100044,1.0,207.57,0.0,,0.0,,
+Accessories,Wireless Mouse,101198,C0013,Pirkums,2023-12-13,101198,1.0,52.94,0.0,,0.0,,
+Accessories,Screen Protector,100776,C0093,Pirkums,2023-12-07,100776,1.0,30.39,0.0,,0.0,,
+Accessories,Phone Case,100801,C0318,Pirkums,2023-12-08,100801,1.0,121.4,0.0,,0.0,,
+Accessories,Screen Protector,100627,C0022,Pirkums,2023-12-04,100627,1.0,8.38,0.0,,0.0,,
+Accessories,USB-C Cable,100795,C0002,Pirkums,2023-12-07,100795,1.0,9.83,0.0,,0.0,,
+Accessories,Charger,100569,C0001,Pirkums,2023-12-03,100569,1.0,28.0,0.0,,0.0,,
+Electronics,Smartphone Z,100254,C0084,Pirkums,2023-11-24,100254,1.0,906.32,0.0,,0.0,,
+Smart Home,NordLock Pro,101003,C0003,Pirkums,2023-12-12,101003,1.0,435.42,0.0,,0.0,,
+Smart Home,NordLock Pro,100097,C0001,Pirkums,2023-11-19,100097,1.0,205.02,0.0,,0.0,,
+Electronics,Tablet A,100279,C0002,Pirkums,2023-11-25,100279,1.0,791.92,0.0,,0.0,,
+Electronics,Laptop X,100710,C0181,Pirkums,2023-12-06,100710,1.0,1439.35,0.0,,0.0,,
+Electronics,TV Pro,100296,C0028,Pirkums,2023-11-26,100296,1.0,1020.82,0.0,,0.0,,
+Accessories,Laptop Sleeve,100723,C0020,Pirkums,2023-12-06,100723,1.0,31.18,0.0,,0.0,,
+Smart Home,NordLock Pro,100346,C0001,Pirkums,2023-11-27,100346,1.0,210.9,0.0,,0.0,,
+Accessories,Accessory Bundle,100655,C0023,Pirkums,2023-12-05,100655,1.0,59.55,0.0,,0.0,,
+Electronics,TV Pro,100099,C0001,Pirkums,2023-11-19,100099,1.0,926.93,0.0,,0.0,,
+Smart Home,NordLock Pro,100470,C0200,Pirkums,2023-11-30,100470,1.0,189.66,0.0,,0.0,,
+Accessories,Charger,100504,C0037,Pirkums,2023-12-01,100504,1.0,42.66,0.0,,0.0,,
+Accessories,Wireless Mouse,100075,C0022,Pirkums,2023-11-18,100075,1.0,88.64,0.0,,0.0,,
+Smart Home,NordCam Mini,100266,C0007,Pirkums,2023-11-25,100266,1.0,94.6,0.0,,0.0,,
+Accessories,Charger,101004,C0030,Pirkums,2023-12-12,101004,1.0,59.4,0.0,,0.0,,
+Accessories,Screen Protector,100131,C0004,Pirkums,2023-11-20,100131,1.0,12.93,0.0,,0.0,,
+Accessories,USB-C Cable,100509,C0015,Pirkums,2023-12-01,100509,1.0,16.14,0.0,,0.0,,
+Accessories,Phone Case,100064,C0012,Pirkums,2023-11-17,100064,1.0,12.0,0.0,,0.0,,
+Electronics,Laptop X,100012,C0005,Pirkums,2023-11-15,100012,1.0,3092.0,0.0,,0.0,,
+Electronics,Smartphone Z,101192,C0003,Pirkums,2023-11-25,101192,1.0,1056.7,0.0,,0.0,,
+Electronics,Tablet A,100356,C0037,Pirkums,2023-11-28,100356,1.0,556.99,0.0,,0.0,,
+Accessories,Laptop Sleeve,100028,C0253,Pirkums,2023-11-16,100028,1.0,29.42,0.0,,0.0,,
+Electronics,Smartphone Z,100923,C0022,Pirkums,2023-12-10,100923,1.0,711.15,0.0,,0.0,,
+Electronics,Tablet A,100766,C0034,Pirkums,2023-12-07,100766,1.0,715.0,0.0,,0.0,,
+Accessories,USB-C Cable,100784,C0019,Pirkums,2023-12-07,100784,1.0,19.73,0.0,,0.0,,
+Accessories,USB-C Cable,100425,C0002,Pirkums,2023-11-29,100425,0.0,0.0,0.0,,0.0,,
+Electronics,TV Pro,100025,C0001,Pirkums,2023-11-16,100025,1.0,929.16,0.0,,0.0,,
+Electronics,TV Pro,100959,C0028,Pirkums,2023-12-11,100959,1.0,1060.75,0.0,,0.0,,
+Electronics,TV Pro,100331,C0058,Pirkums,2023-11-27,100331,1.0,1145.46,0.0,,0.0,,
+Accessories,Laptop Sleeve,101196,C0003,Pirkums,2023-11-29,101196,1.0,73.36,0.0,,0.0,,
+Smart Home,NordLock Pro,100403,C0025,Pirkums,2023-11-29,100403,1.0,190.38,0.0,,0.0,,
+Accessories,Wireless Mouse,100192,C0003,Pirkums,2023-11-23,100192,1.0,56.45,0.0,,0.0,,
+Electronics,Tablet A,100626,C0001,Pirkums,2023-12-04,100626,0.0,0.0,0.0,,0.0,,
+Electronics,Smartphone Z,100651,C0002,Pirkums,2023-12-05,100651,1.0,966.41,0.0,,0.0,,
+Smart Home,NordLock Pro,100129,C0051,Pirkums,2023-11-20,100129,1.0,247.01,0.0,,0.0,,
+Smart Home,NordLock Pro,100678,C0033,Pirkums,2023-12-05,100678,1.0,229.79,0.0,,0.0,,
+Electronics,TV Pro,101133,C0042,Pirkums,2023-12-14,101133,1.0,1610.06,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100169,C0006,Pirkums,2023-11-22,100169,1.0,333.41,0.0,,0.0,,
+Accessories,Charger,100287,C0072,Pirkums,2023-11-25,100287,1.0,17.47,0.0,,0.0,,
+Smart Home,NordLock Pro,100383,C0237,Pirkums,2023-11-28,100383,1.0,417.22,0.0,,0.0,,
+Electronics,TV Pro,100940,C0002,Pirkums,2023-12-11,100940,1.0,1465.79,0.0,,0.0,,
+Accessories,Accessory Bundle,100924,C0087,Pirkums,2023-12-10,100924,1.0,155.24,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,101102,C0002,Pirkums,2023-12-14,101102,1.0,227.69,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100857,C0001,Pirkums,2023-12-09,100857,1.0,150.3,0.0,,0.0,,
+Smart Home,NordLock Pro,101086,C0007,Pirkums,2023-12-14,101086,1.0,220.54,0.0,,0.0,,
+Accessories,USB-C Cable,100536,C0001,Pirkums,2023-12-02,100536,1.0,14.0,0.0,,0.0,,
+Accessories,Laptop Sleeve,100015,C0013,Pirkums,2023-11-15,100015,1.0,28.15,0.0,,0.0,,
+Accessories,Phone Case,100420,C0001,Pirkums,2023-11-29,100420,1.0,73.0,0.0,,0.0,,
+Electronics,Laptop X,100189,C0001,Pirkums,2023-11-22,100189,1.0,3015.08,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,101107,C0003,Pirkums,2023-12-14,101107,1.0,183.96,0.0,,0.0,,
+Smart Home,NordLock Pro,101024,C0003,Pirkums,2023-12-12,101024,1.0,226.2,0.0,,0.0,,
+Electronics,Tablet A,100437,C0008,Pirkums,2023-11-30,100437,1.0,355.2,0.0,,0.0,,
+Accessories,Charger,101025,C0120,Pirkums,2023-12-12,101025,1.0,29.0,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100769,C0050,Pirkums,2023-12-07,100769,1.0,282.69,0.0,,0.0,,
+Accessories,Phone Case,100375,C0009,Pirkums,2023-11-28,100375,1.0,105.24,0.0,,0.0,,
+Accessories,USB-C Cable,100373,C0024,Pirkums,2023-11-28,100373,1.0,17.66,0.0,,0.0,,
+Smart Home,NordLock Pro,100591,C0017,Pirkums,2023-12-03,100591,1.0,239.52,0.0,,0.0,,
+Accessories,Charger,100675,C0002,Pirkums,2023-12-05,100675,1.0,46.6,0.0,,0.0,,
+Accessories,Screen Protector,100417,C0078,Pirkums,2023-11-29,100417,1.0,6.53,0.0,,0.0,,
+Smart Home,NordLock Pro,100195,C0037,Pirkums,2023-11-23,100195,1.0,181.85,0.0,,0.0,,
+Accessories,Screen Protector,100450,C0002,Pirkums,2023-11-30,100450,1.0,23.14,0.0,,0.0,,
+Smart Home,NordLock Pro,100810,C0002,Pirkums,2023-12-08,100810,1.0,180.92,0.0,,0.0,,
+Accessories,USB-C Cable,100775,C0001,Pirkums,2023-12-07,100775,1.0,13.71,0.0,,0.0,,
+Smart Home,NordLock Pro,100962,C0006,Pirkums,2023-12-11,100962,1.0,190.08,0.0,,0.0,,
+Smart Home,NordLock Pro,101039,C0001,Pirkums,2023-12-12,101039,1.0,219.18,0.0,,0.0,,
+Accessories,Laptop Sleeve,100408,C0005,Pirkums,2023-11-29,100408,1.0,133.56,0.0,,0.0,,
+Smart Home,NordLock Pro,100397,C0007,Pirkums,2023-11-29,100397,0.0,0.0,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100615,C0011,Pirkums,2023-12-04,100615,1.0,262.06,0.0,,0.0,,
+Smart Home,NordLock Pro,100963,C0024,Pirkums,2023-12-11,100963,1.0,206.0,0.0,,0.0,,
+Accessories,Phone Case,100749,C0256,Pirkums,2023-12-07,100749,1.0,58.04,0.0,,0.0,,
+Smart Home,NordLock Pro,100863,C0011,Pirkums,2023-12-09,100863,1.0,192.18,0.0,,0.0,,
+Electronics,Tablet A,100193,C0010,Pirkums,2023-11-23,100193,1.0,752.45,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100150,C0002,Pirkums,2023-11-21,100150,1.0,227.04,0.0,,0.0,,
+Electronics,Tablet A,100688,C0006,Pirkums,2023-12-05,100688,1.0,644.02,0.0,,0.0,,
+Electronics,Tablet A,100791,C0002,Pirkums,2023-12-07,100791,1.0,636.8,0.0,,0.0,,
+Electronics,Smartphone Z,100740,C0047,Pirkums,2023-12-07,100740,1.0,712.48,0.0,,0.0,,
+Accessories,Phone Case,100300,C0009,Pirkums,2023-11-26,100300,1.0,56.01,0.0,,0.0,,
+Electronics,Tablet A,100708,C0003,Pirkums,2023-12-06,100708,1.0,612.79,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100950,C0258,Pirkums,2023-12-11,100950,1.0,200.27,0.0,,0.0,,
+Smart Home,NordPlug,100241,C0065,Pirkums,2023-11-24,100241,1.0,32.73,0.0,,0.0,,
+Electronics,Tablet A,100200,C0063,Pirkums,2023-11-23,100200,1.0,714.86,0.0,,0.0,,
+Electronics,TV Pro,100046,C0009,Pirkums,2023-11-17,100046,1.0,1312.23,0.0,,0.0,,
+Smart Home,NordLock Pro,100713,C0030,Pirkums,2023-12-06,100713,1.0,239.0,0.0,,0.0,,
+Accessories,Wireless Mouse,100588,C0016,Pirkums,2023-12-03,100588,1.0,40.0,0.0,,0.0,,
+Accessories,Wireless Mouse,100138,C0001,Pirkums,2023-11-20,100138,1.0,59.52,0.0,,0.0,,
+Electronics,Laptop X,101099,C0008,Pirkums,2023-12-14,101099,0.0,0.0,0.0,,0.0,,
+Accessories,Screen Protector,100534,C0018,Pirkums,2023-12-02,100534,1.0,14.1,0.0,,0.0,,
+Smart Home,NordLock Pro,100661,C0029,Pirkums,2023-12-05,100661,1.0,494.0,0.0,,0.0,,
+Accessories,Charger,100781,C0003,Pirkums,2023-12-07,100781,1.0,73.24,0.0,,0.0,,
+Accessories,Screen Protector,100665,C0004,Pirkums,2023-12-05,100665,1.0,5.76,0.0,,0.0,,
+Smart Home,NordLock Pro,101120,C0001,Pirkums,2023-12-14,101120,1.0,226.0,0.0,,0.0,,
+Accessories,Charger,100382,C0147,Pirkums,2023-11-28,100382,1.0,79.06,0.0,,0.0,,
+Accessories,Phone Case,100642,C0022,Pirkums,2023-12-04,100642,1.0,58.17,0.0,,0.0,,
+Accessories,Wireless Mouse,101182,C0303,Pirkums,2023-11-30,101182,1.0,23.0,0.0,,0.0,,
+Smart Home,NordLock Pro,100449,C0003,Pirkums,2023-11-30,100449,1.0,239.22,0.0,,0.0,,
+Accessories,Laptop Sleeve,100511,C0001,Pirkums,2023-12-01,100511,1.0,84.02,0.0,,0.0,,
+Accessories,USB-C Cable,100424,C0006,Pirkums,2023-11-29,100424,1.0,8.8,0.0,,0.0,,
+Accessories,Phone Case,100007,C0003,Pirkums,2023-11-15,100007,1.0,28.53,0.0,,0.0,,
+Electronics,TV Pro,100098,C0019,Pirkums,2023-11-19,100098,1.0,1266.38,0.0,,0.0,,
+Electronics,Tablet A,100411,C0065,Pirkums,2023-11-29,100411,0.0,0.0,0.0,,0.0,,
+Electronics,Tablet A,100159,C0012,Pirkums,2023-11-21,100159,1.0,394.06,0.0,,0.0,,
+Electronics,TV Pro,100919,C0001,Pirkums,2023-12-10,100919,1.0,970.6,0.0,,0.0,,
+Accessories,Screen Protector,100653,C0020,Pirkums,2023-12-05,100653,1.0,18.74,0.0,,0.0,,
+Electronics,Tablet A,100033,C0007,Pirkums,2023-11-16,100033,1.0,615.0,0.0,,0.0,,
+Smart Home,NordPlug,100799,C0011,Pirkums,2023-12-08,100799,1.0,24.63,0.0,,0.0,,
+Electronics,Tablet A,100760,C0002,Pirkums,2023-12-07,100760,1.0,520.14,0.0,,0.0,,
+Accessories,Charger,100522,C0003,Pirkums,2023-12-02,100522,1.0,39.36,0.0,,0.0,,
+Electronics,Smartphone Z,100335,C0040,Pirkums,2023-11-27,100335,1.0,1004.81,0.0,,0.0,,
+Accessories,Accessory Bundle,100491,C0001,Pirkums,2023-12-01,100491,1.0,90.98,0.0,,0.0,,
+Electronics,Smartphone Z,100259,C0013,Pirkums,2023-11-24,100259,1.0,718.54,0.0,,0.0,,
+Accessories,Laptop Sleeve,100172,C0007,Pirkums,2023-11-22,100172,1.0,39.84,0.0,,0.0,,
+Accessories,Laptop Sleeve,101108,C0024,Pirkums,2023-12-14,101108,0.0,0.0,0.0,,0.0,,
+Electronics,TV Pro,100548,C0001,Pirkums,2023-12-02,100548,1.0,1184.65,0.0,,0.0,,
+Accessories,Laptop Sleeve,100237,C0301,Pirkums,2023-11-24,100237,1.0,38.99,0.0,,0.0,,
+Accessories,Laptop Sleeve,100385,C0015,Pirkums,2023-11-28,100385,1.0,72.0,0.0,,0.0,,
+Accessories,Charger,100659,C0008,Pirkums,2023-12-05,100659,1.0,40.01,0.0,,0.0,,
+Accessories,Charger,100024,C0002,Pirkums,2023-11-16,100024,1.0,25.01,0.0,,0.0,,
+Electronics,Laptop X,100809,C0158,Pirkums,2023-12-08,100809,1.0,1730.99,0.0,,0.0,,
+Electronics,Laptop X,101012,C0001,Pirkums,2023-12-12,101012,0.0,0.0,0.0,,0.0,,
+Electronics,TV Pro,100885,C0010,Pirkums,2023-12-09,100885,1.0,947.14,0.0,,0.0,,
+Accessories,USB-C Cable,100546,C0079,Pirkums,2023-12-02,100546,1.0,9.98,0.0,,0.0,,
+Accessories,Laptop Sleeve,100641,C0015,Pirkums,2023-12-04,100641,1.0,101.58,0.0,,0.0,,
+Electronics,TV Pro,100478,C0003,Pirkums,2023-11-30,100478,1.0,1393.62,0.0,,0.0,,
+Accessories,Charger,101178,C0001,Pirkums,2023-12-13,101178,1.0,92.24,0.0,,0.0,,
+Electronics,Laptop X,100680,C0001,Pirkums,2023-12-05,100680,1.0,1719.0,0.0,,0.0,,
+Accessories,Laptop Sleeve,100830,C0016,Pirkums,2023-12-08,100830,1.0,39.0,0.0,,0.0,,
+Accessories,Accessory Bundle,100154,C0014,Pirkums,2023-11-21,100154,1.0,46.0,0.0,,0.0,,
+Accessories,Laptop Sleeve,100123,C0314,Pirkums,2023-11-20,100123,1.0,33.17,0.0,,0.0,,
+Electronics,TV Pro,100698,C0001,Pirkums,2023-12-06,100698,1.0,1205.0,0.0,,0.0,,
+Smart Home,NordPlug,100121,C0113,Pirkums,2023-11-19,100121,1.0,46.72,0.0,,0.0,,
+Electronics,TV Pro,100904,C0149,Pirkums,2023-12-10,100904,1.0,1184.42,0.0,,0.0,,
+Accessories,Laptop Sleeve,100464,C0001,Pirkums,2023-11-30,100464,1.0,40.0,0.0,,0.0,,
+Electronics,TV Pro,101121,C0067,Pirkums,2023-12-14,101121,1.0,928.65,0.0,,0.0,,
+Accessories,Wireless Mouse,100628,C0187,Pirkums,2023-12-04,100628,1.0,19.96,0.0,,0.0,,
+Smart Home,NordCam Mini,101075,C0002,Pirkums,2023-12-13,101075,1.0,62.13,0.0,,0.0,,
+Electronics,Tablet A,100985,C0086,Pirkums,2023-12-11,100985,1.0,783.57,0.0,,0.0,,
+Accessories,USB-C Cable,100520,C0021,Pirkums,2023-12-02,100520,1.0,10.0,0.0,,0.0,,
+Accessories,Accessory Bundle,100951,C0054,Pirkums,2023-12-11,100951,1.0,193.74,0.0,,0.0,,
+Accessories,Phone Case,100966,C0035,Pirkums,2023-12-11,100966,1.0,16.3,0.0,,0.0,,
+Electronics,Tablet A,101177,C0037,Pirkums,2023-11-28,101177,1.0,556.99,0.0,,0.0,,
+Accessories,Screen Protector,100587,C0001,Pirkums,2023-12-03,100587,1.0,20.28,0.0,,0.0,,
+Accessories,Charger,101046,C0273,Pirkums,2023-12-13,101046,1.0,34.08,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100787,C0003,Pirkums,2023-12-07,100787,0.0,0.0,0.0,,0.0,,
+Electronics,Smartphone Z,100523,C0025,Pirkums,2023-12-02,100523,1.0,940.92,0.0,,0.0,,
+Accessories,Wireless Mouse,100358,C0001,Pirkums,2023-11-28,100358,1.0,56.52,0.0,,0.0,,
+Smart Home,NordLock Pro,100949,C0046,Pirkums,2023-12-11,100949,1.0,204.69,0.0,,0.0,,
+Smart Home,NordLock Pro,101041,C0002,Pirkums,2023-12-13,101041,1.0,219.45,0.0,,0.0,,
+Electronics,Smartphone Z,100151,C0002,Pirkums,2023-11-21,100151,1.0,752.21,0.0,,0.0,,
+Electronics,Tablet A,100529,C0017,Pirkums,2023-12-02,100529,1.0,326.0,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100181,C0001,Pirkums,2023-11-22,100181,0.0,0.0,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100292,C0082,Pirkums,2023-11-25,100292,1.0,516.38,0.0,,0.0,,
+Smart Home,NordLock Pro,100650,C0054,Pirkums,2023-12-05,100650,1.0,213.11,0.0,,0.0,,
+Smart Home,NordLock Pro,100867,C0029,Pirkums,2023-12-09,100867,1.0,209.05,0.0,,0.0,,
+Accessories,Laptop Sleeve,100175,C0002,Pirkums,2023-11-22,100175,1.0,27.74,0.0,,0.0,,
+Accessories,Laptop Sleeve,100743,C0097,Pirkums,2023-12-07,100743,1.0,20.81,0.0,,0.0,,
+Smart Home,NordLock Pro,100258,C0099,Pirkums,2023-11-24,100258,1.0,214.74,0.0,,0.0,,
+Electronics,Laptop X,100692,C0206,Pirkums,2023-12-06,100692,1.0,1379.55,0.0,,0.0,,
+Accessories,USB-C Cable,100862,C0003,Pirkums,2023-12-09,100862,1.0,17.87,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100022,C0003,Pirkums,2023-11-16,100022,1.0,176.57,0.0,,0.0,,
+Accessories,USB-C Cable,101013,C0001,Pirkums,2023-12-12,101013,1.0,39.0,0.0,,0.0,,
+Smart Home,NordTherm,101149,C0009,Pirkums,2023-12-06,101149,0.0,0.0,0.0,,0.0,,
+Smart Home,NordLock Pro,100783,C0211,Pirkums,2023-12-07,100783,0.0,0.0,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100482,C0007,Pirkums,2023-11-30,100482,1.0,176.13,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100475,C0222,Pirkums,2023-11-30,100475,1.0,254.73,0.0,,0.0,,
+Accessories,Laptop Sleeve,100804,C0006,Pirkums,2023-12-08,100804,1.0,89.49,0.0,,0.0,,
+Accessories,Accessory Bundle,100119,C0001,Pirkums,2023-11-19,100119,1.0,54.0,0.0,,0.0,,
+Electronics,Laptop X,100179,C0004,Pirkums,2023-11-22,100179,1.0,3510.64,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,101159,C0003,Pirkums,2023-12-12,101159,1.0,308.13,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100338,C0003,Pirkums,2023-11-27,100338,1.0,321.06,0.0,,0.0,,
+Accessories,Accessory Bundle,101019,C0002,Pirkums,2023-12-12,101019,1.0,150.0,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100298,C0006,Pirkums,2023-11-26,100298,1.0,236.41,0.0,,0.0,,
+Smart Home,NordLock Pro,101200,C0024,Pirkums,2023-12-11,101200,1.0,206.0,0.0,,0.0,,
+Accessories,Accessory Bundle,101118,C0001,Pirkums,2023-12-14,101118,1.0,157.52,0.0,,0.0,,
+Electronics,Smartphone Z,100110,C0001,Pirkums,2023-11-19,100110,1.0,1007.22,0.0,,0.0,,
+Accessories,Screen Protector,100414,C0001,Pirkums,2023-11-29,100414,1.0,24.48,0.0,,0.0,,
+Smart Home,NordLock Pro,101111,C0002,Pirkums,2023-12-14,101111,1.0,227.0,0.0,,0.0,,
+Smart Home,NordLock Pro,100543,C0270,Pirkums,2023-12-02,100543,1.0,190.15,0.0,,0.0,,
+Electronics,Smartphone Z,100888,C0001,Pirkums,2023-12-09,100888,1.0,897.04,0.0,,0.0,,
+Smart Home,NordCam Mini,100306,C0012,Pirkums,2023-11-26,100306,1.0,150.0,0.0,,0.0,,
+Electronics,Laptop X,100968,C0106,Pirkums,2023-12-11,100968,1.0,1406.83,0.0,,0.0,,
+Smart Home,NordPlug,100921,C0002,Pirkums,2023-12-10,100921,1.0,16.05,0.0,,0.0,,
+Smart Home,NordTherm,100021,C0006,Pirkums,2023-11-15,100021,1.0,138.07,0.0,,0.0,,
+Electronics,Tablet A,100981,C0014,Pirkums,2023-12-11,100981,1.0,543.89,0.0,,0.0,,
+Smart Home,NordLock Pro,100671,C0010,Pirkums,2023-12-05,100671,1.0,228.29,0.0,,0.0,,
+Accessories,Laptop Sleeve,101130,C0002,Pirkums,2023-12-14,101130,1.0,19.0,0.0,,0.0,,
+Accessories,Laptop Sleeve,100102,C0010,Pirkums,2023-11-19,100102,1.0,24.31,0.0,,0.0,,
+Smart Home,NordLock Pro,100140,C0199,Pirkums,2023-11-21,100140,1.0,222.11,0.0,,0.0,,
+Electronics,TV Pro,100224,C0001,Pirkums,2023-11-24,100224,1.0,1442.67,0.0,,0.0,,
+Accessories,Charger,100922,C0053,Pirkums,2023-12-10,100922,1.0,107.82,0.0,,0.0,,
+Smart Home,NordLock Pro,100553,C0019,Pirkums,2023-12-02,100553,1.0,188.09,0.0,,0.0,,
+Electronics,TV Pro,100394,C0016,Pirkums,2023-11-28,100394,1.0,1256.68,0.0,,0.0,,
+Electronics,Smartphone Z,100461,C0076,Pirkums,2023-11-30,100461,1.0,1978.48,0.0,,0.0,,
+Accessories,Accessory Bundle,100856,C0001,Pirkums,2023-12-09,100856,1.0,40.96,0.0,,0.0,,
+Smart Home,NordLock Pro,100720,C0002,Pirkums,2023-12-06,100720,0.0,0.0,0.0,,0.0,,
+Electronics,Laptop X,100206,C0002,Pirkums,2023-11-23,100206,1.0,1577.0,0.0,,0.0,,
+Electronics,Tablet A,100912,C0001,Pirkums,2023-12-10,100912,1.0,342.14,0.0,,0.0,,
+Accessories,USB-C Cable,100589,C0320,Pirkums,2023-12-03,100589,1.0,12.34,0.0,,0.0,,
+Accessories,Phone Case,100038,C0002,Pirkums,2023-11-16,100038,1.0,25.76,0.0,,0.0,,
+Accessories,Laptop Sleeve,101017,C0002,Pirkums,2023-12-12,101017,0.0,0.0,0.0,,0.0,,
+Smart Home,NordLock Pro,100361,C0004,Pirkums,2023-11-28,100361,1.0,246.71,0.0,,0.0,,
+Accessories,Accessory Bundle,101069,C0004,Pirkums,2023-12-13,101069,1.0,82.41,0.0,,0.0,,
+Electronics,Smartphone Z,100574,C0071,Pirkums,2023-12-03,100574,1.0,819.94,0.0,,0.0,,
+Electronics,TV Pro,101089,C0107,Pirkums,2023-12-14,101089,1.0,1209.6,0.0,,0.0,,
+Accessories,Charger,100596,C0158,Pirkums,2023-12-04,100596,1.0,19.56,0.0,,0.0,,
+Accessories,Accessory Bundle,100125,C0001,Pirkums,2023-11-20,100125,1.0,105.0,0.0,,0.0,,
+Smart Home,NordCam Mini,100624,C0001,Pirkums,2023-12-04,100624,1.0,91.0,0.0,,0.0,,
+Accessories,Accessory Bundle,100396,C0296,Pirkums,2023-11-29,100396,1.0,104.02,0.0,,0.0,,
+Smart Home,NordLock Pro,100897,C0110,Pirkums,2023-12-10,100897,1.0,245.24,0.0,,0.0,,
+Smart Home,NordTherm,100185,C0001,Pirkums,2023-11-22,100185,1.0,127.55,0.0,,0.0,,
+Accessories,Charger,100056,C0014,Pirkums,2023-11-17,100056,1.0,47.64,0.0,,0.0,,
+Electronics,TV Pro,100882,C0003,Pirkums,2023-12-09,100882,1.0,1195.36,0.0,,0.0,,
+Smart Home,NordLock Pro,101027,C0001,Pirkums,2023-12-12,101027,1.0,244.0,0.0,,0.0,,
+Accessories,Laptop Sleeve,101112,C0001,Pirkums,2023-12-14,101112,1.0,23.93,0.0,,0.0,,
+Accessories,USB-C Cable,100166,C0203,Pirkums,2023-11-22,100166,1.0,48.9,0.0,,0.0,,
+Smart Home,NordLock Pro,101014,C0291,Pirkums,2023-12-12,101014,1.0,400.0,0.0,,0.0,,
+Electronics,Smartphone Z,100116,C0009,Pirkums,2023-11-19,100116,1.0,1065.43,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100311,C0191,Pirkums,2023-11-26,100311,1.0,318.0,0.0,,0.0,,
+Electronics,TV Pro,100909,C0080,Pirkums,2023-12-10,100909,1.0,1355.85,0.0,,0.0,,
+Smart Home,NordLock Pro,100476,C0016,Pirkums,2023-11-30,100476,1.0,223.28,0.0,,0.0,,
+Accessories,Screen Protector,100421,C0003,Pirkums,2023-11-29,100421,1.0,14.39,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100199,C0003,Pirkums,2023-11-23,100199,1.0,234.0,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100555,C0038,Pirkums,2023-12-02,100555,1.0,246.91,0.0,,0.0,,
+Accessories,Screen Protector,101174,C0008,Pirkums,2023-11-29,101174,1.0,25.23,0.0,,0.0,,
+Electronics,Smartphone Z,100219,C0249,Pirkums,2023-11-23,100219,1.0,903.0,0.0,,0.0,,
+Accessories,Screen Protector,100212,C0014,Pirkums,2023-11-23,100212,1.0,12.22,0.0,,0.0,,
+Electronics,Laptop X,100635,C0003,Pirkums,2023-12-04,100635,1.0,1648.66,0.0,,0.0,,
+Accessories,Wireless Mouse,100840,C0004,Pirkums,2023-12-08,100840,1.0,18.18,0.0,,0.0,,
+Electronics,Laptop X,100727,C0050,Pirkums,2023-12-06,100727,1.0,1588.34,0.0,,0.0,,
+Accessories,Accessory Bundle,100055,C0002,Pirkums,2023-11-17,100055,0.0,0.0,0.0,,0.0,,
+Smart Home,NordLock Pro,100532,C0078,Pirkums,2023-12-02,100532,0.0,0.0,0.0,,0.0,,
+Smart Home,NordLock Pro,100815,C0282,Pirkums,2023-12-08,100815,1.0,210.2,0.0,,0.0,,
+Accessories,Phone Case,100649,C0300,Pirkums,2023-12-05,100649,1.0,16.63,0.0,,0.0,,
+Accessories,Phone Case,100908,C0021,Pirkums,2023-12-10,100908,1.0,17.63,0.0,,0.0,,
+Electronics,Tablet A,100571,C0023,Pirkums,2023-12-03,100571,1.0,740.5,0.0,,0.0,,
+Accessories,Wireless Mouse,100927,C0062,Pirkums,2023-12-10,100927,1.0,32.09,0.0,,0.0,,
+Smart Home,NordLock Pro,100330,C0006,Pirkums,2023-11-27,100330,1.0,180.97,0.0,,0.0,,
+Accessories,Charger,100493,C0260,Pirkums,2023-12-01,100493,1.0,72.92,0.0,,0.0,,
+Electronics,Smartphone Z,100691,C0003,Pirkums,2023-12-06,100691,1.0,901.62,0.0,,0.0,,
+Accessories,Phone Case,100751,C0001,Pirkums,2023-12-07,100751,1.0,13.03,0.0,,0.0,,
+Accessories,Accessory Bundle,100832,C0051,Pirkums,2023-12-08,100832,1.0,40.78,0.0,,0.0,,
+Electronics,Smartphone Z,100148,C0001,Pirkums,2023-11-21,100148,0.0,0.0,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100255,C0034,Pirkums,2023-11-24,100255,1.0,264.94,0.0,,0.0,,
+Smart Home,NordLock Pro,100829,C0013,Pirkums,2023-12-08,100829,1.0,209.14,0.0,,0.0,,
+Electronics,Laptop X,100566,C0064,Pirkums,2023-12-03,100566,1.0,1695.77,0.0,,0.0,,
+Electronics,TV Pro,100393,C0238,Pirkums,2023-11-28,100393,1.0,1338.77,0.0,,0.0,,
+Smart Home,NordCam Mini,100836,C0181,Pirkums,2023-12-08,100836,1.0,53.95,0.0,,0.0,,
+Electronics,Laptop X,101051,C0002,Pirkums,2023-12-13,101051,1.0,1696.76,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100231,C0001,Pirkums,2023-11-24,100231,1.0,364.34,0.0,,0.0,,
+Electronics,TV Pro,100147,C0006,Pirkums,2023-11-21,100147,1.0,1399.86,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,101153,C0004,Pirkums,2023-11-30,101153,1.0,316.19,0.0,,0.0,,
+Accessories,USB-C Cable,100168,C0021,Pirkums,2023-11-22,100168,1.0,7.78,0.0,,0.0,,
+Electronics,Smartphone Z,101185,C0033,Pirkums,2023-11-25,101185,1.0,948.32,0.0,,0.0,,
+Electronics,Smartphone Z,100902,C0004,Pirkums,2023-12-10,100902,1.0,1084.69,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100599,C0001,Pirkums,2023-12-04,100599,1.0,308.58,0.0,,0.0,,
+Smart Home,NordLock Pro,101055,C0002,Pirkums,2023-12-13,101055,1.0,246.13,0.0,,0.0,,
+Electronics,TV Pro,101011,C0002,Pirkums,2023-12-12,101011,1.0,1098.61,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100557,C0003,Pirkums,2023-12-03,100557,1.0,186.46,0.0,,0.0,,
+Accessories,Laptop Sleeve,100687,C0006,Pirkums,2023-12-05,100687,1.0,66.58,0.0,,0.0,,
+Smart Home,NordCam Mini,100302,C0057,Pirkums,2023-11-26,100302,0.0,0.0,0.0,,0.0,,
+Accessories,Laptop Sleeve,100400,C0003,Pirkums,2023-11-29,100400,1.0,73.36,0.0,,0.0,,
+Accessories,Charger,100664,C0012,Pirkums,2023-12-05,100664,1.0,47.42,0.0,,0.0,,
+Accessories,Phone Case,100817,C0002,Pirkums,2023-12-08,100817,1.0,33.46,0.0,,0.0,,
+Electronics,Tablet A,100652,C0011,Pirkums,2023-12-05,100652,1.0,314.93,0.0,,0.0,,
+Accessories,Screen Protector,100163,C0004,Pirkums,2023-11-22,100163,1.0,20.16,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100469,C0001,Pirkums,2023-11-30,100469,1.0,260.09,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100762,C0009,Pirkums,2023-12-07,100762,1.0,225.04,0.0,,0.0,,
+Accessories,Wireless Mouse,100598,C0070,Pirkums,2023-12-04,100598,1.0,22.02,0.0,,0.0,,
+Smart Home,NordLock Pro,101044,C0001,Pirkums,2023-12-13,101044,1.0,185.8,0.0,,0.0,,
+Accessories,Phone Case,100348,C0220,Pirkums,2023-11-27,100348,1.0,124.04,0.0,,0.0,,
+Smart Home,NordLock Pro,100572,C0002,Pirkums,2023-12-03,100572,1.0,192.26,0.0,,0.0,,
+Smart Home,NordCam Mini,100281,C0017,Pirkums,2023-11-25,100281,1.0,91.1,0.0,,0.0,,
+Accessories,USB-C Cable,100899,C0001,Pirkums,2023-12-10,100899,1.0,8.25,0.0,,0.0,,
+Smart Home,NordLock Pro,101070,C0023,Pirkums,2023-12-13,101070,1.0,216.4,0.0,,0.0,,
+Accessories,Charger,100716,C0036,Pirkums,2023-12-06,100716,1.0,178.16,0.0,,0.0,,
+Accessories,Charger,100010,C0001,Pirkums,2023-11-15,100010,1.0,97.71,0.0,,0.0,,
+Electronics,Smartphone Z,100764,C0006,Pirkums,2023-12-07,100764,1.0,998.04,0.0,,0.0,,
+Electronics,Laptop X,100271,C0008,Pirkums,2023-11-25,100271,1.0,1718.34,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100984,C0124,Pirkums,2023-12-11,100984,1.0,247.73,0.0,,0.0,,
+Electronics,Smartphone Z,100495,C0004,Pirkums,2023-12-01,100495,1.0,795.93,0.0,,0.0,,
+Electronics,Tablet A,101022,C0076,Pirkums,2023-12-12,101022,1.0,565.36,0.0,,0.0,,
+Electronics,Tablet A,100286,C0007,Pirkums,2023-11-25,100286,1.0,732.66,0.0,,0.0,,
+Accessories,Laptop Sleeve,100542,C0077,Pirkums,2023-12-02,100542,0.0,0.0,0.0,,0.0,,
+Smart Home,NordLock Pro,100977,C0017,Pirkums,2023-12-11,100977,1.0,183.0,0.0,,0.0,,
+Accessories,Accessory Bundle,100445,C0001,Pirkums,2023-11-30,100445,1.0,34.98,0.0,,0.0,,
+Accessories,Laptop Sleeve,101180,C0015,Pirkums,2023-12-04,101180,1.0,101.58,0.0,,0.0,,
+Accessories,Laptop Sleeve,100933,C0003,Pirkums,2023-12-11,100933,1.0,123.54,0.0,,0.0,,
+Smart Home,NordLock Pro,101073,C0015,Pirkums,2023-12-13,101073,1.0,214.13,0.0,,0.0,,
+Accessories,Charger,100100,C0143,Pirkums,2023-11-19,100100,1.0,21.14,0.0,,0.0,,
+Accessories,Laptop Sleeve,100847,C0136,Pirkums,2023-12-09,100847,1.0,43.74,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100496,C0032,Pirkums,2023-12-01,100496,1.0,282.0,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100433,C0027,Pirkums,2023-11-29,100433,1.0,306.26,0.0,,0.0,,
+Accessories,USB-C Cable,100143,C0002,Pirkums,2023-11-21,100143,1.0,7.06,0.0,,0.0,,
+Smart Home,NordLock Pro,101134,C0002,Pirkums,2023-12-14,101134,1.0,401.18,0.0,,0.0,,
+Smart Home,NordPlug,101197,C0065,Pirkums,2023-11-24,101197,1.0,32.73,0.0,,0.0,,
+Electronics,Tablet A,100167,C0001,Pirkums,2023-11-22,100167,1.0,499.07,0.0,,0.0,,
+Electronics,TV Pro,100162,C0081,Pirkums,2023-11-22,100162,1.0,1615.87,0.0,,0.0,,
+Smart Home,NordLock Pro,100643,C0005,Pirkums,2023-12-04,100643,1.0,244.97,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100137,C0001,Pirkums,2023-11-20,100137,1.0,521.68,0.0,,0.0,,
+Accessories,Laptop Sleeve,100878,C0001,Pirkums,2023-12-09,100878,1.0,36.99,0.0,,0.0,,
+Accessories,Charger,100017,C0003,Pirkums,2023-11-15,100017,1.0,26.91,0.0,,0.0,,
+Electronics,Tablet A,100114,C0148,Pirkums,2023-11-19,100114,1.0,457.81,0.0,,0.0,,
+Accessories,Charger,100008,C0001,Pirkums,2023-11-15,100008,1.0,109.35,0.0,,0.0,,
+Electronics,Smartphone Z,100196,C0001,Pirkums,2023-11-23,100196,1.0,1016.16,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100866,C0102,Pirkums,2023-12-09,100866,1.0,233.49,0.0,,0.0,,
+Smart Home,NordLock Pro,100174,C0001,Pirkums,2023-11-22,100174,1.0,215.47,0.0,,0.0,,
+Accessories,Accessory Bundle,100447,C0001,Pirkums,2023-11-30,100447,1.0,60.0,0.0,,0.0,,
+Accessories,Accessory Bundle,100101,C0001,Pirkums,2023-11-19,100101,1.0,49.17,0.0,,0.0,,
+Smart Home,NordTherm,101092,C0244,Pirkums,2023-12-14,101092,1.0,83.17,0.0,,0.0,,
+Accessories,Screen Protector,100580,C0092,Pirkums,2023-12-03,100580,1.0,14.14,0.0,,0.0,,
+Accessories,Charger,100474,C0002,Pirkums,2023-11-30,100474,1.0,34.74,0.0,,0.0,,
+Electronics,Laptop X,100205,C0024,Pirkums,2023-11-23,100205,1.0,1339.22,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100581,C0027,Pirkums,2023-12-03,100581,1.0,697.78,0.0,,0.0,,
+Electronics,Smartphone Z,100157,C0027,Pirkums,2023-11-21,100157,1.0,1574.38,0.0,,0.0,,
+Smart Home,NordLock Pro,100894,C0002,Pirkums,2023-12-10,100894,1.0,221.02,0.0,,0.0,,
+Smart Home,NordLock Pro,101040,C0015,Pirkums,2023-12-12,101040,1.0,195.56,0.0,,0.0,,
+Smart Home,NordLock Pro,100486,C0007,Pirkums,2023-12-01,100486,1.0,474.0,0.0,,0.0,,
+Smart Home,NordLock Pro,100645,C0076,Pirkums,2023-12-04,100645,1.0,200.03,0.0,,0.0,,
+Smart Home,NordLock Pro,101140,C0042,Pirkums,2023-12-04,101140,1.0,447.34,0.0,,0.0,,
+Accessories,Phone Case,100712,C0007,Pirkums,2023-12-06,100712,1.0,49.5,0.0,,0.0,,
+Smart Home,NordCam Mini,100928,C0002,Pirkums,2023-12-10,100928,1.0,59.35,0.0,,0.0,,
+Electronics,Tablet A,101006,C0187,Pirkums,2023-12-12,101006,1.0,661.51,0.0,,0.0,,
+Accessories,Phone Case,100004,C0019,Pirkums,2023-11-15,100004,1.0,36.72,0.0,,0.0,,
+Accessories,Charger,100378,C0229,Pirkums,2023-11-28,100378,1.0,16.51,0.0,,0.0,,
+Smart Home,NordLock Pro,101021,C0016,Pirkums,2023-12-12,101021,1.0,182.28,0.0,,0.0,,
+Electronics,TV Pro,100359,C0029,Pirkums,2023-11-28,100359,1.0,1552.56,0.0,,0.0,,
+Accessories,Laptop Sleeve,100429,C0001,Pirkums,2023-11-29,100429,1.0,26.0,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100277,C0008,Pirkums,2023-11-25,100277,1.0,172.79,0.0,,0.0,,
+Smart Home,NordLock Pro,100267,C0182,Pirkums,2023-11-25,100267,1.0,220.58,0.0,,0.0,,
+Accessories,USB-C Cable,100860,C0009,Pirkums,2023-12-09,100860,1.0,7.49,0.0,,0.0,,
+Accessories,Charger,100943,C0115,Pirkums,2023-12-11,100943,1.0,15.61,0.0,,0.0,,
+Smart Home,NordPlug,100230,C0003,Pirkums,2023-11-24,100230,1.0,30.79,0.0,,0.0,,
+Electronics,Laptop X,101038,C0002,Pirkums,2023-12-12,101038,1.0,1674.1,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100719,C0007,Pirkums,2023-12-06,100719,1.0,224.64,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,101009,C0001,Pirkums,2023-12-12,101009,0.0,0.0,0.0,,0.0,,
+Smart Home,NordLock Pro,100446,C0026,Pirkums,2023-11-30,100446,1.0,219.4,0.0,,0.0,,
+Accessories,Charger,100761,C0120,Pirkums,2023-12-07,100761,1.0,148.86,0.0,,0.0,,
+Electronics,Tablet A,100374,C0001,Pirkums,2023-11-28,100374,1.0,798.57,0.0,,0.0,,
+Smart Home,NordLock Pro,100826,C0001,Pirkums,2023-12-08,100826,1.0,188.48,0.0,,0.0,,
+Electronics,Laptop X,100695,C0260,Pirkums,2023-12-06,100695,1.0,1595.69,0.0,,0.0,,
+Smart Home,NordLock Pro,100870,C0005,Pirkums,2023-12-09,100870,1.0,180.98,0.0,,0.0,,
+Electronics,Laptop X,100117,C0001,Pirkums,2023-11-19,100117,0.0,0.0,0.0,,0.0,,
+Accessories,Laptop Sleeve,100223,C0114,Pirkums,2023-11-24,100223,1.0,15.24,0.0,,0.0,,
+Accessories,Phone Case,100459,C0004,Pirkums,2023-11-30,100459,1.0,13.42,0.0,,0.0,,
+Accessories,Wireless Mouse,100618,C0218,Pirkums,2023-12-04,100618,1.0,49.74,0.0,,0.0,,
+Electronics,Tablet A,101193,C0187,Pirkums,2023-12-12,101193,1.0,661.51,0.0,,0.0,,
+Accessories,Phone Case,100201,C0030,Pirkums,2023-11-23,100201,1.0,36.25,0.0,,0.0,,
+Accessories,Wireless Mouse,100550,C0016,Pirkums,2023-12-02,100550,1.0,40.97,0.0,,0.0,,
+Electronics,Tablet A,100654,C0019,Pirkums,2023-12-05,100654,1.0,466.0,0.0,,0.0,,
+Electronics,Laptop X,100947,C0177,Pirkums,2023-12-11,100947,1.0,1501.09,0.0,,0.0,,
+Accessories,USB-C Cable,100343,C0060,Pirkums,2023-11-27,100343,1.0,80.0,0.0,,0.0,,
+Accessories,USB-C Cable,101083,C0024,Pirkums,2023-12-13,101083,1.0,14.62,0.0,,0.0,,
+Electronics,Tablet A,100632,C0021,Pirkums,2023-12-04,100632,1.0,331.45,0.0,,0.0,,
+Electronics,Tablet A,100006,C0065,Pirkums,2023-11-15,100006,1.0,728.62,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100109,C0001,Pirkums,2023-11-19,100109,1.0,174.17,0.0,,0.0,,
+Accessories,Accessory Bundle,100502,C0038,Pirkums,2023-12-01,100502,1.0,165.72,0.0,,0.0,,
+Accessories,Charger,100392,C0026,Pirkums,2023-11-28,100392,1.0,28.59,0.0,,0.0,,
+Smart Home,NordLock Pro,100942,C0018,Pirkums,2023-12-11,100942,1.0,228.75,0.0,,0.0,,
+Smart Home,NordTherm,100518,C0003,Pirkums,2023-12-02,100518,1.0,114.81,0.0,,0.0,,
+Electronics,Laptop X,100480,C0001,Pirkums,2023-11-30,100480,1.0,1688.15,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100800,C0130,Pirkums,2023-12-08,100800,1.0,218.36,0.0,,0.0,,
+Electronics,Laptop X,100035,C0103,Pirkums,2023-11-16,100035,1.0,1462.0,0.0,,0.0,,
+Electronics,Smartphone Z,100920,C0013,Pirkums,2023-12-10,100920,1.0,2105.82,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100009,C0001,Pirkums,2023-11-15,100009,1.0,250.52,0.0,,0.0,,
+Accessories,Laptop Sleeve,100790,C0041,Pirkums,2023-12-07,100790,1.0,25.0,0.0,,0.0,,
+Smart Home,NordLock Pro,100527,C0028,Pirkums,2023-12-02,100527,0.0,0.0,0.0,,0.0,,
+Smart Home,NordLock Pro,100232,C0252,Pirkums,2023-11-24,100232,1.0,249.0,0.0,,0.0,,
+Accessories,Laptop Sleeve,100320,C0001,Pirkums,2023-11-27,100320,0.0,0.0,0.0,,0.0,,
+Accessories,Wireless Mouse,100441,C0303,Pirkums,2023-11-30,100441,1.0,23.0,0.0,,0.0,,
+Smart Home,NordLock Pro,100526,C0010,Pirkums,2023-12-02,100526,1.0,196.94,0.0,,0.0,,
+Accessories,Accessory Bundle,100625,C0001,Pirkums,2023-12-04,100625,1.0,75.73,0.0,,0.0,,
+Accessories,Phone Case,100611,C0024,Pirkums,2023-12-04,100611,1.0,31.65,0.0,,0.0,,
+Smart Home,NordLock Pro,100073,C0001,Pirkums,2023-11-18,100073,1.0,230.39,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100349,C0044,Pirkums,2023-11-27,100349,1.0,314.02,0.0,,0.0,,
+Smart Home,NordLock Pro,100973,C0001,Pirkums,2023-12-11,100973,1.0,186.97,0.0,,0.0,,
+Accessories,Phone Case,100095,C0028,Pirkums,2023-11-18,100095,1.0,27.74,0.0,,0.0,,
+Accessories,USB-C Cable,100544,C0001,Pirkums,2023-12-02,100544,1.0,63.4,0.0,,0.0,,
+Accessories,Wireless Mouse,101169,C0001,Pirkums,2023-11-30,101169,1.0,49.02,0.0,,0.0,,
+Electronics,Tablet A,100210,C0002,Pirkums,2023-11-23,100210,1.0,367.82,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100176,C0007,Pirkums,2023-11-22,100176,0.0,0.0,0.0,,0.0,,
+Accessories,Laptop Sleeve,100481,C0003,Pirkums,2023-11-30,100481,1.0,22.0,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100282,C0035,Pirkums,2023-11-25,100282,1.0,176.84,0.0,,0.0,,
+Accessories,Accessory Bundle,100107,C0001,Pirkums,2023-11-19,100107,1.0,62.22,0.0,,0.0,,
+Accessories,Wireless Mouse,101005,C0003,Pirkums,2023-12-12,101005,1.0,53.67,0.0,,0.0,,
+Accessories,Charger,100834,C0001,Pirkums,2023-12-08,100834,1.0,78.3,0.0,,0.0,,
+Accessories,Charger,100252,C0312,Pirkums,2023-11-24,100252,1.0,26.0,0.0,,0.0,,
+Electronics,Tablet A,101166,C0003,Pirkums,2023-11-17,101166,1.0,672.1,0.0,,0.0,,
+Accessories,Charger,100390,C0002,Pirkums,2023-11-28,100390,1.0,61.1,0.0,,0.0,,
+Accessories,Phone Case,100929,C0083,Pirkums,2023-12-10,100929,1.0,22.44,0.0,,0.0,,
+Accessories,USB-C Cable,100939,C0001,Pirkums,2023-12-11,100939,1.0,11.22,0.0,,0.0,,
+Accessories,Phone Case,100328,C0001,Pirkums,2023-11-27,100328,1.0,30.0,0.0,,0.0,,
+Accessories,Screen Protector,100969,C0006,Pirkums,2023-12-11,100969,1.0,13.28,0.0,,0.0,,
+Accessories,Laptop Sleeve,100013,C0261,Pirkums,2023-11-15,100013,1.0,67.8,0.0,,0.0,,
+Electronics,Smartphone Z,101026,C0001,Pirkums,2023-12-12,101026,1.0,829.05,0.0,,0.0,,
+Smart Home,NordPlug,100669,C0002,Pirkums,2023-12-05,100669,1.0,62.6,0.0,,0.0,,
+Smart Home,NordLock Pro,101074,C0048,Pirkums,2023-12-13,101074,1.0,235.67,0.0,,0.0,,
+Electronics,Smartphone Z,100937,C0076,Pirkums,2023-12-11,100937,1.0,889.83,0.0,,0.0,,
+Smart Home,NordLock Pro,101076,C0005,Pirkums,2023-12-13,101076,1.0,187.08,0.0,,0.0,,
+Accessories,Charger,100934,C0002,Pirkums,2023-12-11,100934,1.0,38.56,0.0,,0.0,,
+Smart Home,NordLock Pro,100989,C0040,Pirkums,2023-12-12,100989,1.0,370.56,0.0,,0.0,,
+Smart Home,NordLock Pro,100214,C0002,Pirkums,2023-11-23,100214,1.0,212.69,0.0,,0.0,,
+Electronics,Smartphone Z,100217,C0001,Pirkums,2023-11-23,100217,1.0,1413.42,0.0,,0.0,,
+Electronics,TV Pro,100917,C0007,Pirkums,2023-12-10,100917,1.0,1563.41,0.0,,0.0,,
+Accessories,Wireless Mouse,100614,C0002,Pirkums,2023-12-04,100614,1.0,28.43,0.0,,0.0,,
+Smart Home,NordLock Pro,100823,C0001,Pirkums,2023-12-08,100823,1.0,229.47,0.0,,0.0,,
+Accessories,Screen Protector,100423,C0021,Pirkums,2023-11-29,100423,1.0,29.78,0.0,,0.0,,
+Smart Home,NordLock Pro,100999,C0052,Pirkums,2023-12-12,100999,1.0,207.41,0.0,,0.0,,
+Smart Home,NordCam Mini,100568,C0083,Pirkums,2023-12-03,100568,1.0,63.87,0.0,,0.0,,
+Electronics,Laptop X,100422,C0001,Pirkums,2023-11-29,100422,1.0,1419.85,0.0,,0.0,,
+Accessories,Phone Case,100069,C0006,Pirkums,2023-11-17,100069,1.0,68.84,0.0,,0.0,,
+Accessories,Accessory Bundle,100554,C0003,Pirkums,2023-12-02,100554,1.0,339.16,0.0,,0.0,,
+Electronics,TV Pro,100086,C0001,Pirkums,2023-11-18,100086,1.0,1344.25,0.0,,0.0,,
+Smart Home,NordLock Pro,100247,C0005,Pirkums,2023-11-24,100247,1.0,229.97,0.0,,0.0,,
+Electronics,Tablet A,100467,C0001,Pirkums,2023-11-30,100467,1.0,359.78,0.0,,0.0,,
+Electronics,Smartphone Z,100430,C0099,Pirkums,2023-11-29,100430,1.0,2007.62,0.0,,0.0,,
+Electronics,Smartphone Z,100418,C0002,Pirkums,2023-11-29,100418,1.0,741.1,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100413,C0094,Pirkums,2023-11-29,100413,1.0,245.0,0.0,,0.0,,
+Electronics,Smartphone Z,100647,C0071,Pirkums,2023-12-05,100647,1.0,796.55,0.0,,0.0,,
+Electronics,Tablet A,100197,C0001,Pirkums,2023-11-23,100197,1.0,308.88,0.0,,0.0,,
+Electronics,TV Pro,100226,C0002,Pirkums,2023-11-24,100226,1.0,1686.65,0.0,,0.0,,
+Accessories,Charger,100729,C0003,Pirkums,2023-12-06,100729,1.0,43.7,0.0,,0.0,,
+Electronics,TV Pro,100285,C0020,Pirkums,2023-11-25,100285,1.0,1544.21,0.0,,0.0,,
+Smart Home,NordCam Mini,100660,C0014,Pirkums,2023-12-05,100660,1.0,178.52,0.0,,0.0,,
+Smart Home,NordLock Pro,100879,C0030,Pirkums,2023-12-09,100879,1.0,202.78,0.0,,0.0,,
+Smart Home,NordLock Pro,100112,C0042,Pirkums,2023-11-19,100112,1.0,194.0,0.0,,0.0,,
+Electronics,Laptop X,100545,C0032,Pirkums,2023-12-02,100545,1.0,1364.71,0.0,,0.0,,
+Electronics,TV Pro,101123,C0002,Pirkums,2023-12-14,101123,0.0,0.0,0.0,,0.0,,
+Electronics,Tablet A,100993,C0003,Pirkums,2023-12-12,100993,1.0,654.25,0.0,,0.0,,
+Electronics,TV Pro,100685,C0034,Pirkums,2023-12-05,100685,1.0,1683.74,0.0,,0.0,,
+Electronics,Smartphone Z,100818,C0033,Pirkums,2023-12-08,100818,1.0,900.82,0.0,,0.0,,
+Electronics,Tablet A,100381,C0073,Pirkums,2023-11-28,100381,1.0,565.48,0.0,,0.0,,
+Smart Home,NordLock Pro,100500,C0002,Pirkums,2023-12-01,100500,1.0,214.0,0.0,,0.0,,
+Smart Home,NordLock Pro,101042,C0001,Pirkums,2023-12-13,101042,1.0,245.35,0.0,,0.0,,
+Smart Home,NordTherm,100926,C0229,Pirkums,2023-12-10,100926,1.0,126.44,0.0,,0.0,,
+Accessories,Laptop Sleeve,100780,C0003,Pirkums,2023-12-07,100780,1.0,72.28,0.0,,0.0,,
+Electronics,Smartphone Z,100291,C0003,Pirkums,2023-11-25,100291,1.0,1056.7,0.0,,0.0,,
+Smart Home,NordLock Pro,100389,C0001,Pirkums,2023-11-28,100389,1.0,210.88,0.0,,0.0,,
+Electronics,TV Pro,100360,C0001,Pirkums,2023-11-28,100360,1.0,1020.44,0.0,,0.0,,
+Electronics,Laptop X,100407,C0001,Pirkums,2023-11-29,100407,1.0,1506.44,0.0,,0.0,,
+Electronics,TV Pro,100365,C0023,Pirkums,2023-11-28,100365,1.0,1015.17,0.0,,0.0,,
+Electronics,Smartphone Z,100525,C0001,Pirkums,2023-12-02,100525,1.0,899.0,0.0,,0.0,,
+Electronics,TV Pro,100575,C0203,Pirkums,2023-12-03,100575,1.0,1308.91,0.0,,0.0,,
+Accessories,Accessory Bundle,100683,C0187,Pirkums,2023-12-05,100683,0.0,0.0,0.0,,0.0,,
+Smart Home,NordLock Pro,101033,C0002,Pirkums,2023-12-12,101033,1.0,416.0,0.0,,0.0,,
+Electronics,Tablet A,100694,C0002,Pirkums,2023-12-06,100694,1.0,362.0,0.0,,0.0,,
+Smart Home,NordLock Pro,100705,C0083,Pirkums,2023-12-06,100705,1.0,203.62,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100702,C0149,Pirkums,2023-12-06,100702,1.0,203.0,0.0,,0.0,,
+Accessories,Laptop Sleeve,100113,C0003,Pirkums,2023-11-19,100113,1.0,72.06,0.0,,0.0,,
+Electronics,Tablet A,100103,C0005,Pirkums,2023-11-19,100103,1.0,647.19,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100415,C0015,Pirkums,2023-11-29,100415,0.0,0.0,0.0,,0.0,,
+Electronics,Laptop X,100590,C0003,Pirkums,2023-12-03,100590,1.0,1488.81,0.0,,0.0,,
+Electronics,Tablet A,100191,C0062,Pirkums,2023-11-23,100191,1.0,382.77,0.0,,0.0,,
+Electronics,Laptop X,101137,C0014,Pirkums,2023-12-14,101137,1.0,1653.81,0.0,,0.0,,
+Accessories,Accessory Bundle,100957,C0007,Pirkums,2023-12-11,100957,1.0,44.45,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100741,C0015,Pirkums,2023-12-07,100741,1.0,163.13,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100053,C0003,Pirkums,2023-11-17,100053,1.0,266.47,0.0,,0.0,,
+Accessories,Screen Protector,100029,C0011,Pirkums,2023-11-16,100029,1.0,8.6,0.0,,0.0,,
+Electronics,Laptop X,100066,C0048,Pirkums,2023-11-17,100066,1.0,1460.0,0.0,,0.0,,
+Electronics,Tablet A,100875,C0016,Pirkums,2023-12-09,100875,1.0,496.6,0.0,,0.0,,
+Accessories,Phone Case,100246,C0017,Pirkums,2023-11-24,100246,1.0,34.84,0.0,,0.0,,
+Electronics,Tablet A,100803,C0241,Pirkums,2023-12-08,100803,1.0,474.94,0.0,,0.0,,
+Accessories,Charger,101078,C0006,Pirkums,2023-12-13,101078,1.0,25.23,0.0,,0.0,,
+Accessories,Phone Case,101127,C0001,Pirkums,2023-12-14,101127,1.0,72.66,0.0,,0.0,,
+Electronics,TV Pro,100844,C0067,Pirkums,2023-12-08,100844,1.0,1183.75,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100595,C0023,Pirkums,2023-12-03,100595,1.0,265.61,0.0,,0.0,,
+Accessories,Wireless Mouse,100309,C0002,Pirkums,2023-11-26,100309,1.0,218.64,0.0,,0.0,,
+Smart Home,NordLock Pro,100903,C0001,Pirkums,2023-12-10,100903,1.0,228.51,0.0,,0.0,,
+Accessories,Phone Case,100387,C0001,Pirkums,2023-11-28,100387,1.0,78.88,0.0,,0.0,,
+Electronics,Tablet A,100872,C0003,Pirkums,2023-12-09,100872,1.0,696.0,0.0,,0.0,,
+Electronics,Smartphone Z,100355,C0001,Pirkums,2023-11-28,100355,1.0,1834.7,0.0,,0.0,,
+Accessories,Charger,101023,C0001,Pirkums,2023-12-12,101023,1.0,18.52,0.0,,0.0,,
+Accessories,Screen Protector,100160,C0001,Pirkums,2023-11-21,100160,1.0,13.38,0.0,,0.0,,
+Accessories,USB-C Cable,100187,C0245,Pirkums,2023-11-22,100187,1.0,22.11,0.0,,0.0,,
+Electronics,Laptop X,100245,C0041,Pirkums,2023-11-24,100245,1.0,1469.0,0.0,,0.0,,
+Electronics,Laptop X,101056,C0009,Pirkums,2023-12-13,101056,1.0,1727.39,0.0,,0.0,,
+Electronics,Laptop X,100076,C0007,Pirkums,2023-11-18,100076,1.0,1388.82,0.0,,0.0,,
+Smart Home,NordCam Mini,100158,C0228,Pirkums,2023-11-21,100158,1.0,93.0,0.0,,0.0,,
+Accessories,Charger,100127,C0064,Pirkums,2023-11-20,100127,1.0,21.16,0.0,,0.0,,
+Accessories,Screen Protector,100745,C0004,Pirkums,2023-12-07,100745,1.0,21.7,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100724,C0002,Pirkums,2023-12-06,100724,1.0,172.37,0.0,,0.0,,
+Accessories,Charger,100323,C0006,Pirkums,2023-11-27,100323,1.0,34.9,0.0,,0.0,,
+Electronics,Laptop X,100874,C0001,Pirkums,2023-12-09,100874,1.0,1451.05,0.0,,0.0,,
+Electronics,Laptop X,101054,C0114,Pirkums,2023-12-13,101054,1.0,1363.58,0.0,,0.0,,
+Electronics,TV Pro,100805,C0060,Pirkums,2023-12-08,100805,1.0,1323.1,0.0,,0.0,,
+Electronics,Tablet A,100213,C0135,Pirkums,2023-11-23,100213,1.0,522.41,0.0,,0.0,,
+Accessories,Laptop Sleeve,100778,C0001,Pirkums,2023-12-07,100778,1.0,54.06,0.0,,0.0,,
+Electronics,Laptop X,100104,C0004,Pirkums,2023-11-19,100104,1.0,1568.65,0.0,,0.0,,
+Accessories,Charger,100754,C0006,Pirkums,2023-12-07,100754,1.0,61.36,0.0,,0.0,,
+Electronics,Tablet A,101110,C0001,Pirkums,2023-12-14,101110,1.0,386.48,0.0,,0.0,,
+Electronics,TV Pro,100960,C0001,Pirkums,2023-12-11,100960,1.0,969.19,0.0,,0.0,,
+Accessories,Laptop Sleeve,100846,C0054,Pirkums,2023-12-09,100846,1.0,124.38,0.0,,0.0,,
+Electronics,TV Pro,101194,C0042,Pirkums,2023-12-14,101194,1.0,1610.06,0.0,,0.0,,
+Smart Home,NordPlug,100521,C0002,Pirkums,2023-12-02,100521,1.0,16.97,0.0,,0.0,,
+Electronics,Smartphone Z,101136,C0007,Pirkums,2023-12-14,101136,1.0,2141.42,0.0,,0.0,,
+Accessories,Laptop Sleeve,100771,C0030,Pirkums,2023-12-07,100771,1.0,40.88,0.0,,0.0,,
+Accessories,Phone Case,100229,C0002,Pirkums,2023-11-24,100229,1.0,21.82,0.0,,0.0,,
+Smart Home,NordLock Pro,100750,C0003,Pirkums,2023-12-07,100750,1.0,380.9,0.0,,0.0,,
+Electronics,Laptop X,100274,C0012,Pirkums,2023-11-25,100274,1.0,1700.98,0.0,,0.0,,
+Accessories,USB-C Cable,100876,C0007,Pirkums,2023-12-09,100876,1.0,50.55,0.0,,0.0,,
+Smart Home,NordLock Pro,100183,C0094,Pirkums,2023-11-22,100183,1.0,221.01,0.0,,0.0,,
+Smart Home,NordLock Pro,100975,C0001,Pirkums,2023-12-11,100975,0.0,0.0,0.0,,0.0,,
+Electronics,TV Pro,101016,C0001,Pirkums,2023-12-12,101016,1.0,1462.11,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100198,C0156,Pirkums,2023-11-23,100198,1.0,296.85,0.0,,0.0,,
+Electronics,Tablet A,100794,C0038,Pirkums,2023-12-07,100794,1.0,588.66,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100670,C0024,Pirkums,2023-12-05,100670,1.0,250.75,0.0,,0.0,,
+Accessories,USB-C Cable,100463,C0013,Pirkums,2023-11-30,100463,1.0,8.39,0.0,,0.0,,
+Electronics,Smartphone Z,100452,C0072,Pirkums,2023-11-30,100452,1.0,983.68,0.0,,0.0,,
+Electronics,Smartphone Z,100090,C0003,Pirkums,2023-11-18,100090,1.0,717.75,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,101139,C0044,Pirkums,2023-11-27,101139,1.0,314.02,0.0,,0.0,,
+Smart Home,NordCam Mini,101096,C0086,Pirkums,2023-12-14,101096,1.0,85.43,0.0,,0.0,,
+Accessories,Accessory Bundle,100487,C0240,Pirkums,2023-12-01,100487,1.0,27.89,0.0,,0.0,,
+Electronics,Tablet A,100051,C0006,Pirkums,2023-11-17,100051,1.0,740.0,0.0,,0.0,,
+Electronics,Tablet A,100700,C0001,Pirkums,2023-12-06,100700,0.0,0.0,0.0,,0.0,,
+Accessories,Wireless Mouse,100854,C0084,Pirkums,2023-12-09,100854,1.0,26.0,0.0,,0.0,,
+Accessories,Laptop Sleeve,100416,C0125,Pirkums,2023-11-29,100416,1.0,118.2,0.0,,0.0,,
+Electronics,Smartphone Z,100677,C0207,Pirkums,2023-12-05,100677,1.0,735.52,0.0,,0.0,,
+Electronics,Tablet A,100367,C0016,Pirkums,2023-11-28,100367,1.0,740.02,0.0,,0.0,,
+Smart Home,NordLock Pro,100535,C0001,Pirkums,2023-12-02,100535,1.0,220.39,0.0,,0.0,,
+Electronics,Laptop X,100831,C0042,Pirkums,2023-12-08,100831,1.0,1620.72,0.0,,0.0,,
+Electronics,Tablet A,100235,C0002,Pirkums,2023-11-24,100235,1.0,386.12,0.0,,0.0,,
+Accessories,Laptop Sleeve,100490,C0001,Pirkums,2023-12-01,100490,1.0,34.29,0.0,,0.0,,
+Electronics,Laptop X,100681,C0002,Pirkums,2023-12-05,100681,1.0,1495.01,0.0,,0.0,,
+Electronics,Tablet A,101007,C0008,Pirkums,2023-12-12,101007,1.0,332.54,0.0,,0.0,,
+Smart Home,NordLock Pro,100868,C0002,Pirkums,2023-12-09,100868,1.0,374.0,0.0,,0.0,,
+Electronics,Laptop X,100582,C0257,Pirkums,2023-12-03,100582,0.0,0.0,0.0,,0.0,,
+Electronics,Laptop X,100402,C0022,Pirkums,2023-11-29,100402,1.0,2913.9,0.0,,0.0,,
+Accessories,Screen Protector,100699,C0057,Pirkums,2023-12-06,100699,1.0,6.05,0.0,,0.0,,
+Accessories,Charger,100738,C0138,Pirkums,2023-12-07,100738,1.0,34.63,0.0,,0.0,,
+Smart Home,NordLock Pro,100439,C0001,Pirkums,2023-11-30,100439,1.0,216.05,0.0,,0.0,,
+Accessories,Wireless Mouse,100528,C0239,Pirkums,2023-12-02,100528,1.0,67.26,0.0,,0.0,,
+Accessories,Accessory Bundle,100995,C0041,Pirkums,2023-12-12,100995,1.0,288.09,0.0,,0.0,,
+Electronics,Laptop X,100369,C0006,Pirkums,2023-11-28,100369,1.0,1403.95,0.0,,0.0,,
+Smart Home,NordLock Pro,100877,C0002,Pirkums,2023-12-09,100877,1.0,218.56,0.0,,0.0,,
+Smart Home,NordLock Pro,100718,C0109,Pirkums,2023-12-06,100718,0.0,0.0,0.0,,0.0,,
+Accessories,Laptop Sleeve,100864,C0001,Pirkums,2023-12-09,100864,1.0,23.0,0.0,,0.0,,
+Accessories,Laptop Sleeve,100152,C0056,Pirkums,2023-11-21,100152,1.0,19.03,0.0,,0.0,,
+Smart Home,NordTherm,101171,C0009,Pirkums,2023-12-06,101171,0.0,0.0,0.0,,0.0,,
+Accessories,USB-C Cable,100133,C0001,Pirkums,2023-11-20,100133,1.0,56.16,0.0,,0.0,,
+Electronics,Smartphone Z,100739,C0061,Pirkums,2023-12-07,100739,1.0,1073.23,0.0,,0.0,,
+Accessories,USB-C Cable,100030,C0027,Pirkums,2023-11-16,100030,1.0,14.34,0.0,,0.0,,
+Smart Home,NordLock Pro,100640,C0257,Pirkums,2023-12-04,100640,1.0,224.35,0.0,,0.0,,
+Accessories,USB-C Cable,100941,C0004,Pirkums,2023-12-11,100941,1.0,16.0,0.0,,0.0,,
+Accessories,USB-C Cable,100239,C0126,Pirkums,2023-11-24,100239,1.0,9.1,0.0,,0.0,,
+Electronics,Laptop X,100674,C0002,Pirkums,2023-12-05,100674,1.0,1614.66,0.0,,0.0,,
+Electronics,Tablet A,101170,C0157,Pirkums,2023-11-17,101170,1.0,479.0,0.0,,0.0,,
+Smart Home,NordLock Pro,100774,C0058,Pirkums,2023-12-07,100774,1.0,248.12,0.0,,0.0,,
+Accessories,Laptop Sleeve,101010,C0016,Pirkums,2023-12-12,101010,1.0,47.1,0.0,,0.0,,
+Accessories,Screen Protector,100324,C0002,Pirkums,2023-11-27,100324,1.0,50.28,0.0,,0.0,,
+Smart Home,NordTherm,100629,C0002,Pirkums,2023-12-04,100629,1.0,117.11,0.0,,0.0,,
+Accessories,Wireless Mouse,101144,C0012,Pirkums,2023-12-03,101144,0.0,0.0,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100855,C0005,Pirkums,2023-12-09,100855,1.0,190.71,0.0,,0.0,,
+Accessories,Phone Case,100770,C0001,Pirkums,2023-12-07,100770,1.0,27.76,0.0,,0.0,,
+Smart Home,NordLock Pro,100746,C0198,Pirkums,2023-12-07,100746,1.0,235.6,0.0,,0.0,,
+Accessories,Charger,101165,C0002,Pirkums,2023-12-11,101165,1.0,38.56,0.0,,0.0,,
+Smart Home,NordLock Pro,101138,C0237,Pirkums,2023-11-28,101138,1.0,417.22,0.0,,0.0,,
+Electronics,TV Pro,100380,C0031,Pirkums,2023-11-28,100380,1.0,1095.55,0.0,,0.0,,
+Accessories,Wireless Mouse,100559,C0001,Pirkums,2023-12-03,100559,1.0,106.02,0.0,,0.0,,
+Accessories,Screen Protector,100516,C0003,Pirkums,2023-12-02,100516,1.0,24.0,0.0,,0.0,,
+Smart Home,NordLock Pro,100881,C0267,Pirkums,2023-12-09,100881,1.0,228.02,0.0,,0.0,,
+Accessories,USB-C Cable,100952,C0001,Pirkums,2023-12-11,100952,1.0,27.6,0.0,,0.0,,
+Smart Home,NordLock Pro,101008,C0004,Pirkums,2023-12-12,101008,1.0,242.09,0.0,,0.0,,
+Accessories,Accessory Bundle,100748,C0002,Pirkums,2023-12-07,100748,1.0,84.53,0.0,,0.0,,
+Accessories,Charger,100031,C0001,Pirkums,2023-11-16,100031,0.0,0.0,0.0,,0.0,,
+Accessories,Laptop Sleeve,100667,C0001,Pirkums,2023-12-05,100667,1.0,26.6,0.0,,0.0,,
+Accessories,USB-C Cable,101186,C0001,Pirkums,2023-12-12,101186,1.0,39.0,0.0,,0.0,,
+Electronics,Laptop X,100351,C0002,Pirkums,2023-11-27,100351,1.0,1494.48,0.0,,0.0,,
+Smart Home,NordLock Pro,101172,C0094,Pirkums,2023-11-22,101172,1.0,221.01,0.0,,0.0,,
+Accessories,Laptop Sleeve,101036,C0035,Pirkums,2023-12-12,101036,1.0,28.0,0.0,,0.0,,
+Smart Home,NordLock Pro,100792,C0003,Pirkums,2023-12-07,100792,1.0,246.21,0.0,,0.0,,
+Accessories,Screen Protector,100052,C0003,Pirkums,2023-11-17,100052,1.0,12.69,0.0,,0.0,,
+Smart Home,NordLock Pro,100508,C0001,Pirkums,2023-12-01,100508,0.0,0.0,0.0,,0.0,,
+Smart Home,NordLock Pro,100037,C0055,Pirkums,2023-11-16,100037,1.0,222.22,0.0,,0.0,,
+Smart Home,NordPlug,100610,C0004,Pirkums,2023-12-04,100610,1.0,65.94,0.0,,0.0,,
+Accessories,Laptop Sleeve,100079,C0011,Pirkums,2023-11-18,100079,1.0,44.0,0.0,,0.0,,
+Accessories,Charger,100014,C0115,Pirkums,2023-11-15,100014,1.0,19.07,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100676,C0025,Pirkums,2023-12-05,100676,0.0,0.0,0.0,,0.0,,
+Electronics,Tablet A,100059,C0157,Pirkums,2023-11-17,100059,1.0,479.0,0.0,,0.0,,
+Electronics,Smartphone Z,100576,C0023,Pirkums,2023-12-03,100576,1.0,976.35,0.0,,0.0,,
+Electronics,Tablet A,100234,C0003,Pirkums,2023-11-24,100234,1.0,525.74,0.0,,0.0,,
+Smart Home,NordCam Mini,100744,C0001,Pirkums,2023-12-07,100744,0.0,0.0,0.0,,0.0,,
+Accessories,Accessory Bundle,100479,C0003,Pirkums,2023-11-30,100479,1.0,92.28,0.0,,0.0,,
+Smart Home,NordLock Pro,101000,C0009,Pirkums,2023-12-12,101000,0.0,0.0,0.0,,0.0,,
+Electronics,TV Pro,100194,C0055,Pirkums,2023-11-23,100194,0.0,0.0,0.0,,0.0,,
+Accessories,Phone Case,100405,C0204,Pirkums,2023-11-29,100405,1.0,24.0,0.0,,0.0,,
+Electronics,TV Pro,100884,C0009,Pirkums,2023-12-09,100884,1.0,1041.39,0.0,,0.0,,
+Smart Home,NordTherm,100488,C0003,Pirkums,2023-12-01,100488,1.0,109.04,0.0,,0.0,,
+Accessories,Phone Case,100472,C0009,Pirkums,2023-11-30,100472,1.0,26.0,0.0,,0.0,,
+Accessories,Accessory Bundle,100257,C0013,Pirkums,2023-11-24,100257,1.0,121.95,0.0,,0.0,,
+Electronics,Laptop X,100895,C0014,Pirkums,2023-12-10,100895,1.0,1779.0,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,101091,C0001,Pirkums,2023-12-14,101091,1.0,158.87,0.0,,0.0,,
+Electronics,Smartphone Z,100139,C0198,Pirkums,2023-11-21,100139,1.0,798.87,0.0,,0.0,,
+Electronics,TV Pro,100492,C0025,Pirkums,2023-12-01,100492,1.0,1384.66,0.0,,0.0,,
+Accessories,Accessory Bundle,100579,C0045,Pirkums,2023-12-03,100579,1.0,172.24,0.0,,0.0,,
+Accessories,Wireless Mouse,100707,C0029,Pirkums,2023-12-06,100707,1.0,41.44,0.0,,0.0,,
+Electronics,Laptop X,100207,C0244,Pirkums,2023-11-23,100207,1.0,1442.2,0.0,,0.0,,
+Accessories,Laptop Sleeve,100849,C0026,Pirkums,2023-12-09,100849,1.0,17.69,0.0,,0.0,,
+Accessories,USB-C Cable,101179,C0245,Pirkums,2023-11-22,101179,1.0,22.11,0.0,,0.0,,
+Accessories,Phone Case,100001,C0001,Pirkums,2023-11-15,100001,1.0,27.12,0.0,,0.0,,
+Accessories,Screen Protector,100227,C0015,Pirkums,2023-11-24,100227,1.0,39.03,0.0,,0.0,,
+Smart Home,NordLock Pro,100250,C0057,Pirkums,2023-11-24,100250,1.0,203.53,0.0,,0.0,,
+Smart Home,NordPlug,100890,C0001,Pirkums,2023-12-09,100890,1.0,31.47,0.0,,0.0,,
+Smart Home,NordLock Pro,100706,C0010,Pirkums,2023-12-06,100706,1.0,181.27,0.0,,0.0,,
+Accessories,Screen Protector,100980,C0145,Pirkums,2023-12-11,100980,1.0,20.52,0.0,,0.0,,
+Electronics,Laptop X,101030,C0005,Pirkums,2023-12-12,101030,1.0,1456.47,0.0,,0.0,,
+Electronics,Tablet A,100284,C0001,Pirkums,2023-11-25,100284,1.0,671.18,0.0,,0.0,,
+Smart Home,NordCam Mini,100314,C0004,Pirkums,2023-11-26,100314,1.0,87.73,0.0,,0.0,,
+Accessories,Phone Case,100597,C0176,Pirkums,2023-12-04,100597,1.0,36.31,0.0,,0.0,,
+Accessories,Phone Case,100060,C0048,Pirkums,2023-11-17,100060,1.0,62.94,0.0,,0.0,,
+Electronics,Laptop X,100048,C0068,Pirkums,2023-11-17,100048,0.0,0.0,0.0,,0.0,,
+Electronics,Smartphone Z,101122,C0082,Pirkums,2023-12-14,101122,0.0,0.0,0.0,,0.0,,
+Accessories,Accessory Bundle,101080,C0158,Pirkums,2023-12-13,101080,1.0,61.58,0.0,,0.0,,
+Smart Home,NordLock Pro,100987,C0028,Pirkums,2023-12-11,100987,1.0,188.0,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100970,C0001,Pirkums,2023-12-11,100970,1.0,164.02,0.0,,0.0,,
+Accessories,Accessory Bundle,101157,C0224,Pirkums,2023-12-10,101157,1.0,47.39,0.0,,0.0,,
+Electronics,Tablet A,101145,C0008,Pirkums,2023-11-30,101145,1.0,355.2,0.0,,0.0,,
+Electronics,Smartphone Z,100759,C0004,Pirkums,2023-12-07,100759,1.0,2172.3,0.0,,0.0,,
+Accessories,Phone Case,100979,C0003,Pirkums,2023-12-11,100979,1.0,13.89,0.0,,0.0,,
+Electronics,Laptop X,101113,C0074,Pirkums,2023-12-14,101113,1.0,1396.43,0.0,,0.0,,
+Electronics,Smartphone Z,100313,C0003,Pirkums,2023-11-26,100313,1.0,955.3,0.0,,0.0,,
+Electronics,TV Pro,100092,C0001,Pirkums,2023-11-18,100092,1.0,1264.2,0.0,,0.0,,
+Accessories,USB-C Cable,100722,C0007,Pirkums,2023-12-06,100722,1.0,50.08,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100735,C0001,Pirkums,2023-12-06,100735,1.0,206.95,0.0,,0.0,,
+Electronics,Tablet A,100812,C0006,Pirkums,2023-12-08,100812,1.0,940.22,0.0,,0.0,,
+Electronics,Smartphone Z,100460,C0002,Pirkums,2023-11-30,100460,1.0,1062.04,0.0,,0.0,,
+Smart Home,NordLock Pro,101125,C0023,Pirkums,2023-12-14,101125,1.0,226.29,0.0,,0.0,,
+Accessories,Screen Protector,100850,C0005,Pirkums,2023-12-09,100850,1.0,13.6,0.0,,0.0,,
+Electronics,Tablet A,100384,C0051,Pirkums,2023-11-28,100384,1.0,770.0,0.0,,0.0,,
+Accessories,Wireless Mouse,100018,C0009,Pirkums,2023-11-15,100018,1.0,57.97,0.0,,0.0,,
+Electronics,Tablet A,100956,C0014,Pirkums,2023-12-11,100956,1.0,743.7,0.0,,0.0,,
+Accessories,Charger,101077,C0001,Pirkums,2023-12-13,101077,1.0,92.24,0.0,,0.0,,
+Accessories,Charger,101067,C0003,Pirkums,2023-12-13,101067,1.0,106.24,0.0,,0.0,,
+Electronics,Smartphone Z,100988,C0001,Pirkums,2023-12-11,100988,1.0,883.0,0.0,,0.0,,
+Smart Home,NordLock Pro,101015,C0001,Pirkums,2023-12-12,101015,1.0,232.09,0.0,,0.0,,
+Electronics,Smartphone Z,101161,C0063,Pirkums,2023-11-23,101161,1.0,1077.99,0.0,,0.0,,
+Smart Home,NordCam Mini,101135,C0004,Pirkums,2023-12-14,101135,0.0,0.0,0.0,,0.0,,
+Electronics,Tablet A,100126,C0023,Pirkums,2023-11-20,100126,1.0,511.14,0.0,,0.0,,
+Electronics,TV Pro,100512,C0042,Pirkums,2023-12-01,100512,1.0,1179.0,0.0,,0.0,,
+Accessories,Wireless Mouse,100077,C0004,Pirkums,2023-11-18,100077,1.0,57.3,0.0,,0.0,,
+Electronics,Tablet A,100931,C0049,Pirkums,2023-12-11,100931,1.0,554.07,0.0,,0.0,,
+Electronics,Tablet A,100142,C0004,Pirkums,2023-11-21,100142,1.0,599.07,0.0,,0.0,,
+Electronics,Smartphone Z,100586,C0001,Pirkums,2023-12-03,100586,0.0,0.0,0.0,,0.0,,
+Smart Home,NordPlug,100819,C0087,Pirkums,2023-12-08,100819,1.0,17.09,0.0,,0.0,,
+Electronics,Laptop X,101162,C0271,Pirkums,2023-11-20,101162,1.0,1394.09,0.0,,0.0,,
+Accessories,USB-C Cable,100788,C0151,Pirkums,2023-12-07,100788,1.0,17.42,0.0,,0.0,,
+Electronics,Laptop X,100556,C0005,Pirkums,2023-12-03,100556,1.0,1382.75,0.0,,0.0,,
+Smart Home,NordLock Pro,101057,C0004,Pirkums,2023-12-13,101057,1.0,223.76,0.0,,0.0,,
+Electronics,TV Pro,100016,C0023,Pirkums,2023-11-15,100016,1.0,1449.46,0.0,,0.0,,
+Electronics,Smartphone Z,100436,C0001,Pirkums,2023-11-30,100436,0.0,0.0,0.0,,0.0,,
+Electronics,Tablet A,100499,C0068,Pirkums,2023-12-01,100499,1.0,461.35,0.0,,0.0,,
+Accessories,Charger,100620,C0013,Pirkums,2023-12-04,100620,0.0,0.0,0.0,,0.0,,
+Electronics,Laptop X,100451,C0001,Pirkums,2023-11-30,100451,0.0,0.0,0.0,,0.0,,
+Accessories,Phone Case,100767,C0028,Pirkums,2023-12-07,100767,1.0,46.28,0.0,,0.0,,
+Accessories,Laptop Sleeve,100036,C0063,Pirkums,2023-11-16,100036,0.0,0.0,0.0,,0.0,,
+Electronics,Tablet A,100948,C0013,Pirkums,2023-12-11,100948,1.0,635.0,0.0,,0.0,,
+Electronics,Tablet A,100982,C0009,Pirkums,2023-12-11,100982,1.0,646.0,0.0,,0.0,,
+Smart Home,NordLock Pro,100242,C0276,Pirkums,2023-11-24,100242,1.0,205.21,0.0,,0.0,,
+Accessories,USB-C Cable,100530,C0005,Pirkums,2023-12-02,100530,1.0,18.78,0.0,,0.0,,
+Electronics,Tablet A,100344,C0013,Pirkums,2023-11-27,100344,1.0,691.81,0.0,,0.0,,
+Accessories,USB-C Cable,100887,C0001,Pirkums,2023-12-09,100887,1.0,14.0,0.0,,0.0,,
+Electronics,Tablet A,100507,C0196,Pirkums,2023-12-01,100507,1.0,376.91,0.0,,0.0,,
+Accessories,Phone Case,101190,C0001,Pirkums,2023-11-27,101190,1.0,24.42,0.0,,0.0,,
+Smart Home,NordLock Pro,100216,C0006,Pirkums,2023-11-23,100216,1.0,218.7,0.0,,0.0,,
+Accessories,USB-C Cable,100209,C0007,Pirkums,2023-11-23,100209,1.0,13.23,0.0,,0.0,,
+Accessories,USB-C Cable,100946,C0052,Pirkums,2023-12-11,100946,1.0,16.38,0.0,,0.0,,
+Accessories,Phone Case,100065,C0039,Pirkums,2023-11-17,100065,1.0,60.04,0.0,,0.0,,
+Electronics,Laptop X,100011,C0002,Pirkums,2023-11-15,100011,1.0,1491.63,0.0,,0.0,,
+Accessories,Wireless Mouse,100253,C0294,Pirkums,2023-11-24,100253,1.0,25.96,0.0,,0.0,,
+Electronics,Tablet A,100604,C0001,Pirkums,2023-12-04,100604,1.0,327.65,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100806,C0001,Pirkums,2023-12-08,100806,1.0,333.3,0.0,,0.0,,
+Smart Home,NordLock Pro,100315,C0001,Pirkums,2023-11-26,100315,1.0,247.46,0.0,,0.0,,
+Accessories,USB-C Cable,100519,C0001,Pirkums,2023-12-02,100519,1.0,28.05,0.0,,0.0,,
+Electronics,Smartphone Z,100466,C0002,Pirkums,2023-11-30,100466,1.0,916.13,0.0,,0.0,,
+Accessories,USB-C Cable,100932,C0132,Pirkums,2023-12-11,100932,1.0,22.2,0.0,,0.0,,
+Smart Home,NordLock Pro,100964,C0003,Pirkums,2023-12-11,100964,1.0,227.48,0.0,,0.0,,
+Accessories,Accessory Bundle,100843,C0006,Pirkums,2023-12-08,100843,1.0,27.11,0.0,,0.0,,
+Smart Home,NordLock Pro,100368,C0029,Pirkums,2023-11-28,100368,1.0,231.33,0.0,,0.0,,
+Accessories,Screen Protector,100146,C0001,Pirkums,2023-11-21,100146,1.0,12.09,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100363,C0020,Pirkums,2023-11-28,100363,1.0,263.87,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100631,C0002,Pirkums,2023-12-04,100631,1.0,328.0,0.0,,0.0,,
+Accessories,Laptop Sleeve,100091,C0001,Pirkums,2023-11-18,100091,1.0,49.35,0.0,,0.0,,
+Electronics,Laptop X,100322,C0011,Pirkums,2023-11-27,100322,1.0,1704.39,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100186,C0041,Pirkums,2023-11-22,100186,1.0,191.23,0.0,,0.0,,
+Accessories,Wireless Mouse,100925,C0003,Pirkums,2023-12-10,100925,0.0,0.0,0.0,,0.0,,
+Smart Home,NordLock Pro,100869,C0056,Pirkums,2023-12-09,100869,1.0,192.27,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100757,C0047,Pirkums,2023-12-07,100757,1.0,459.3,0.0,,0.0,,
+Electronics,Tablet A,100120,C0138,Pirkums,2023-11-19,100120,1.0,374.99,0.0,,0.0,,
+Accessories,Charger,101063,C0037,Pirkums,2023-12-13,101063,1.0,144.0,0.0,,0.0,,
+Smart Home,NordLock Pro,100841,C0016,Pirkums,2023-12-08,100841,1.0,224.32,0.0,,0.0,,
+Accessories,Wireless Mouse,100494,C0059,Pirkums,2023-12-01,100494,1.0,46.58,0.0,,0.0,,
+Accessories,Wireless Mouse,100444,C0001,Pirkums,2023-11-30,100444,1.0,49.02,0.0,,0.0,,
+Smart Home,NordTherm,100339,C0002,Pirkums,2023-11-27,100339,1.0,284.58,0.0,,0.0,,
+Smart Home,NordLock Pro,101109,C0183,Pirkums,2023-12-14,101109,1.0,228.56,0.0,,0.0,,
+Accessories,Screen Protector,100225,C0240,Pirkums,2023-11-24,100225,1.0,28.34,0.0,,0.0,,
+Electronics,Laptop X,100020,C0001,Pirkums,2023-11-15,100020,1.0,1645.89,0.0,,0.0,,
+Accessories,Phone Case,101097,C0276,Pirkums,2023-12-14,101097,1.0,22.51,0.0,,0.0,,
+Electronics,Laptop X,100419,C0002,Pirkums,2023-11-29,100419,1.0,1724.19,0.0,,0.0,,
+Accessories,Charger,101100,C0007,Pirkums,2023-12-14,101100,1.0,19.64,0.0,,0.0,,
+Accessories,Wireless Mouse,100992,C0001,Pirkums,2023-12-12,100992,1.0,50.82,0.0,,0.0,,
+Smart Home,NordPlug,100386,C0069,Pirkums,2023-11-28,100386,1.0,21.62,0.0,,0.0,,
+Accessories,Phone Case,100930,C0037,Pirkums,2023-12-10,100930,1.0,30.63,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100453,C0005,Pirkums,2023-11-30,100453,1.0,247.94,0.0,,0.0,,
+Electronics,Tablet A,100265,C0001,Pirkums,2023-11-25,100265,1.0,662.2,0.0,,0.0,,
+Smart Home,NordLock Pro,101065,C0001,Pirkums,2023-12-13,101065,1.0,237.74,0.0,,0.0,,
+Electronics,Smartphone Z,100161,C0318,Pirkums,2023-11-21,100161,1.0,852.83,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100111,C0188,Pirkums,2023-11-19,100111,1.0,298.0,0.0,,0.0,,
+Electronics,Laptop X,100304,C0008,Pirkums,2023-11-26,100304,1.0,1545.42,0.0,,0.0,,
+Accessories,Laptop Sleeve,100049,C0003,Pirkums,2023-11-17,100049,1.0,24.43,0.0,,0.0,,
+Accessories,Laptop Sleeve,100510,C0001,Pirkums,2023-12-01,100510,1.0,60.32,0.0,,0.0,,
+Smart Home,NordLock Pro,100019,C0034,Pirkums,2023-11-15,100019,1.0,362.48,0.0,,0.0,,
+Electronics,Laptop X,101068,C0052,Pirkums,2023-12-13,101068,1.0,1467.19,0.0,,0.0,,
+Accessories,USB-C Cable,100935,C0002,Pirkums,2023-12-11,100935,1.0,15.08,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,101115,C0307,Pirkums,2023-12-14,101115,1.0,222.14,0.0,,0.0,,
+Accessories,Screen Protector,100886,C0016,Pirkums,2023-12-09,100886,1.0,20.13,0.0,,0.0,,
+Accessories,Wireless Mouse,100276,C0098,Pirkums,2023-11-25,100276,1.0,95.42,0.0,,0.0,,
+Accessories,Screen Protector,100115,C0005,Pirkums,2023-11-19,100115,1.0,29.34,0.0,,0.0,,
+Smart Home,NordLock Pro,100728,C0052,Pirkums,2023-12-06,100728,1.0,209.66,0.0,,0.0,,
+Electronics,Tablet A,101156,C0002,Pirkums,2023-11-24,101156,1.0,386.12,0.0,,0.0,,
+Electronics,Tablet A,100002,C0002,Pirkums,2023-11-15,100002,1.0,488.25,0.0,,0.0,,
+Electronics,Smartphone Z,100228,C0147,Pirkums,2023-11-24,100228,1.0,1055.64,0.0,,0.0,,
+Electronics,Smartphone Z,100134,C0001,Pirkums,2023-11-20,100134,0.0,0.0,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100249,C0060,Pirkums,2023-11-24,100249,1.0,315.48,0.0,,0.0,,
+Electronics,TV Pro,100497,C0224,Pirkums,2023-12-01,100497,1.0,1627.15,0.0,,0.0,,
+Electronics,Smartphone Z,100961,C0003,Pirkums,2023-12-11,100961,1.0,832.85,0.0,,0.0,,
+Accessories,Charger,100336,C0002,Pirkums,2023-11-27,100336,1.0,91.4,0.0,,0.0,,
+Accessories,USB-C Cable,100440,C0012,Pirkums,2023-11-30,100440,1.0,12.61,0.0,,0.0,,
+Electronics,TV Pro,101167,C0001,Pirkums,2023-12-11,101167,1.0,969.19,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100813,C0010,Pirkums,2023-12-08,100813,1.0,300.92,0.0,,0.0,,
+Accessories,Screen Protector,101052,C0137,Pirkums,2023-12-13,101052,1.0,10.44,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100442,C0001,Pirkums,2023-11-30,100442,1.0,306.0,0.0,,0.0,,
+Electronics,Smartphone Z,101163,C0047,Pirkums,2023-12-07,101163,1.0,712.48,0.0,,0.0,,
+Accessories,Laptop Sleeve,101114,C0002,Pirkums,2023-12-14,101114,1.0,32.82,0.0,,0.0,,
+Accessories,Phone Case,100839,C0011,Pirkums,2023-12-08,100839,1.0,24.43,0.0,,0.0,,
+Smart Home,NordLock Pro,101048,C0014,Pirkums,2023-12-13,101048,1.0,183.01,0.0,,0.0,,
+Accessories,Accessory Bundle,101104,C0013,Pirkums,2023-12-14,101104,1.0,83.54,0.0,,0.0,,
+Smart Home,NordLock Pro,101150,C0040,Pirkums,2023-12-12,101150,1.0,370.56,0.0,,0.0,,
+Electronics,Laptop X,100243,C0026,Pirkums,2023-11-24,100243,1.0,1554.67,0.0,,0.0,,
+Electronics,Tablet A,100684,C0001,Pirkums,2023-12-05,100684,1.0,587.1,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,100658,C0002,Pirkums,2023-12-05,100658,1.0,151.84,0.0,,0.0,,
+Electronics,TV Pro,100505,C0007,Pirkums,2023-12-01,100505,1.0,1619.06,0.0,,0.0,,
+Smart Home,NordPlug,100409,C0001,Pirkums,2023-11-29,100409,1.0,21.0,0.0,,0.0,,
+Electronics,NoiseCancel Headphones,101199,C0001,Pirkums,2023-11-24,101199,1.0,364.34,0.0,,0.0,,
+Electronics,Tablet A,101106,C0008,Pirkums,2023-12-14,101106,1.0,635.65,0.0,,0.0,,
+Electronics,Smartphone Z,101062,C0019,Pirkums,2023-12-13,101062,0.0,0.0,0.0,,0.0,,
+Accessories,Phone Case,100141,C0007,Pirkums,2023-11-21,100141,1.0,23.73,0.0,,0.0,,
+Accessories,Charger,100547,C0038,Pirkums,2023-12-02,100547,1.0,49.8,0.0,,0.0,,
+Accessories,Phone Case,100901,C0036,Pirkums,2023-12-10,100901,1.0,69.24,0.0,,0.0,,
+Accessories,Phone Case,100638,C0005,Pirkums,2023-12-04,100638,1.0,19.42,0.0,,0.0,,
+Electronics,Smartphone Z,100689,C0166,Pirkums,2023-12-06,100689,1.0,963.43,0.0,,0.0,,
+Accessories,Accessory Bundle,100622,C0135,Pirkums,2023-12-04,100622,1.0,132.82,0.0,,0.0,,
+Accessories,USB-C Cable,100851,C0022,Pirkums,2023-12-09,100851,0.0,0.0,0.0,,0.0,,
+Electronics,Tablet A,100584,C0013,Pirkums,2023-12-03,100584,1.0,1048.98,0.0,,0.0,,
+Smart Home,NordTherm,100333,C0165,Pirkums,2023-11-27,100333,0.0,0.0,0.0,,0.0,,
+Accessories,Screen Protector,101116,C0002,Pirkums,2023-12-14,101116,1.0,9.56,0.0,,0.0,,
+Smart Home,NordLock Pro,101105,C0218,Pirkums,2023-12-14,101105,1.0,221.88,0.0,,0.0,,
+Smart Home,NordLock Pro,100577,C0002,Atmaksa,2023-12-12,R000006,0.0,0.0,1.0,427.0,0.0,,
+Electronics,Smartphone Z,100262,C0033,Atmaksa,2023-12-02,R000016,0.0,0.0,1.0,,1.0,,
+Electronics,Tablet A,100374,C0001,Atmaksa,2023-12-04,R000033,0.0,0.0,1.0,798.57,0.0,,
+Accessories,Charger,101165,C0002,Atmaksa,2023-12-20,R000041,0.0,0.0,0.0,0.0,0.0,,
+Smart Home,NordLock Pro,100750,C0003,Atmaksa,2023-12-12,R000038,0.0,0.0,1.0,380.9,0.0,,
+Accessories,Accessory Bundle,100655,C0023,Atmaksa,2023-12-13,R000018,0.0,0.0,0.0,0.0,0.0,,
+Accessories,Wireless Mouse,100067,C0003,Atmaksa,2023-11-23,R000005,0.0,0.0,1.0,56.08,0.0,,
+Smart Home,NordLock Pro,100140,C0199,Atmaksa,2023-11-25,R000024,0.0,0.0,1.0,222.11,0.0,,
+Electronics,Smartphone Z,100563,C0008,Atmaksa,2023-12-15,R000001,0.0,0.0,1.0,855.14,0.0,,
+Smart Home,NordLock Pro,100713,C0030,Atmaksa,2023-12-12,R000022,0.0,0.0,1.0,239.0,0.0,,
+Electronics,NoiseCancel Headphones,100599,C0001,Atmaksa,2023-12-17,R000028,0.0,0.0,1.0,308.58,0.0,,
+Electronics,Laptop X,100727,C0050,Atmaksa,2023-12-12,R000026,0.0,0.0,1.0,1588.34,0.0,,
+Smart Home,NordLock Pro,101033,C0002,Atmaksa,2023-12-21,R000037,0.0,0.0,1.0,416.0,0.0,,
+Electronics,Tablet A,100827,C0013,Atmaksa,2023-12-20,R000002,0.0,0.0,1.0,665.07,0.0,,
+Smart Home,NordLock Pro,101109,C0183,Atmaksa,2023-12-19,R000045,0.0,0.0,1.0,228.56,0.0,,
+Smart Home,NordLock Pro,100315,C0001,Atmaksa,2023-11-29,R000044,0.0,0.0,1.0,247.46,0.0,,
+Smart Home,NordLock Pro,101065,C0001,Atmaksa,2023-12-18,R000046,0.0,0.0,1.0,237.74,0.0,,
+Electronics,NoiseCancel Headphones,100557,C0003,Atmaksa,2023-12-13,R000029,0.0,0.0,1.0,186.46,0.0,,
+Accessories,Screen Protector,101116,C0002,Atmaksa,2023-12-17,R000047,0.0,0.0,1.0,9.56,0.0,,
+Smart Home,NordLock Pro,100815,C0282,Atmaksa,2023-12-17,R000027,0.0,0.0,1.0,210.2,0.0,,
+Electronics,Tablet A,100812,C0006,Atmaksa,2023-12-18,R000042,0.0,0.0,1.0,940.22,0.0,,
+Smart Home,NordLock Pro,101057,C0004,Atmaksa,2023-12-22,R000043,0.0,0.0,1.0,223.76,0.0,,
+Smart Home,NordLock Pro,100868,C0002,Atmaksa,2023-12-15,R000040,0.0,0.0,1.0,374.0,0.0,,
+Accessories,Charger,100301,C0046,Atmaksa,2023-12-06,R000009,0.0,0.0,1.0,15.37,0.0,,
+Smart Home,NordLock Pro,100962,C0006,Atmaksa,2023-12-21,R000020,0.0,0.0,0.0,0.0,0.0,,
+Accessories,Wireless Mouse,100598,C0070,Atmaksa,2023-12-09,R000030,0.0,0.0,0.0,0.0,0.0,,
+Smart Home,NordLock Pro,100942,C0018,Atmaksa,2023-12-21,R000035,0.0,0.0,1.0,228.75,0.0,,
+Electronics,NoiseCancel Headphones,101037,C0003,Atmaksa,2023-12-27,R000007,0.0,0.0,1.0,308.13,0.0,,
+Smart Home,NordLock Pro,100663,C0066,Atmaksa,2023-12-12,R000011,0.0,0.0,1.0,200.01,0.0,,
+Smart Home,NordLock Pro,100645,C0076,Atmaksa,2023-12-08,R000031,0.0,0.0,1.0,200.03,0.0,,
+Smart Home,NordLock Pro,100816,C0031,Atmaksa,2023-12-16,R000017,0.0,0.0,1.0,207.28,0.0,,
+Smart Home,NordLock Pro,100650,C0054,Atmaksa,2023-12-15,R000023,0.0,0.0,1.0,213.11,0.0,,
+Smart Home,NordLock Pro,100838,C0003,Atmaksa,2023-12-16,R000012,0.0,0.0,0.0,0.0,0.0,,
+Accessories,Accessory Bundle,100918,C0035,Atmaksa,2023-12-14,R000013,0.0,0.0,1.0,98.54,0.0,,
+Accessories,Phone Case,100004,C0019,Atmaksa,2023-11-21,R000032,0.0,0.0,1.0,36.72,0.0,,
+Accessories,Screen Protector,100606,C0003,Atmaksa,2023-12-14,R000014,0.0,0.0,1.0,10.0,0.0,,
+Electronics,Tablet A,101193,C0187,Atmaksa,2023-12-27,R000034,0.0,0.0,0.0,0.0,0.0,,
+Electronics,TV Pro,100365,C0023,Atmaksa,2023-12-06,R000036,0.0,0.0,1.0,1015.17,0.0,,
+Smart Home,NordLock Pro,101147,C0276,Atmaksa,2023-11-28,R000015,0.0,0.0,1.0,205.21,0.0,,
+Accessories,Accessory Bundle,100487,C0240,Atmaksa,2023-12-05,R000039,0.0,0.0,1.0,27.89,0.0,,
+Electronics,Laptop X,100842,C0007,Atmaksa,2023-12-24,R000004,0.0,0.0,1.0,1714.94,0.0,,
+Smart Home,NordLock Pro,100802,C0183,Atmaksa,2023-12-17,R000010,0.0,0.0,1.0,200.86,0.0,,
+Smart Home,NordLock Pro,100591,C0017,Atmaksa,2023-12-10,R000019,0.0,0.0,1.0,239.52,0.0,,
+Electronics,NoiseCancel Headphones,100261,C0010,Atmaksa,2023-12-07,R000003,0.0,0.0,1.0,258.75,0.0,,
+Accessories,Screen Protector,101174,C0008,Atmaksa,2023-12-07,R000025,0.0,0.0,1.0,25.23,0.0,,
+Smart Home,NordLock Pro,100786,C0112,Atmaksa,2023-12-14,R000008,0.0,0.0,1.0,245.31,0.0,,
+Smart Home,NordLock Pro,100963,C0024,Atmaksa,2023-12-15,R000021,0.0,0.0,1.0,206.0,0.0,,
+Electronics,TV Pro,100859,C0047,Ziņa,2023-12-12,T000201,0.0,0.0,0.0,,0.0,Preces kvalitāte,Darījums
+Nav noteikts,Nav noteikts,,C0030,Ziņa,2023-11-21,T000007,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Nav noteikts,Nav noteikts,,C0237,Ziņa,2023-12-18,T000288,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Nav noteikts
+Smart Home,NordLock Pro,100503,C0122,Ziņa,2023-12-09,T000150,0.0,0.0,0.0,,0.0,Atmaksa,Darījums
+Smart Home,NordLock Pro,,C0004,Ziņa,2023-11-29,T000063,0.0,0.0,0.0,,0.0,Savienojums,Tekstā minēts modelis
+Nav noteikts,Nav noteikts,,C0145,Ziņa,2023-12-06,T000113,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Nav noteikts,Nav noteikts,,C0010,Ziņa,2023-12-14,T000227,0.0,0.0,0.0,,0.0,Baterija,Pretruna
+Nav noteikts,Nav noteikts,,C0240,Ziņa,2023-11-26,T000037,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Smart Home,NordLock Pro,101024,C0003,Ziņa,2023-12-21,T000334,0.0,0.0,0.0,,0.0,Baterija,Darījums
+Nav noteikts,Nav noteikts,,C0086,Ziņa,2023-11-29,T000065,0.0,0.0,0.0,,0.0,Atmaksa,Nav noteikts
+Electronics,TV Pro,100512,C0042,Ziņa,2023-12-15,T000232,0.0,0.0,0.0,,0.0,Atmaksa,Darījums
+Smart Home,NordLock Pro,,C0082,Ziņa,2023-11-24,T000018,0.0,0.0,0.0,,0.0,Baterija,Tekstā minēts modelis
+Smart Home,NordLock Pro,101101,C0004,Ziņa,2023-12-17,T000264,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Darījums
+Electronics,TV Pro,100512,C0042,Ziņa,2023-12-13,T000209,0.0,0.0,0.0,,0.0,Preces kvalitāte,Darījums
+Smart Home,NordLock Pro,,C0034,Ziņa,2023-12-20,T000322,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Tekstā minēts modelis
+Smart Home,NordLock Pro,100977,C0017,Ziņa,2023-12-16,T000254,0.0,0.0,0.0,,0.0,Savienojums,Darījums
+Smart Home,NordLock Pro,,C0267,Ziņa,2023-12-08,T000130,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Tekstā minēts modelis
+Electronics,NoiseCancel Headphones,100311,C0191,Ziņa,2023-12-01,T000077,0.0,0.0,0.0,,0.0,Piegāde,Darījums
+Nav noteikts,Nav noteikts,,C0026,Ziņa,2023-12-15,T000243,0.0,0.0,0.0,,0.0,Savienojums,Nav noteikts
+Nav noteikts,Nav noteikts,,C0122,Ziņa,2023-11-25,T000028,0.0,0.0,0.0,,0.0,Preces kvalitāte,Nav noteikts
+Electronics,Tablet A,100114,C0148,Ziņa,2023-11-21,T000003,0.0,0.0,0.0,,0.0,Preces kvalitāte,Darījums
+Nav noteikts,Nav noteikts,,C0084,Ziņa,2023-12-04,T000102,0.0,0.0,0.0,,0.0,Atmaksa,Nav noteikts
+Smart Home,NordLock Pro,100977,C0017,Ziņa,2023-12-11,T000181,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Darījums
+Smart Home,NordLock Pro,100503,C0122,Ziņa,2023-12-16,T000257,0.0,0.0,0.0,,0.0,Baterija,Darījums
+Nav noteikts,Nav noteikts,,C0115,Ziņa,2023-12-09,T000146,0.0,0.0,0.0,,0.0,Baterija,Pretruna
+Smart Home,NordLock Pro,,C0117,Ziņa,2023-12-17,T000273,0.0,0.0,0.0,,0.0,Baterija,Tekstā minēts modelis
+Nav noteikts,Nav noteikts,,C0083,Ziņa,2023-12-09,T000158,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Smart Home,NordPlug,101197,C0065,Ziņa,2023-11-29,T000066,0.0,0.0,0.0,,0.0,Atmaksa,Darījums
+Electronics,Smartphone Z,100219,C0249,Ziņa,2023-11-30,T000070,0.0,0.0,0.0,,0.0,Atmaksa,Darījums
+Smart Home,NordLock Pro,101147,C0276,Ziņa,2023-12-17,T000263,0.0,0.0,0.0,,0.0,Baterija,Darījums
+Nav noteikts,Nav noteikts,,C0076,Ziņa,2023-12-18,T000291,0.0,0.0,0.0,,0.0,Savienojums,Pretruna
+Nav noteikts,Nav noteikts,,C0158,Ziņa,2023-11-24,T000024,0.0,0.0,0.0,,0.0,Savienojums,Nav noteikts
+Nav noteikts,Nav noteikts,,C0016,Ziņa,2023-12-08,T000129,0.0,0.0,0.0,,0.0,Savienojums,Pretruna
+Smart Home,NordLock Pro,101147,C0276,Ziņa,2023-12-03,T000096,0.0,0.0,0.0,,0.0,Piegāde,Darījums
+Smart Home,NordLock Pro,,C0044,Ziņa,2023-12-01,T000076,0.0,0.0,0.0,,0.0,Savienojums,Tekstā minēts modelis
+Nav noteikts,Nav noteikts,,C0073,Ziņa,2023-11-23,T000013,0.0,0.0,0.0,,0.0,Preces kvalitāte,Nav noteikts
+Nav noteikts,Nav noteikts,,C0042,Ziņa,2023-12-10,T000172,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Pretruna
+Nav noteikts,Nav noteikts,,C0057,Ziņa,2023-11-21,T000009,0.0,0.0,0.0,,0.0,Atmaksa,Nav noteikts
+Nav noteikts,Nav noteikts,,C0078,Ziņa,2023-12-08,T000136,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Pretruna
+Nav noteikts,Nav noteikts,,C0013,Ziņa,2023-11-23,T000014,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Nav noteikts,Nav noteikts,,C0042,Ziņa,2023-12-12,T000200,0.0,0.0,0.0,,0.0,Baterija,Pretruna
+Accessories,Screen Protector,100506,C0057,Ziņa,2023-12-03,T000087,0.0,0.0,0.0,,0.0,Preces kvalitāte,Darījums
+Accessories,Laptop Sleeve,100846,C0054,Ziņa,2023-12-15,T000238,0.0,0.0,0.0,,0.0,Savienojums,Darījums
+Electronics,TV Pro,100936,C0151,Ziņa,2023-12-13,T000211,0.0,0.0,0.0,,0.0,Piegāde,Darījums
+Smart Home,NordLock Pro,100455,C0117,Ziņa,2023-12-09,T000145,0.0,0.0,0.0,,0.0,Baterija,Darījums
+Smart Home,NordLock Pro,100774,C0058,Ziņa,2023-12-10,T000164,0.0,0.0,0.0,,0.0,Baterija,Darījums
+Nav noteikts,Nav noteikts,,C0017,Ziņa,2023-12-06,T000118,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Nav noteikts,Nav noteikts,,C0004,Ziņa,2023-12-20,T000315,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Smart Home,NordLock Pro,100455,C0117,Ziņa,2023-12-21,T000328,0.0,0.0,0.0,,0.0,Savienojums,Darījums
+Smart Home,NordLock Pro,100470,C0200,Ziņa,2023-12-18,T000280,0.0,0.0,0.0,,0.0,Atmaksa,Darījums
+Nav noteikts,Nav noteikts,,C0169,Ziņa,2023-11-28,T000050,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Electronics,Tablet A,100381,C0073,Ziņa,2023-11-29,T000061,0.0,0.0,0.0,,0.0,Atmaksa,Darījums
+Smart Home,NordLock Pro,100786,C0112,Ziņa,2023-12-08,T000138,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Darījums
+Nav noteikts,Nav noteikts,,C0242,Ziņa,2023-11-20,T000002,0.0,0.0,0.0,,0.0,Atmaksa,Nav noteikts
+Nav noteikts,Nav noteikts,,C0097,Ziņa,2023-11-28,T000049,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Smart Home,NordLock Pro,,C0085,Ziņa,2023-12-19,T000303,0.0,0.0,0.0,,0.0,Baterija,Tekstā minēts modelis
+Smart Home,NordLock Pro,100815,C0282,Ziņa,2023-12-17,T000271,0.0,0.0,0.0,,0.0,Preces kvalitāte,Darījums
+Nav noteikts,Nav noteikts,,C0218,Ziņa,2023-12-19,T000294,0.0,0.0,0.0,,0.0,Atmaksa,Nav noteikts
+Nav noteikts,Nav noteikts,,C0059,Ziņa,2023-12-10,T000161,0.0,0.0,0.0,,0.0,Baterija,Pretruna
+Accessories,Charger,100392,C0026,Ziņa,2023-11-28,T000055,0.0,0.0,0.0,,0.0,Preces kvalitāte,Darījums
+Smart Home,NordLock Pro,,C0001,Ziņa,2023-12-21,T000330,0.0,0.0,0.0,,0.0,Baterija,Tekstā minēts modelis
+Smart Home,NordLock Pro,,C0073,Ziņa,2023-11-22,T000011,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Tekstā minēts modelis
+Nav noteikts,Nav noteikts,,C0085,Ziņa,2023-11-29,T000062,0.0,0.0,0.0,,0.0,Preces kvalitāte,Nav noteikts
+Smart Home,NordLock Pro,100503,C0122,Ziņa,2023-12-17,T000262,0.0,0.0,0.0,,0.0,Atmaksa,Darījums
+Nav noteikts,Nav noteikts,,C0223,Ziņa,2023-11-24,T000025,0.0,0.0,0.0,,0.0,Preces kvalitāte,Nav noteikts
+Accessories,Accessory Bundle,100257,C0013,Ziņa,2023-11-24,T000016,0.0,0.0,0.0,,0.0,Piegāde,Darījums
+Nav noteikts,Nav noteikts,,C0102,Ziņa,2023-12-08,T000142,0.0,0.0,0.0,,0.0,Atmaksa,Nav noteikts
+Smart Home,NordLock Pro,100640,C0257,Ziņa,2023-12-20,T000312,0.0,0.0,0.0,,0.0,Baterija,Darījums
+Nav noteikts,Nav noteikts,,C0137,Ziņa,2023-11-29,T000067,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Nav noteikts,Nav noteikts,,C0294,Ziņa,2023-12-19,T000298,0.0,0.0,0.0,,0.0,Baterija,Nav noteikts
+Smart Home,NordLock Pro,100383,C0237,Ziņa,2023-12-18,T000281,0.0,0.0,0.0,,0.0,Baterija,Darījums
+Nav noteikts,Nav noteikts,,C0048,Ziņa,2023-12-03,T000093,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Smart Home,NordLock Pro,,C0062,Ziņa,2023-12-08,T000133,0.0,0.0,0.0,,0.0,Savienojums,Tekstā minēts modelis
+Nav noteikts,Nav noteikts,,C0085,Ziņa,2023-12-18,T000282,0.0,0.0,0.0,,0.0,Baterija,Nav noteikts
+Nav noteikts,Nav noteikts,,C0312,Ziņa,2023-12-06,T000114,0.0,0.0,0.0,,0.0,Baterija,Pretruna
+Smart Home,NordLock Pro,100140,C0199,Ziņa,2023-12-13,T000212,0.0,0.0,0.0,,0.0,Savienojums,Darījums
+Electronics,NoiseCancel Headphones,100261,C0010,Ziņa,2023-11-26,T000038,0.0,0.0,0.0,,0.0,Piegāde,Darījums
+Smart Home,NordLock Pro,100503,C0122,Ziņa,2023-12-21,T000327,0.0,0.0,0.0,,0.0,Piegāde,Darījums
+Nav noteikts,Nav noteikts,,C0022,Ziņa,2023-12-14,T000224,0.0,0.0,0.0,,0.0,Baterija,Pretruna
+Nav noteikts,Nav noteikts,,C0218,Ziņa,2023-12-10,T000173,0.0,0.0,0.0,,0.0,Savienojums,Nav noteikts
+Accessories,Phone Case,100597,C0176,Ziņa,2023-12-09,T000159,0.0,0.0,0.0,,0.0,Preces kvalitāte,Darījums
+Smart Home,NordLock Pro,100140,C0199,Ziņa,2023-12-10,T000174,0.0,0.0,0.0,,0.0,Baterija,Darījums
+Nav noteikts,Nav noteikts,,C0013,Ziņa,2023-12-07,T000121,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Smart Home,NordLock Pro,100663,C0066,Ziņa,2023-12-08,T000143,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Darījums
+Accessories,Charger,100305,C0160,Ziņa,2023-12-19,T000300,0.0,0.0,0.0,,0.0,Preces kvalitāte,Darījums
+Nav noteikts,Nav noteikts,,C0025,Ziņa,2023-12-10,T000169,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Pretruna
+Nav noteikts,Nav noteikts,,C0225,Ziņa,2023-12-04,T000099,0.0,0.0,0.0,,0.0,Preces kvalitāte,Nav noteikts
+Nav noteikts,Nav noteikts,,C0224,Ziņa,2023-12-03,T000091,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Nav noteikts
+Accessories,Laptop Sleeve,100846,C0054,Ziņa,2023-12-19,T000308,0.0,0.0,0.0,,0.0,Preces kvalitāte,Darījums
+Electronics,TV Pro,100162,C0081,Ziņa,2023-12-13,T000217,0.0,0.0,0.0,,0.0,Savienojums,Darījums
+Smart Home,NordLock Pro,100643,C0005,Ziņa,2023-12-04,T000097,0.0,0.0,0.0,,0.0,Atmaksa,Darījums
+Electronics,Laptop X,101094,C0030,Ziņa,2023-12-16,T000258,0.0,0.0,0.0,,0.0,Preces kvalitāte,Darījums
+Accessories,USB-C Cable,100644,C0301,Ziņa,2023-12-09,T000148,0.0,0.0,0.0,,0.0,Savienojums,Darījums
+Nav noteikts,Nav noteikts,,C0198,Ziņa,2023-12-20,T000325,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Nav noteikts,Nav noteikts,,C0031,Ziņa,2023-12-01,T000080,0.0,0.0,0.0,,0.0,Preces kvalitāte,Nav noteikts
+Smart Home,NordLock Pro,100838,C0003,Ziņa,2023-12-08,T000144,0.0,0.0,0.0,,0.0,Preces kvalitāte,Darījums
+Smart Home,NordPlug,101131,C0008,Ziņa,2023-12-19,T000302,0.0,0.0,0.0,,0.0,Atmaksa,Darījums
+Nav noteikts,Nav noteikts,,C0238,Ziņa,2023-11-24,T000021,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Nav noteikts,Nav noteikts,,C0031,Ziņa,2023-12-18,T000286,0.0,0.0,0.0,,0.0,Baterija,Pretruna
+Electronics,Tablet A,100865,C0055,Ziņa,2023-12-16,T000256,0.0,0.0,0.0,,0.0,Savienojums,Darījums
+Smart Home,NordLock Pro,100728,C0052,Ziņa,2023-12-06,T000120,0.0,0.0,0.0,,0.0,Baterija,Darījums
+Nav noteikts,Nav noteikts,,C0160,Ziņa,2023-11-24,T000022,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Accessories,Charger,100754,C0006,Ziņa,2023-12-07,T000122,0.0,0.0,0.0,,0.0,Preces kvalitāte,Darījums
+Smart Home,NordLock Pro,100446,C0026,Ziņa,2023-12-13,T000205,0.0,0.0,0.0,,0.0,Baterija,Darījums
+Nav noteikts,Nav noteikts,,C0106,Ziņa,2023-12-05,T000104,0.0,0.0,0.0,,0.0,Atmaksa,Nav noteikts
+Electronics,Smartphone Z,100357,C0208,Ziņa,2023-12-15,T000233,0.0,0.0,0.0,,0.0,Preces kvalitāte,Darījums
+Nav noteikts,Nav noteikts,,C0008,Ziņa,2023-12-18,T000277,0.0,0.0,0.0,,0.0,Baterija,Pretruna
+Smart Home,NordLock Pro,101147,C0276,Ziņa,2023-12-11,T000182,0.0,0.0,0.0,,0.0,Savienojums,Darījums
+Smart Home,NordLock Pro,100721,C0085,Ziņa,2023-12-14,T000226,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Darījums
+Nav noteikts,Nav noteikts,,C0191,Ziņa,2023-12-02,T000085,0.0,0.0,0.0,,0.0,Baterija,Pretruna
+Nav noteikts,Nav noteikts,,C0026,Ziņa,2023-12-08,T000141,0.0,0.0,0.0,,0.0,Atmaksa,Nav noteikts
+Nav noteikts,Nav noteikts,,C0006,Ziņa,2023-12-13,T000215,0.0,0.0,0.0,,0.0,Atmaksa,Nav noteikts
+Smart Home,NordLock Pro,,C0017,Ziņa,2023-12-19,T000301,0.0,0.0,0.0,,0.0,Savienojums,Tekstā minēts modelis
+Smart Home,NordLock Pro,100752,C0271,Ziņa,2023-12-09,T000157,0.0,0.0,0.0,,0.0,Savienojums,Darījums
+Smart Home,NordLock Pro,100774,C0058,Ziņa,2023-12-18,T000290,0.0,0.0,0.0,,0.0,Savienojums,Darījums
+Nav noteikts,Nav noteikts,,C0023,Ziņa,2023-12-11,T000178,0.0,0.0,0.0,,0.0,Preces kvalitāte,Nav noteikts
+Nav noteikts,Nav noteikts,,C0240,Ziņa,2023-12-09,T000149,0.0,0.0,0.0,,0.0,Baterija,Pretruna
+Smart Home,NordLock Pro,,C0064,Ziņa,2023-11-28,T000048,0.0,0.0,0.0,,0.0,Baterija,Tekstā minēts modelis
+Electronics,NoiseCancel Headphones,100261,C0010,Ziņa,2023-11-27,T000041,0.0,0.0,0.0,,0.0,Preces kvalitāte,Darījums
+Smart Home,NordLock Pro,,C0033,Ziņa,2023-11-24,T000017,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Tekstā minēts modelis
+Smart Home,NordLock Pro,100696,C0135,Ziņa,2023-12-13,T000206,0.0,0.0,0.0,,0.0,Piegāde,Darījums
+Accessories,Wireless Mouse,100796,C0145,Ziņa,2023-12-08,T000137,0.0,0.0,0.0,,0.0,Preces kvalitāte,Darījums
+Smart Home,NordLock Pro,100752,C0271,Ziņa,2023-12-15,T000231,0.0,0.0,0.0,,0.0,Savienojums,Darījums
+Accessories,USB-C Cable,100784,C0019,Ziņa,2023-12-09,T000147,0.0,0.0,0.0,,0.0,Preces kvalitāte,Darījums
+Smart Home,NordLock Pro,,C0307,Ziņa,2023-12-11,T000187,0.0,0.0,0.0,,0.0,Baterija,Tekstā minēts modelis
+Nav noteikts,Nav noteikts,,C0253,Ziņa,2023-12-20,T000310,0.0,0.0,0.0,,0.0,Baterija,Pretruna
+Smart Home,NordLock Pro,100503,C0122,Ziņa,2023-12-12,T000191,0.0,0.0,0.0,,0.0,Savienojums,Darījums
+Nav noteikts,Nav noteikts,,C0022,Ziņa,2023-12-03,T000088,0.0,0.0,0.0,,0.0,Preces kvalitāte,Nav noteikts
+Smart Home,NordLock Pro,,C0029,Ziņa,2023-12-18,T000293,0.0,0.0,0.0,,0.0,Baterija,Tekstā minēts modelis
+Smart Home,NordLock Pro,100815,C0282,Ziņa,2023-12-18,T000276,0.0,0.0,0.0,,0.0,Savienojums,Darījums
+Accessories,USB-C Cable,100509,C0015,Ziņa,2023-12-01,T000079,0.0,0.0,0.0,,0.0,Piegāde,Darījums
+Nav noteikts,Nav noteikts,,C0229,Ziņa,2023-12-10,T000166,0.0,0.0,0.0,,0.0,Baterija,Pretruna
+Accessories,Charger,100504,C0037,Ziņa,2023-12-01,T000075,0.0,0.0,0.0,,0.0,Piegāde,Darījums
+Nav noteikts,Nav noteikts,,C0106,Ziņa,2023-12-08,T000140,0.0,0.0,0.0,,0.0,Savienojums,Nav noteikts
+Electronics,NoiseCancel Headphones,100813,C0010,Ziņa,2023-12-14,T000223,0.0,0.0,0.0,,0.0,Atmaksa,Darījums
+Smart Home,NordLock Pro,100503,C0122,Ziņa,2023-12-09,T000151,0.0,0.0,0.0,,0.0,Savienojums,Darījums
+Nav noteikts,Nav noteikts,,C0025,Ziņa,2023-12-11,T000175,0.0,0.0,0.0,,0.0,Baterija,Pretruna
+Accessories,Charger,101165,C0002,Ziņa,2023-12-11,T000186,0.0,0.0,0.0,,0.0,Piegāde,Darījums
+Nav noteikts,Nav noteikts,,C0070,Ziņa,2023-12-18,T000285,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Pretruna
+Smart Home,NordLock Pro,100802,C0183,Ziņa,2023-12-11,T000176,0.0,0.0,0.0,,0.0,Baterija,Darījums
+Smart Home,NordLock Pro,101076,C0005,Ziņa,2023-12-18,T000275,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Darījums
+Smart Home,NordPlug,101131,C0008,Ziņa,2023-12-16,T000251,0.0,0.0,0.0,,0.0,Savienojums,Darījums
+Electronics,TV Pro,100285,C0020,Ziņa,2023-11-25,T000034,0.0,0.0,0.0,,0.0,Preces kvalitāte,Darījums
+Smart Home,NordLock Pro,,C0052,Ziņa,2023-12-08,T000139,0.0,0.0,0.0,,0.0,Baterija,Tekstā minēts modelis
+Nav noteikts,Nav noteikts,,C0187,Ziņa,2023-12-14,T000225,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Nav noteikts
+Smart Home,NordLock Pro,,C0058,Ziņa,2023-12-18,T000283,0.0,0.0,0.0,,0.0,Baterija,Tekstā minēts modelis
+Nav noteikts,Nav noteikts,,C0016,Ziņa,2023-12-20,T000317,0.0,0.0,0.0,,0.0,Baterija,Pretruna
+Nav noteikts,Nav noteikts,,C0008,Ziņa,2023-12-11,T000177,0.0,0.0,0.0,,0.0,Baterija,Pretruna
+Smart Home,NordLock Pro,,C0282,Ziņa,2023-12-15,T000235,0.0,0.0,0.0,,0.0,Baterija,Tekstā minēts modelis
+Smart Home,NordLock Pro,,C0244,Ziņa,2023-11-22,T000012,0.0,0.0,0.0,,0.0,Savienojums,Tekstā minēts modelis
+Nav noteikts,Nav noteikts,,C0118,Ziņa,2023-11-28,T000046,0.0,0.0,0.0,,0.0,Atmaksa,Nav noteikts
+Smart Home,NordLock Pro,100267,C0182,Ziņa,2023-11-27,T000042,0.0,0.0,0.0,,0.0,Piegāde,Darījums
+Nav noteikts,Nav noteikts,,C0187,Ziņa,2023-11-25,T000027,0.0,0.0,0.0,,0.0,Preces kvalitāte,Nav noteikts
+Nav noteikts,Nav noteikts,,C0014,Ziņa,2023-11-25,T000032,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Smart Home,NordLock Pro,100871,C0075,Ziņa,2023-12-11,T000179,0.0,0.0,0.0,,0.0,Baterija,Darījums
+Nav noteikts,Nav noteikts,,C0157,Ziņa,2023-11-25,T000035,0.0,0.0,0.0,,0.0,Baterija,Pretruna
+Smart Home,NordLock Pro,100999,C0052,Ziņa,2023-12-12,T000198,0.0,0.0,0.0,,0.0,Baterija,Darījums
+Smart Home,NordLock Pro,,C0059,Ziņa,2023-12-03,T000092,0.0,0.0,0.0,,0.0,Baterija,Tekstā minēts modelis
+Smart Home,NordLock Pro,100663,C0066,Ziņa,2023-12-11,T000185,0.0,0.0,0.0,,0.0,Savienojums,Darījums
+Accessories,Charger,100350,C0038,Ziņa,2023-11-29,T000058,0.0,0.0,0.0,,0.0,Savienojums,Darījums
+Nav noteikts,Nav noteikts,,C0301,Ziņa,2023-12-17,T000265,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Pretruna
+Nav noteikts,Nav noteikts,,C0064,Ziņa,2023-12-05,T000109,0.0,0.0,0.0,,0.0,Preces kvalitāte,Nav noteikts
+Electronics,NoiseCancel Headphones,100453,C0005,Ziņa,2023-11-30,T000072,0.0,0.0,0.0,,0.0,Preces kvalitāte,Darījums
+Smart Home,NordLock Pro,,C0029,Ziņa,2023-12-11,T000188,0.0,0.0,0.0,,0.0,Baterija,Tekstā minēts modelis
+Nav noteikts,Nav noteikts,,C0011,Ziņa,2023-12-13,T000208,0.0,0.0,0.0,,0.0,Baterija,Pretruna
+Smart Home,NordLock Pro,100074,C0129,Ziņa,2023-12-10,T000162,0.0,0.0,0.0,,0.0,Baterija,Darījums
+Smart Home,NordLock Pro,,C0084,Ziņa,2023-12-06,T000116,0.0,0.0,0.0,,0.0,Baterija,Tekstā minēts modelis
+Nav noteikts,Nav noteikts,,C0158,Ziņa,2023-12-09,T000155,0.0,0.0,0.0,,0.0,Baterija,Nav noteikts
+Nav noteikts,Nav noteikts,,C0224,Ziņa,2023-11-25,T000031,0.0,0.0,0.0,,0.0,Atmaksa,Nav noteikts
+Nav noteikts,Nav noteikts,,C0203,Ziņa,2023-11-25,T000036,0.0,0.0,0.0,,0.0,Atmaksa,Nav noteikts
+Nav noteikts,Nav noteikts,,C0135,Ziņa,2023-11-30,T000073,0.0,0.0,0.0,,0.0,Preces kvalitāte,Nav noteikts
+Smart Home,NordLock Pro,,C0035,Ziņa,2023-12-15,T000240,0.0,0.0,0.0,,0.0,Baterija,Tekstā minēts modelis
+Nav noteikts,Nav noteikts,,C0010,Ziņa,2023-12-20,T000318,0.0,0.0,0.0,,0.0,Savienojums,Nav noteikts
+Smart Home,NordLock Pro,100774,C0058,Ziņa,2023-12-21,T000326,0.0,0.0,0.0,,0.0,Piegāde,Darījums
+Smart Home,NordLock Pro,100325,C0125,Ziņa,2023-11-28,T000051,0.0,0.0,0.0,,0.0,Piegāde,Darījums
+Electronics,TV Pro,100512,C0042,Ziņa,2023-12-20,T000316,0.0,0.0,0.0,,0.0,Piegāde,Darījums
+Nav noteikts,Nav noteikts,,C0316,Ziņa,2023-12-20,T000319,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Nav noteikts
+Nav noteikts,Nav noteikts,,C0023,Ziņa,2023-12-02,T000083,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Nav noteikts,Nav noteikts,,C0166,Ziņa,2023-11-21,T000008,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Smart Home,NordLock Pro,101105,C0218,Ziņa,2023-12-15,T000241,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Darījums
+Nav noteikts,Nav noteikts,,C0307,Ziņa,2023-11-27,T000043,0.0,0.0,0.0,,0.0,Preces kvalitāte,Nav noteikts
+Smart Home,NordCam Mini,100306,C0012,Ziņa,2023-11-29,T000059,0.0,0.0,0.0,,0.0,Preces kvalitāte,Darījums
+Smart Home,NordLock Pro,100861,C0046,Ziņa,2023-12-16,T000255,0.0,0.0,0.0,,0.0,Preces kvalitāte,Darījums
+Nav noteikts,Nav noteikts,,C0065,Ziņa,2023-11-23,T000015,0.0,0.0,0.0,,0.0,Atmaksa,Nav noteikts
+Smart Home,NordLock Pro,100258,C0099,Ziņa,2023-12-20,T000323,0.0,0.0,0.0,,0.0,Piegāde,Darījums
+Electronics,NoiseCancel Headphones,101115,C0307,Ziņa,2023-12-18,T000284,0.0,0.0,0.0,,0.0,Atmaksa,Darījums
+Nav noteikts,Nav noteikts,,C0023,Ziņa,2023-12-08,T000131,0.0,0.0,0.0,,0.0,Baterija,Pretruna
+Nav noteikts,Nav noteikts,,C0238,Ziņa,2023-12-12,T000193,0.0,0.0,0.0,,0.0,Atmaksa,Nav noteikts
+Nav noteikts,Nav noteikts,,C0030,Ziņa,2023-12-13,T000203,0.0,0.0,0.0,,0.0,Savienojums,Nav noteikts
+Smart Home,NordLock Pro,,C0031,Ziņa,2023-12-13,T000218,0.0,0.0,0.0,,0.0,Baterija,Tekstā minēts modelis
+Nav noteikts,Nav noteikts,,C0039,Ziņa,2023-11-29,T000060,0.0,0.0,0.0,,0.0,Atmaksa,Nav noteikts
+Nav noteikts,Nav noteikts,,C0090,Ziņa,2023-12-15,T000236,0.0,0.0,0.0,,0.0,Baterija,Pretruna
+Smart Home,NordLock Pro,100267,C0182,Ziņa,2023-12-19,T000304,0.0,0.0,0.0,,0.0,Savienojums,Darījums
+Nav noteikts,Nav noteikts,,C0178,Ziņa,2023-11-30,T000071,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Nav noteikts,Nav noteikts,,C0103,Ziņa,2023-12-02,T000082,0.0,0.0,0.0,,0.0,Preces kvalitāte,Nav noteikts
+Accessories,Laptop Sleeve,100790,C0041,Ziņa,2023-12-11,T000190,0.0,0.0,0.0,,0.0,Piegāde,Darījums
+Smart Home,NordLock Pro,,C0075,Ziņa,2023-12-10,T000171,0.0,0.0,0.0,,0.0,Baterija,Tekstā minēts modelis
+Accessories,Accessory Bundle,100954,C0187,Ziņa,2023-12-11,T000180,0.0,0.0,0.0,,0.0,Piegāde,Darījums
+Smart Home,NordLock Pro,100696,C0135,Ziņa,2023-12-13,T000214,0.0,0.0,0.0,,0.0,Preces kvalitāte,Darījums
+Electronics,TV Pro,100162,C0081,Ziņa,2023-12-02,T000084,0.0,0.0,0.0,,0.0,Piegāde,Darījums
+Smart Home,NordLock Pro,,C0271,Ziņa,2023-12-10,T000165,0.0,0.0,0.0,,0.0,Baterija,Tekstā minēts modelis
+Nav noteikts,Nav noteikts,,C0085,Ziņa,2023-12-17,T000270,0.0,0.0,0.0,,0.0,Savienojums,Nav noteikts
+Smart Home,NordLock Pro,100663,C0066,Ziņa,2023-12-09,T000156,0.0,0.0,0.0,,0.0,Baterija,Darījums
+Smart Home,NordLock Pro,,C0035,Ziņa,2023-12-03,T000090,0.0,0.0,0.0,,0.0,Baterija,Tekstā minēts modelis
+Electronics,TV Pro,100959,C0028,Ziņa,2023-12-15,T000237,0.0,0.0,0.0,,0.0,Savienojums,Darījums
+Nav noteikts,Nav noteikts,,C0126,Ziņa,2023-12-14,T000220,0.0,0.0,0.0,,0.0,Baterija,Pretruna
+Nav noteikts,Nav noteikts,,C0143,Ziņa,2023-11-21,T000004,0.0,0.0,0.0,,0.0,Savienojums,Nav noteikts
+Electronics,TV Pro,100512,C0042,Ziņa,2023-12-05,T000105,0.0,0.0,0.0,,0.0,Piegāde,Darījums
+Nav noteikts,Nav noteikts,,C0024,Ziņa,2023-12-09,T000152,0.0,0.0,0.0,,0.0,Preces kvalitāte,Nav noteikts
+Smart Home,NordLock Pro,100746,C0198,Ziņa,2023-12-16,T000253,0.0,0.0,0.0,,0.0,Baterija,Darījums
+Nav noteikts,Nav noteikts,,C0004,Ziņa,2023-12-13,T000207,0.0,0.0,0.0,,0.0,Atmaksa,Nav noteikts
+Electronics,Smartphone Z,100219,C0249,Ziņa,2023-11-25,T000026,0.0,0.0,0.0,,0.0,Piegāde,Darījums
+Smart Home,NordLock Pro,100758,C0057,Ziņa,2023-12-09,T000153,0.0,0.0,0.0,,0.0,Baterija,Darījums
+Nav noteikts,Nav noteikts,,C0200,Ziņa,2023-11-20,T000001,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Smart Home,NordLock Pro,,C0047,Ziņa,2023-12-05,T000106,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Tekstā minēts modelis
+Nav noteikts,Nav noteikts,,C0030,Ziņa,2023-12-20,T000313,0.0,0.0,0.0,,0.0,Atmaksa,Nav noteikts
+Smart Home,NordLock Pro,100758,C0057,Ziņa,2023-12-08,T000132,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Darījums
+Nav noteikts,Nav noteikts,,C0042,Ziņa,2023-11-26,T000039,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Nav noteikts,Nav noteikts,,C0003,Ziņa,2023-12-16,T000259,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Pretruna
+Smart Home,NordLock Pro,,C0129,Ziņa,2023-12-15,T000239,0.0,0.0,0.0,,0.0,Baterija,Tekstā minēts modelis
+Smart Home,NordLock Pro,100815,C0282,Ziņa,2023-12-16,T000249,0.0,0.0,0.0,,0.0,Savienojums,Darījums
+Nav noteikts,Nav noteikts,,C0083,Ziņa,2023-11-24,T000019,0.0,0.0,0.0,,0.0,Baterija,Nav noteikts
+Smart Home,NordLock Pro,,C0103,Ziņa,2023-12-06,T000117,0.0,0.0,0.0,,0.0,Savienojums,Tekstā minēts modelis
+Smart Home,NordLock Pro,100140,C0199,Ziņa,2023-12-08,T000134,0.0,0.0,0.0,,0.0,Baterija,Darījums
+Nav noteikts,Nav noteikts,,C0018,Ziņa,2023-11-30,T000069,0.0,0.0,0.0,,0.0,Preces kvalitāte,Nav noteikts
+Electronics,Laptop X,100566,C0064,Ziņa,2023-12-03,T000095,0.0,0.0,0.0,,0.0,Atmaksa,Darījums
+Nav noteikts,Nav noteikts,,C0183,Ziņa,2023-12-18,T000289,0.0,0.0,0.0,,0.0,Atmaksa,Nav noteikts
+Electronics,Smartphone Z,100689,C0166,Ziņa,2023-12-06,T000119,0.0,0.0,0.0,,0.0,Preces kvalitāte,Darījums
+Nav noteikts,Nav noteikts,,C0097,Ziņa,2023-12-06,T000112,0.0,0.0,0.0,,0.0,Preces kvalitāte,Nav noteikts
+Nav noteikts,Nav noteikts,,C0048,Ziņa,2023-12-18,T000287,0.0,0.0,0.0,,0.0,Savienojums,Pretruna
+Nav noteikts,Nav noteikts,,C0113,Ziņa,2023-12-05,T000110,0.0,0.0,0.0,,0.0,Baterija,Pretruna
+Nav noteikts,Nav noteikts,,C0118,Ziņa,2023-11-29,T000057,0.0,0.0,0.0,,0.0,Preces kvalitāte,Nav noteikts
+Accessories,Accessory Bundle,100748,C0002,Ziņa,2023-12-08,T000128,0.0,0.0,0.0,,0.0,Savienojums,Darījums
+Nav noteikts,Nav noteikts,,C0244,Ziņa,2023-12-19,T000305,0.0,0.0,0.0,,0.0,Baterija,Pretruna
+Nav noteikts,Nav noteikts,,C0010,Ziņa,2023-12-11,T000183,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Pretruna
+Smart Home,NordLock Pro,100815,C0282,Ziņa,2023-12-14,T000228,0.0,0.0,0.0,,0.0,Baterija,Darījums
+Accessories,USB-C Cable,100784,C0019,Ziņa,2023-12-13,T000210,0.0,0.0,0.0,,0.0,Preces kvalitāte,Darījums
+Accessories,Accessory Bundle,100070,C0124,Ziņa,2023-12-07,T000124,0.0,0.0,0.0,,0.0,Atmaksa,Darījums
+Nav noteikts,Nav noteikts,,C0069,Ziņa,2023-11-26,T000040,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Nav noteikts,Nav noteikts,,C0135,Ziņa,2023-11-27,T000044,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Pretruna
+Nav noteikts,Nav noteikts,,C0018,Ziņa,2023-11-21,T000006,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Nav noteikts,Nav noteikts,,C0033,Ziņa,2023-12-19,T000299,0.0,0.0,0.0,,0.0,Savienojums,Pretruna
+Nav noteikts,Nav noteikts,,C0014,Ziņa,2023-12-15,T000230,0.0,0.0,0.0,,0.0,Baterija,Pretruna
+Nav noteikts,Nav noteikts,,C0025,Ziņa,2023-12-20,T000324,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Pretruna
+Nav noteikts,Nav noteikts,,C0125,Ziņa,2023-12-20,T000320,0.0,0.0,0.0,,0.0,Atmaksa,Nav noteikts
+Nav noteikts,Nav noteikts,,C0057,Ziņa,2023-12-21,T000329,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Smart Home,NordLock Pro,,C0125,Ziņa,2023-12-08,T000135,0.0,0.0,0.0,,0.0,Baterija,Tekstā minēts modelis
+Accessories,USB-C Cable,100239,C0126,Ziņa,2023-12-02,T000081,0.0,0.0,0.0,,0.0,Preces kvalitāte,Darījums
+Nav noteikts,Nav noteikts,,C0125,Ziņa,2023-12-15,T000242,0.0,0.0,0.0,,0.0,Atmaksa,Nav noteikts
+Nav noteikts,Nav noteikts,,C0042,Ziņa,2023-12-12,T000194,0.0,0.0,0.0,,0.0,Baterija,Pretruna
+Nav noteikts,Nav noteikts,,C0030,Ziņa,2023-11-28,T000052,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Nav noteikts,Nav noteikts,,C0085,Ziņa,2023-12-10,T000167,0.0,0.0,0.0,,0.0,Atmaksa,Nav noteikts
+Nav noteikts,Nav noteikts,,C0279,Ziņa,2023-11-25,T000030,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Smart Home,NordLock Pro,,C0034,Ziņa,2023-12-16,T000252,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Tekstā minēts modelis
+Nav noteikts,Nav noteikts,,C0028,Ziņa,2023-12-04,T000100,0.0,0.0,0.0,,0.0,Preces kvalitāte,Nav noteikts
+Nav noteikts,Nav noteikts,,C0203,Ziņa,2023-12-01,T000074,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Nav noteikts,Nav noteikts,,C0054,Ziņa,2023-12-01,T000078,0.0,0.0,0.0,,0.0,Atmaksa,Nav noteikts
+Smart Home,NordLock Pro,101105,C0218,Ziņa,2023-12-16,T000260,0.0,0.0,0.0,,0.0,Savienojums,Darījums
+Smart Home,NordLock Pro,100977,C0017,Ziņa,2023-12-19,T000295,0.0,0.0,0.0,,0.0,Piegāde,Darījums
+Smart Home,NordLock Pro,,C0042,Ziņa,2023-12-14,T000229,0.0,0.0,0.0,,0.0,Baterija,Tekstā minēts modelis
+Smart Home,NordLock Pro,100455,C0117,Ziņa,2023-12-15,T000244,0.0,0.0,0.0,,0.0,Baterija,Darījums
+Nav noteikts,Nav noteikts,,C0028,Ziņa,2023-12-07,T000126,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Pretruna
+Nav noteikts,Nav noteikts,,C0042,Ziņa,2023-12-16,T000250,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Pretruna
+Smart Home,NordLock Pro,,C0114,Ziņa,2023-11-21,T000005,0.0,0.0,0.0,,0.0,Baterija,Tekstā minēts modelis
+Electronics,NoiseCancel Headphones,100363,C0020,Ziņa,2023-11-28,T000047,0.0,0.0,0.0,,0.0,Piegāde,Darījums
+Smart Home,NordLock Pro,101147,C0276,Ziņa,2023-12-09,T000154,0.0,0.0,0.0,,0.0,Atmaksa,Darījums
+Nav noteikts,Nav noteikts,,C0071,Ziņa,2023-11-25,T000029,0.0,0.0,0.0,,0.0,Savienojums,Nav noteikts
+Nav noteikts,Nav noteikts,,C0126,Ziņa,2023-12-16,T000245,0.0,0.0,0.0,,0.0,Baterija,Pretruna
+Smart Home,NordLock Pro,100881,C0267,Ziņa,2023-12-19,T000297,0.0,0.0,0.0,,0.0,Piegāde,Darījums
+Smart Home,NordLock Pro,,C0013,Ziņa,2023-11-21,T000010,0.0,0.0,0.0,,0.0,Baterija,Tekstā minēts modelis
+Electronics,TV Pro,100512,C0042,Ziņa,2023-12-18,T000279,0.0,0.0,0.0,,0.0,Savienojums,Darījums
+Nav noteikts,Nav noteikts,,C0013,Ziņa,2023-12-13,T000219,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Pretruna
+Nav noteikts,Nav noteikts,,C0005,Ziņa,2023-12-12,T000199,0.0,0.0,0.0,,0.0,Baterija,Nav noteikts
+Electronics,Tablet A,100384,C0051,Ziņa,2023-11-29,T000068,0.0,0.0,0.0,,0.0,Atmaksa,Darījums
+Nav noteikts,Nav noteikts,,C0058,Ziņa,2023-12-16,T000248,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Nav noteikts,Nav noteikts,,C0242,Ziņa,2023-11-28,T000053,0.0,0.0,0.0,,0.0,Preces kvalitāte,Nav noteikts
+Nav noteikts,Nav noteikts,,C0052,Ziņa,2023-12-20,T000311,0.0,0.0,0.0,,0.0,Baterija,Pretruna
+Smart Home,NordLock Pro,100267,C0182,Ziņa,2023-12-21,T000332,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Darījums
+Nav noteikts,Nav noteikts,,C0037,Ziņa,2023-12-05,T000103,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Accessories,Screen Protector,100682,C0223,Ziņa,2023-12-05,T000108,0.0,0.0,0.0,,0.0,Preces kvalitāte,Darījums
+Smart Home,NordLock Pro,100140,C0199,Ziņa,2023-12-08,T000127,0.0,0.0,0.0,,0.0,Piegāde,Darījums
+Nav noteikts,Nav noteikts,,C0035,Ziņa,2023-12-07,T000123,0.0,0.0,0.0,,0.0,Atmaksa,Nav noteikts
+Electronics,NoiseCancel Headphones,100537,C0030,Ziņa,2023-12-03,T000089,0.0,0.0,0.0,,0.0,Piegāde,Darījums
+Electronics,Tablet A,100594,C0147,Ziņa,2023-12-10,T000170,0.0,0.0,0.0,,0.0,Savienojums,Darījums
+Nav noteikts,Nav noteikts,,C0182,Ziņa,2023-12-02,T000086,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Nav noteikts,Nav noteikts,,C0006,Ziņa,2023-12-12,T000196,0.0,0.0,0.0,,0.0,Savienojums,Pretruna
+Smart Home,NordLock Pro,100383,C0237,Ziņa,2023-12-18,T000278,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Darījums
+Nav noteikts,Nav noteikts,,C0033,Ziņa,2023-11-27,T000045,0.0,0.0,0.0,,0.0,Atmaksa,Nav noteikts
+Nav noteikts,Nav noteikts,,C0040,Ziņa,2023-12-05,T000107,0.0,0.0,0.0,,0.0,Baterija,Pretruna
+Electronics,Tablet A,100384,C0051,Ziņa,2023-12-13,T000216,0.0,0.0,0.0,,0.0,Piegāde,Darījums
+Smart Home,NordLock Pro,101109,C0183,Ziņa,2023-12-21,T000333,0.0,0.0,0.0,,0.0,Atmaksa,Darījums
+Nav noteikts,Nav noteikts,,C0191,Ziņa,2023-11-29,T000064,0.0,0.0,0.0,,0.0,Preces kvalitāte,Nav noteikts
+Nav noteikts,Nav noteikts,,C0017,Ziņa,2023-11-25,T000033,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Accessories,Charger,100252,C0312,Ziņa,2023-12-07,T000125,0.0,0.0,0.0,,0.0,Savienojums,Darījums
+Smart Home,NordLock Pro,101035,C0001,Ziņa,2023-12-12,T000192,0.0,0.0,0.0,,0.0,Piegāde,Darījums
+Nav noteikts,Nav noteikts,,C0122,Ziņa,2023-12-06,T000115,0.0,0.0,0.0,,0.0,Atmaksa,Nav noteikts
+Nav noteikts,Nav noteikts,,C0064,Ziņa,2023-12-20,T000321,0.0,0.0,0.0,,0.0,Baterija,Pretruna
+Electronics,Tablet A,101022,C0076,Ziņa,2023-12-15,T000234,0.0,0.0,0.0,,0.0,Atmaksa,Darījums
+Nav noteikts,Nav noteikts,,C0301,Ziņa,2023-12-16,T000247,0.0,0.0,0.0,,0.0,Baterija,Pretruna
+Nav noteikts,Nav noteikts,,C0073,Ziņa,2023-12-04,T000101,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Smart Home,NordLock Pro,101073,C0015,Ziņa,2023-12-14,T000222,0.0,0.0,0.0,,0.0,Baterija,Darījums
+Electronics,NoiseCancel Headphones,100990,C0157,Ziņa,2023-12-17,T000268,0.0,0.0,0.0,,0.0,Piegāde,Darījums
+Nav noteikts,Nav noteikts,,C0046,Ziņa,2023-12-11,T000184,0.0,0.0,0.0,,0.0,Atmaksa,Nav noteikts
+Smart Home,NordLock Pro,101101,C0004,Ziņa,2023-12-17,T000274,0.0,0.0,0.0,,0.0,Baterija,Darījums
+Accessories,USB-C Cable,100784,C0019,Ziņa,2023-12-13,T000213,0.0,0.0,0.0,,0.0,Savienojums,Darījums
+Smart Home,NordLock Pro,100861,C0046,Ziņa,2023-12-17,T000269,0.0,0.0,0.0,,0.0,Baterija,Darījums
+Nav noteikts,Nav noteikts,,C0151,Ziņa,2023-12-14,T000221,0.0,0.0,0.0,,0.0,Baterija,Pretruna
+Nav noteikts,Nav noteikts,,C0006,Ziņa,2023-12-12,T000197,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Accessories,Laptop Sleeve,100846,C0054,Ziņa,2023-12-19,T000306,0.0,0.0,0.0,,0.0,Atmaksa,Darījums
+Smart Home,NordLock Pro,100815,C0282,Ziņa,2023-12-11,T000189,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Darījums
+Smart Home,NordLock Pro,,C0022,Ziņa,2023-11-28,T000056,0.0,0.0,0.0,,0.0,Baterija,Tekstā minēts modelis
+Smart Home,NordLock Pro,101073,C0015,Ziņa,2023-12-20,T000314,0.0,0.0,0.0,,0.0,Baterija,Darījums
+Smart Home,NordLock Pro,100640,C0257,Ziņa,2023-12-18,T000292,0.0,0.0,0.0,,0.0,Atmaksa,Darījums
+Nav noteikts,Nav noteikts,,C0307,Ziņa,2023-11-28,T000054,0.0,0.0,0.0,,0.0,Preces kvalitāte,Nav noteikts
+Nav noteikts,Nav noteikts,,C0093,Ziņa,2023-12-12,T000195,0.0,0.0,0.0,,0.0,Atmaksa,Nav noteikts
+Nav noteikts,Nav noteikts,,C0271,Ziņa,2023-12-17,T000261,0.0,0.0,0.0,,0.0,Savienojums,Nav noteikts
+Smart Home,NordLock Pro,,C0015,Ziņa,2023-12-13,T000202,0.0,0.0,0.0,,0.0,Baterija,Tekstā minēts modelis
+Nav noteikts,Nav noteikts,,C0018,Ziņa,2023-12-13,T000204,0.0,0.0,0.0,,0.0,Baterija,Nav noteikts
+Smart Home,NordLock Pro,,C0199,Ziņa,2023-12-17,T000266,0.0,0.0,0.0,,0.0,Baterija,Tekstā minēts modelis
+Smart Home,NordLock Pro,,C0013,Ziņa,2023-12-19,T000296,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Tekstā minēts modelis
+Smart Home,NordLock Pro,100470,C0200,Ziņa,2023-12-17,T000272,0.0,0.0,0.0,,0.0,Atmaksa,Darījums
+Nav noteikts,Nav noteikts,,C0001,Ziņa,2023-12-10,T000168,0.0,0.0,0.0,,0.0,Baterija,Pretruna
+Accessories,Accessory Bundle,100974,C0031,Ziņa,2023-12-19,T000307,0.0,0.0,0.0,,0.0,Atmaksa,Darījums
+Nav noteikts,Nav noteikts,,C0030,Ziņa,2023-12-17,T000267,0.0,0.0,0.0,,0.0,Baterija,Pretruna
+Nav noteikts,Nav noteikts,,C0031,Ziņa,2023-12-04,T000098,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Nav noteikts,Nav noteikts,,C0137,Ziņa,2023-12-10,T000163,0.0,0.0,0.0,,0.0,Slēdzene neatveras,Nav noteikts
+Nav noteikts,Nav noteikts,,C0069,Ziņa,2023-11-24,T000023,0.0,0.0,0.0,,0.0,Savienojums,Nav noteikts
+Electronics,Smartphone Z,100818,C0033,Ziņa,2023-12-09,T000160,0.0,0.0,0.0,,0.0,Atmaksa,Darījums
+Nav noteikts,Nav noteikts,,C0008,Ziņa,2023-12-21,T000331,0.0,0.0,0.0,,0.0,Baterija,Pretruna
+Nav noteikts,Nav noteikts,,C0040,Ziņa,2023-12-19,T000309,0.0,0.0,0.0,,0.0,Baterija,Pretruna
+Accessories,USB-C Cable,100239,C0126,Ziņa,2023-11-24,T000020,0.0,0.0,0.0,,0.0,Piegāde,Darījums
+Smart Home,NordLock Pro,100871,C0075,Ziņa,2023-12-16,T000246,0.0,0.0,0.0,,0.0,Savienojums,Darījums
+Nav noteikts,Nav noteikts,,C0039,Ziņa,2023-12-05,T000111,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
+Nav noteikts,Nav noteikts,,C0198,Ziņa,2023-12-03,T000094,0.0,0.0,0.0,,0.0,Piegāde,Nav noteikts
